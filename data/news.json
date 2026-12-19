@@ -1,5 +1,149 @@
 [
   {
+    "id": "a631c66318cc491a61dc3907c093165581546766bfdf14eda12b4b0e19cab555",
+    "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T20:22:01.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다. AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추진하던 보안 체계 교체를 주요 기술 기업들이 서두르고 있다.마크 러시노비치 MS 애저 최고기술책임자(CTO)는 18일(현지시간) 공식 블로그를 통해 핵심 제품과 서비스에 기존 암호 기술과 양자내성암호(PQC)를 결합한 하이브리드 암호 체계를 2027년 말까지 적용하겠다고 밝혔다.특히 지난 6월 양자컴퓨터의 개발 속도를 고려해 전환 목표를",
+    "summary": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다. AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추진하던 보안 체계 교체를 주요 기술 기업들이 서두르고 있다.마크 러시노비치 MS 애저 최고기술책임자(CTO)는 18일(현지시간) 공식 블로그를 통해 핵심 제품과…"
+  },
+  {
+    "id": "04fdc14ce94decba4e598b68cc8357b73f8585c0240d8d2ac43d8b2728ac33d0",
+    "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T20:05:35.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다. 동일한 신경망을 반복해서 사용하는 방식으로, 매개변수를 크게 늘리지 않고도 추론 능력을 높여 최상위 모델과의 격차를 좁힌다는 계획이다.머스크 CEO는 17일(현지시간) X를 통해 다음 주 '그록 4.8'을 출시하고 3~4주 뒤에는 루프 트랜스포머를 적용한 '그록 4.9'를 선보일 예정이라고 밝혔다.그록 4.9의 매개변수는 1조8000억개로, 그록 4.8의 1조7000억개에서 약 6",
+    "summary": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다. 동일한 신경망을 반복해서 사용하는 방식으로, 매개변수를 크게 늘리지 않고도 추론 능력을 높여 최상위 모델과의 격차를 좁힌다는 계획이다.머스크 CEO는 17일(현지시간) X를 통해 다음 주 '그록 4.8'을…"
+  },
+  {
+    "id": "61eb1511697a6e17495dc5306ff0c66dcebd3b469ca4e75b21dced7caf512338",
+    "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T19:25:56.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다. 미국 정부도 메가스피드 계열사를 수출통제 명단에 추가하는 등 중국의 AI 칩 우회 이용 차단에 나섰다.CNBC는 18일(현지시간) 엔비디아가 AI 컴퓨팅 자원을 임대하는 클라우드 전문 기업인 '네오클라우드'에 전달한 새로운 수출통제 준수 지침을 입수, 이같이 전했다.이에 따르면 네오클라우드 업체들은 직접 계약한 고객사는 물론, 이들로부터 컴퓨팅 자원을 다시 빌려 쓰는 기업까지 확인해야 한다. 엔비디아가 요청하면 검증 기록을 제출하고, 미국의",
+    "summary": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다. 미국 정부도 메가스피드 계열사를 수출통제 명단에 추가하는 등 중국의 AI 칩 우회 이용 차단에 나섰다.CNBC는 18일(현지시간) 엔비디아가 AI 컴퓨팅 자원을 임대하는 클라우드 전문 기업인 '네오클라우드'에 전달한 새로운 수출통제 준수 지침을 입수, 이같이 전했다…"
+  },
+  {
+    "id": "895041ff7ad932c9531d83b4f28d1fd7695a86d343b434849363cc8e11ea846a",
+    "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T19:20:00.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "오픈AI와 앤트로픽이 AI 개발 경쟁에서 뒤처지지 않기 위해 자체 안전 기준을 완화하고 검증 결과를 긍정적으로 포장하도록 요구했다는 내부 증언이 나왔다. AI 안전을 강조해 온 두 기업에서도 안전성 검증이 모델 출시 여부를 결정하는 기준이 아니라, 출시를 위해 통과해야 할 절차로 취급됐다는 주장이다.테크크런치는 16일(현지시간) 미국 4개 주 법무장관이 고위험 AI 개발 중단과 독립적인 안전성 검증을 요구하는 소송을 제기하면서 오픈AI와 앤트로픽 전 연구원들의 선서 진술서가 공개됐다고 전했다.이에 따르면 앤트로픽은 지난해 5월 '클",
+    "summary": "오픈AI와 앤트로픽이 AI 개발 경쟁에서 뒤처지지 않기 위해 자체 안전 기준을 완화하고 검증 결과를 긍정적으로 포장하도록 요구했다는 내부 증언이 나왔다. AI 안전을 강조해 온 두 기업에서도 안전성 검증이 모델 출시 여부를 결정하는 기준이 아니라, 출시를 위해 통과해야 할 절차로 취급됐다는 주장이다.테크크런치는 16일(현지시간) 미국 4개 주 법무장관이 고…"
+  },
+  {
+    "id": "6aee0c59eb48144fa715caa04dc91d1fda38945bec9df8b8d84d1810299353f3",
+    "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T19:02:40.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 문서 파쇄기로 잘게 자른 종잇조각을 촬영한 사진만으로 원본을 복원하는 데 성공했다. 스마트폰 화면을 보지 않고 비밀번호를 추정하거나 펜의 움직임만으로 글씨를 읽어내는 등 AI의 시각 능력이 급격히 발전하면서 개인정보 보호에도 새로운 과제가 등장했다.미국 스탠퍼드대학교 컴퓨터과학 전공 학생으로 오픈AI 로봇 연구팀에서 인턴으로 근무했던 테이스 시모니언은 지난 15일(현지시간) X를 통해 파쇄 문서 복원 실험 영상을 공개했다.그는 미국 사회보장카드 견본과 세금 관련 서류, 청구서, 강아",
+    "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 문서 파쇄기로 잘게 자른 종잇조각을 촬영한 사진만으로 원본을 복원하는 데 성공했다. 스마트폰 화면을 보지 않고 비밀번호를 추정하거나 펜의 움직임만으로 글씨를 읽어내는 등 AI의 시각 능력이 급격히 발전하면서 개인정보 보호에도 새로운 과제가 등장했다.미국 스탠퍼드대학교 컴퓨터과학 전공 학생으로 오픈AI 로봇…"
+  },
+  {
+    "id": "d45034ebb48841f2a658fa67634408af48015f8a49d582daf039c3b126719f7c",
+    "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T18:31:38.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다. 또 애플워치에서도 개인용 AI 에이전트 '닷츠'와 통화할 수 있도록 하는 등 음성으로 AI에 업무를 지시할 수 있는 기기를 늘리고 있다.오픈AI는 18일(현지시간) X를 통해 윈도우용 챗GPT 데스크톱 앱에서 '스카이다이브(Skydive)'를 지원한다고 밝혔다. 지난 14일 맥용으로 처음 공개한 지 나흘 만이다.스카이다이브는 사용자의 컴퓨터 화면을 보면서 음성 지시에 따라 마우스와 키보드를 직접 조작하는 기술이다. 사용자가 말을 끝내기 전",
+    "summary": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다. 또 애플워치에서도 개인용 AI 에이전트 '닷츠'와 통화할 수 있도록 하는 등 음성으로 AI에 업무를 지시할 수 있는 기기를 늘리고 있다.오픈AI는 18일(현지시간) X를 통해 윈도우용 챗GPT 데스크톱 앱에서 '스카이다이브(Skydive)'를 지원한다고 밝혔다.…"
+  },
+  {
+    "id": "2360e341e95ebb4dfc459eb0333de0296c05b109adeef2e125dfe79b6a5273c4",
+    "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T17:51:30.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다. 의사나 과학자 등 AI 개발 경험이 부족한 전문가들도 자신이 보유한 데이터로 업무에 특화한 AI 모델을 직접 개발할 수 있도록 한 것이다.구글은 18일(현지시간) 공식 블로그를 통해 데이터 분석부터 모델 선정, 미세조정과 성능 평가까지 자동으로 수행하는 자율형 에이전트 '모델 스페셜라이저(Model Specializer)'를 공개했다.구글은 그동안 분야별 전문가들이 연구 아이디어를 실제 AI 모델로 구현하기 위해서는 머신러닝 엔",
+    "summary": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다. 의사나 과학자 등 AI 개발 경험이 부족한 전문가들도 자신이 보유한 데이터로 업무에 특화한 AI 모델을 직접 개발할 수 있도록 한 것이다.구글은 18일(현지시간) 공식 블로그를 통해 데이터 분석부터 모델 선정, 미세조정과 성능 평가까지 자동으로 수행하는…"
+  },
+  {
+    "id": "54c4d95a2c4a361e442a552ad1f2a8562e36dd428aede61964065cf5f0dd9454",
+    "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218631",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T17:34:39.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "중국의 대표적인 AI 모델인 '키미 K3'와 'GLM-5.3'이 자사 이전 모델보다 앤트로픽의 '클로드 페이블 5'와 더 유사한 문체를 보이는 것으로 나타났다. 미국 정부가 중국 기업들의 AI 모델 무단 증류 의혹을 제기한 가운데 독립적인 연구기관이 실제 모델의 답변을 분석해 이례적인 유사성을 확인했다.AI 연구기관 에포크 AI는 18일(현지시간) 미국과 중국, 프랑스 기업들이 개발한 AI 모델 131개의 답변을 비교한 연구 결과를 공개했다.증류(Distillation)는 강력한 AI 모델이 생성한 답변을 다른 모델의 학습에 활용해",
+    "summary": "중국의 대표적인 AI 모델인 '키미 K3'와 'GLM-5.3'이 자사 이전 모델보다 앤트로픽의 '클로드 페이블 5'와 더 유사한 문체를 보이는 것으로 나타났다. 미국 정부가 중국 기업들의 AI 모델 무단 증류 의혹을 제기한 가운데 독립적인 연구기관이 실제 모델의 답변을 분석해 이례적인 유사성을 확인했다.AI 연구기관 에포크 AI는 18일(현지시간) 미국과…"
+  },
+  {
+    "id": "aebecd9b3aecce1c6c94eb0ee4005fb252f40cf6d2981538d1be8580a9527ebf",
+    "title": "FT, 앤트로픽 창업자 아모데이 남매 '올해의 인물' 선정",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218641",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T17:16:46.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "앤트로픽의 공동 창업자인 다리오 아모데이 CEO와 여동생 다니엘라 아모데이 사장이 파이낸셜타임스(FT)의 '올해의 인물'로 선정됐다. 다리오 CEO는 미국 시사주간지 타임에 이어 불과 8일 만에 또다시 올해의 인물로 이름을 올렸다.FT는 18일(현지시간) \"우리 시대 가장 중요한 기술의 발전 방향을 결정하는 데 주도적인 역할을 했다\"며 아모데이 남매를 2026년 올해의 인물로 선정했다.앞서 타임은 지난 10일 다리오 CEO를 올해의 인물로 선정했다. 지난해 'AI의 설계자들' 중 한명으로 선정된 데 이어 2년 연속이다.FT는 창업",
+    "summary": "앤트로픽의 공동 창업자인 다리오 아모데이 CEO와 여동생 다니엘라 아모데이 사장이 파이낸셜타임스(FT)의 '올해의 인물'로 선정됐다. 다리오 CEO는 미국 시사주간지 타임에 이어 불과 8일 만에 또다시 올해의 인물로 이름을 올렸다.FT는 18일(현지시간) \"우리 시대 가장 중요한 기술의 발전 방향을 결정하는 데 주도적인 역할을 했다\"며 아모데이 남매를 20…"
+  },
+  {
+    "id": "2190e3c93290c0c079d9e823e9ff6644a5481167eb0e89f4664d8c4895518858",
+    "title": "엔비디아 이사회 \"젠슨 황 복귀, 회사와 주주 위한 결정\"...트럼프 개입엔 침묵",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218640",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T16:58:18.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "엔비디아 이사회가 젠슨 황 CEO를 사임 12일 만에 복귀시킨 것은 회사와 주주의 이익을 고려한 결정이었다고 밝혔다. 그러나 자신이 직접 이사회를 설득해 황 CEO를 복귀시켰다는 도널드 트럼프 대통령의 주장에 대해서는 언급하지 않았다.뉴욕타임스는 18일(현지시간) 엔비디아 이사회가 지난 16일 코리 부커 미국 민주당 상원의원에게 보낸 답변서를 입수해 이같이 전했다.이에 따르면 이사회는 황 CEO를 대신할 뚜렷한 후보가 없는 상황에서 공동 창업자인 그가 떠나면 회사의 미래가 불투명해질 것으로 판단했다.이사회는 다른 CEO 후보들을 검",
+    "summary": "엔비디아 이사회가 젠슨 황 CEO를 사임 12일 만에 복귀시킨 것은 회사와 주주의 이익을 고려한 결정이었다고 밝혔다. 그러나 자신이 직접 이사회를 설득해 황 CEO를 복귀시켰다는 도널드 트럼프 대통령의 주장에 대해서는 언급하지 않았다.뉴욕타임스는 18일(현지시간) 엔비디아 이사회가 지난 16일 코리 부커 미국 민주당 상원의원에게 보낸 답변서를 입수해 이같이…"
+  },
+  {
+    "id": "cb791f7fe2910e4d71012ce1b9df3999cd4d9c5e100dc34aab371629481c244c",
+    "title": "앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218639",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T16:29:29.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "앤트로픽이 나스닥 상장 한달 만에 시가총액 2조달러를 돌파했다. 상장 직후 공모가까지 무너졌던 주가가 기업용 AI 시장의 성장 기대와 나스닥100 지수 편입에 힘입어 저점에서 두 배 이상 뛰었다.18일(현지시간) 미국 나스닥 시장에서 앤트로픽 주가는 전날 대비 12.78% 급등한 155.07달러로 사상 최고치를 기록했다. 이에 따라 시가총액은 2조700억달러(약 2780조원)로 늘어났다.종가 기준 시가총액 2조달러를 넘어선 미국 기업은 애플과 엔비디아, 마이크로소프트(MS), 아마존, 알파벳, 브로드컴, 스페이스X에 이어 앤트로픽이",
+    "summary": "앤트로픽이 나스닥 상장 한달 만에 시가총액 2조달러를 돌파했다. 상장 직후 공모가까지 무너졌던 주가가 기업용 AI 시장의 성장 기대와 나스닥100 지수 편입에 힘입어 저점에서 두 배 이상 뛰었다.18일(현지시간) 미국 나스닥 시장에서 앤트로픽 주가는 전날 대비 12.78% 급등한 155.07달러로 사상 최고치를 기록했다. 이에 따라 시가총액은 2조700억달…"
+  },
+  {
+    "id": "7886329bcfb6fa86675415b228a25f3ca12692c768acc0992172bde5d6aca8ea",
+    "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218630",
+    "source": "AI타임스",
+    "sourceId": "aitimes",
+    "category": "AI이슈",
+    "publishedAt": "2026-12-19T16:12:47.000Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
+    "description": "오픈AI가 연구진을 대상으로 AI 에이전트의 의사결정에 대한 이해도를 조사한 결과, 핵심 결정에 관한 질문의 정답률이 51%에 그쳤다. AI가 차세대 AI 개발에 직접 관여하는 일이 늘어나면서 인간이 연구 과정을 제대로 이해하고 통제하기 어려워질 수 있다는 지적이다.오픈AI는 18일(현지시간) 자사 연구 환경에서 코딩 에이전트 '코덱스(Codex)'의 의사결정과 인간의 감독 수준을 분석한 연구 결과를 공개했다.이에 따르면 코덱스는 실험을 수행하는 과정에서 연구자의 지시를 실행하는 것은 물론 실험 결과와 해석에 영향을 미칠 수 있는",
+    "summary": "오픈AI가 연구진을 대상으로 AI 에이전트의 의사결정에 대한 이해도를 조사한 결과, 핵심 결정에 관한 질문의 정답률이 51%에 그쳤다. AI가 차세대 AI 개발에 직접 관여하는 일이 늘어나면서 인간이 연구 과정을 제대로 이해하고 통제하기 어려워질 수 있다는 지적이다.오픈AI는 18일(현지시간) 자사 연구 환경에서 코딩 에이전트 '코덱스(Codex)'의 의사…"
+  },
+  {
     "id": "549e964d1cdebe0063ba344da3dedc4de7221240ea81d75eea9f8de8b2640026",
     "title": "AI로 3000년 전 서사시 복원...수호신이 조국 파괴 명령한 구절 발견",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=218636",
@@ -7,7 +151,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T15:13:27.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "AI를 활용해 약 3000년 전 바빌로니아 서사시에서 사라진 120행을 복원했다. 바빌론의 수호신이 직접 자신의 나라를 파괴하라고 명령하는 구절이 발견되면서, 이 작품이 훗날 침략국의 정치적 선전물로 활용됐을 가능성도 제기됐다.독일 뮌헨 루트비히 막시밀리안대학교(LMU)는 16일(현지시간) 공식 발표를 통해 엔리케 히메네스 교수와 이라크 바그다드대학교의 안마르 파딜 교수가 고대 메소포타미아 문학의 대표작 '에라 서사시(Erra Epic)'의 새로운 판본을 출간했다고 밝혔다.에라 서사시는 기원전 11세기경 아람인(Arameans)의",
     "summary": "AI를 활용해 약 3000년 전 바빌로니아 서사시에서 사라진 120행을 복원했다. 바빌론의 수호신이 직접 자신의 나라를 파괴하라고 명령하는 구절이 발견되면서, 이 작품이 훗날 침략국의 정치적 선전물로 활용됐을 가능성도 제기됐다.독일 뮌헨 루트비히 막시밀리안대학교(LMU)는 16일(현지시간) 공식 발표를 통해 엔리케 히메네스 교수와 이라크 바그다드대학교의 안…"
   },
@@ -19,9 +163,20 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T12:10:06.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "메타가 노트북이나 개인용 PC에서 인터넷 연결 없이 구동할 수 있는 300억 매개변수 규모의 AI 모델을 상업적 활용까지 허용하는 오픈 웨이트 방식으로 공개했다. 전작과 동일한 크기를 유지하면서도 코딩과 AI 에이전트 성능을 대폭 끌어올려 매개변수가 30배 이상 많은 일부 모델까지 앞섰다.메타는 18일(현지시간) 공식 블로그를 통해 장시간 코딩과 복잡한 에이전트 작업에 최적화한 멀티모달 AI 모델 '뮤즈 글리머 1.5(Muse Glimmer 1.5)'를 출시했다.지난 8월 첫선을 보인 '뮤즈 글리머'의 후속 모델로, 300억개의 매",
     "summary": "메타가 노트북이나 개인용 PC에서 인터넷 연결 없이 구동할 수 있는 300억 매개변수 규모의 AI 모델을 상업적 활용까지 허용하는 오픈 웨이트 방식으로 공개했다. 전작과 동일한 크기를 유지하면서도 코딩과 AI 에이전트 성능을 대폭 끌어올려 매개변수가 30배 이상 많은 일부 모델까지 앞섰다.메타는 18일(현지시간) 공식 블로그를 통해 장시간 코딩과 복잡한 에…"
+  },
+  {
+    "id": "5aafd396bccd1ea7956f9eafc4d710f6779510e8d49cf75a4bde78095ddcb2dc",
+    "title": "\"승객에게 정수리까지 보여줬다\"…파라타항공의 새로운 실험",
+    "link": "https://www.hankyung.com/article/202612177496g",
+    "source": "한국경제",
+    "sourceId": "hankyung-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T12:00:01.000Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
+    "summary": ""
   },
   {
     "id": "4d64950f5aae908d19f08e9fab5f118c8ac925f7c60c81b2b07aa4987edfb778",
@@ -31,7 +186,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T11:46:13.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "오픈AI가 보고 듣고 말하는 작업을 동시에 수행할 수 있는 최신 AI 모델을 출시했다. 구글이 유사한 모델을 공개한 지 이틀만으로, 사용자의 주변 상황을 실시간으로 파악하고 필요한 순간 먼저 도움을 주는 AI 비서 경쟁이 가열되고 있다.오픈AI는 18일(현지시간) 공식 블로그를 통해 실시간 영상과 화면 공유를 지원하는 음성 모델 'GPT-라이브 1.2(GPT-Live-1.2)'를 출시했다.가장 큰 특징은 음성을 듣는 동시에 말할 수 있는 '전이중(Full-Duplex)' 기술을 영상으로 확장했다는 점이다. 사용자의 음성과 스마트폰",
     "summary": "오픈AI가 보고 듣고 말하는 작업을 동시에 수행할 수 있는 최신 AI 모델을 출시했다. 구글이 유사한 모델을 공개한 지 이틀만으로, 사용자의 주변 상황을 실시간으로 파악하고 필요한 순간 먼저 도움을 주는 AI 비서 경쟁이 가열되고 있다.오픈AI는 18일(현지시간) 공식 블로그를 통해 실시간 영상과 화면 공유를 지원하는 음성 모델 'GPT-라이브 1.2(GP…"
   },
@@ -43,9 +198,20 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T11:26:14.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "구글 딥마인드의 핵심 연구원이 AI 개발 속도를 늦추는 데 전념하겠다며 사임했다. 오픈AI와 앤트로픽에 이어 구글에서도 AI 개발 경쟁의 위험성을 공개적으로 경고하며 회사를 떠나는 사례가 잇따르고 있다.닐 난다 구글 딥마인드 해석 가능성 연구팀장은 18일(현지시간) X를 통해 \"AI 개발은 너무 빠르다. 개발 속도는 늦추고 안전 연구는 서둘러야 한다\"라며 사임 사실을 알렸다.난다는 지난 3년간 구글에서 AI 모델의 내부 작동 원리와 판단 과정을 분석하는 '해석 가능성(Interpretability)' 연구를 이끌어 온 인물이다.그는",
     "summary": "구글 딥마인드의 핵심 연구원이 AI 개발 속도를 늦추는 데 전념하겠다며 사임했다. 오픈AI와 앤트로픽에 이어 구글에서도 AI 개발 경쟁의 위험성을 공개적으로 경고하며 회사를 떠나는 사례가 잇따르고 있다.닐 난다 구글 딥마인드 해석 가능성 연구팀장은 18일(현지시간) X를 통해 \"AI 개발은 너무 빠르다. 개발 속도는 늦추고 안전 연구는 서둘러야 한다\"라며…"
+  },
+  {
+    "id": "7b499a2b359530ef167f15820a7623551166244a74f12d9945911c6176783af8",
+    "title": "마트서 3만원어치 장 봤더니…새로 생긴 '뜻밖의 혜택' [류은혁의 유통기한]",
+    "link": "https://www.hankyung.com/article/202612189040i",
+    "source": "한국경제",
+    "sourceId": "hankyung-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T11:00:01.000Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
+    "summary": ""
   },
   {
     "id": "966933aac5cf7aa478e803ccad81043e9634003e20e43f6cd780b6cb5e42d90a",
@@ -55,7 +221,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T10:51:57.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "일본 정부와 주요 기업들이 추진하는 독자 AI 개발 사업에서 첫 대형언어모델(LLM) 2종이 나왔다. 본격적인 연구개발에 착수한 지 5개월 만으로, 자체 종합 평가에서 지난해 출시된 오픈AI의 'GPT-OSS'와 알리바바의 '큐원3'를 앞섰다.일본 AI 기업 노에트라(Noetra)는 18일 공식 발표를 통해 경제산업성과 신에너지·산업기술종합개발기구(NEDO)가 추진하는 '프론티어(FRONTia)' 프로젝트의 첫 성과로 1100억개와 2260억개의 매개변수를 갖춘 LLM 2종을 공개했다.노에트라는 소니그룹과 소프트뱅크, NEC, 혼다",
     "summary": "일본 정부와 주요 기업들이 추진하는 독자 AI 개발 사업에서 첫 대형언어모델(LLM) 2종이 나왔다. 본격적인 연구개발에 착수한 지 5개월 만으로, 자체 종합 평가에서 지난해 출시된 오픈AI의 'GPT-OSS'와 알리바바의 '큐원3'를 앞섰다.일본 AI 기업 노에트라(Noetra)는 18일 공식 발표를 통해 경제산업성과 신에너지·산업기술종합개발기구(NEDO…"
   },
@@ -67,7 +233,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T10:40:23.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "오픈AI가 공익목적회사(PBC)로 전환한 이후 처음으로 공익 영향 보고서를 공개했다. AI 개발과 보급, 안전성 확보, 사회적 기여 및 환경 영향 등을 종합적으로 정리했다.오픈AI는 17일(현지시간) 2026년 공익 영향 보고서를 통해 AGI가 인류 전체에 혜택을 제공하도록 한다는 설립 취지에 따라 올해 추진한 주요 사업과 성과를 소개했다.이에 따르면 오픈AI 제품의 주간 이용자는 12억명을 넘어섰으며, 이 중 90% 이상이 무료로 서비스를 이용하고 있다.AI 안전성 확보를 위해 올해 최첨단 모델 학습을 두 차례 중단하고 'GPT-",
     "summary": "오픈AI가 공익목적회사(PBC)로 전환한 이후 처음으로 공익 영향 보고서를 공개했다. AI 개발과 보급, 안전성 확보, 사회적 기여 및 환경 영향 등을 종합적으로 정리했다.오픈AI는 17일(현지시간) 2026년 공익 영향 보고서를 통해 AGI가 인류 전체에 혜택을 제공하도록 한다는 설립 취지에 따라 올해 추진한 주요 사업과 성과를 소개했다.이에 따르면 오픈…"
   },
@@ -79,7 +245,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T10:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "착해서가 아니라, 곁에 있어서어릴 때 우리가 들었던 크리스마스는 어떤 날이었나. 한 해 동안 착한 일을 하고 울지 않았다면 산타 할아버지가 선물을 주시는 날. 그래서 한 해 동안 거짓말은 하지 않았는지, 울지는 않았는지 돌아보게 되는 날.비단 우리만 나눈 이야기는 아니다. 아이슬란드에서는 12월 12일부터 열세 밤 동안 '율 래드'라는 열세 형제가 차례로 찾아온다. 아이들이 창가에 신발을 내놓으면, 착한 아이의 신발에는 사탕이, 그렇지 못한 아이의 신발에는 썩은 감자가 담긴다. 스페인에서는 아이들이 동방박사 세 왕에게 편지를 써서",
     "summary": "착해서가 아니라, 곁에 있어서어릴 때 우리가 들었던 크리스마스는 어떤 날이었나. 한 해 동안 착한 일을 하고 울지 않았다면 산타 할아버지가 선물을 주시는 날. 그래서 한 해 동안 거짓말은 하지 않았는지, 울지는 않았는지 돌아보게 되는 날.비단 우리만 나눈 이야기는 아니다. 아이슬란드에서는 12월 12일부터 열세 밤 동안 '율 래드'라는 열세 형제가 차례로…"
   },
@@ -91,9 +257,21 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T10:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "글·그림 Dr. Alf",
     "summary": "글·그림 Dr. Alf"
+  },
+  {
+    "id": "519d729734c4ea6d06bdf54de6e9366d6a018052d3d0318b21288d8cdbe12314",
+    "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
+    "link": "https://www.mk.co.kr/news/economy/12238413",
+    "source": "매일경제 경제",
+    "sourceId": "mk-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T09:20:36.000Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
+    "description": "무탄소발전 연계 국비 차등 검토 재생에너지 호남이 영남의 1.7배 원전 포함시 영남이 호남의 2.3배정부가 내년부터 재생에너지 생산이 많은 지역에 전기차 구매 보조금을 더 주기로 ..",
+    "summary": "무탄소발전 연계 국비 차등 검토 재생에너지 호남이 영남의 1.7배 원전 포함시 영남이 호남의 2.3배정부가 내년부터 재생에너지 생산이 많은 지역에 전기차 구매 보조금을 더 주기로 .."
   },
   {
     "id": "4cc26665aa7335fa2373f3d3fa759c1b58f658e65cd6497c08e6c589cbfa4791",
@@ -103,7 +281,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T09:10:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "AI 데이터센터와 반도체 산업단지 등 대규모 전력 수요처가 늘어나는 가운데 기존 송전망의 수송 능력을 높이는 기술이 호남권에서 개발된다. 공고 당시 제시된 연구 목표는 송전선로를 추가로 건설하지 않고 100메가와트(MW)급 이상의 추가 송전 가능용량을 확보하는 것이다.한국에너지공과대학교(KENTECH·켄텍)는 지난 15일 호남권 지역자율 연구개발(R&D) 사업의 가상송전선로(Virtual Power Line·VPL) 연구단 주관기관으로 선정됐다고 밝혔다. 김승완 켄텍 에너지공학부 교수가 이끄는 연구단에는 호남권 산학연 9개 기관이",
     "summary": "AI 데이터센터와 반도체 산업단지 등 대규모 전력 수요처가 늘어나는 가운데 기존 송전망의 수송 능력을 높이는 기술이 호남권에서 개발된다. 공고 당시 제시된 연구 목표는 송전선로를 추가로 건설하지 않고 100메가와트(MW)급 이상의 추가 송전 가능용량을 확보하는 것이다.한국에너지공과대학교(KENTECH·켄텍)는 지난 15일 호남권 지역자율 연구개발(R&D)…"
   },
@@ -115,9 +293,66 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T09:05:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "영국의 올해 3분기 태양광 발전량이 지난해 같은 기간 대비 20% 증가했다. 태양광과 풍력 발전량이 늘면서 전체 발전량에서 재생에너지가 차지하는 비중은 56.3%로 역대 분기 최고치를 기록했다.영국 에너지안보·넷제로부(DESNZ)는 지난 17일(현지시간) 공개한 12월 에너지 동향 보고서에서 이같이 밝혔다.올해 3분기 영국의 전체 발전량은 전년 동기 대비 3.2% 증가한 67.9테라와트시(TWh)로 집계됐다. 재생에너지 발전량은 38.2TWh로 6% 증가했다.재생에너지 발전 비중은 전년 동기 대비 1.5%포인트 상승했으며 올해 2분",
     "summary": "영국의 올해 3분기 태양광 발전량이 지난해 같은 기간 대비 20% 증가했다. 태양광과 풍력 발전량이 늘면서 전체 발전량에서 재생에너지가 차지하는 비중은 56.3%로 역대 분기 최고치를 기록했다.영국 에너지안보·넷제로부(DESNZ)는 지난 17일(현지시간) 공개한 12월 에너지 동향 보고서에서 이같이 밝혔다.올해 3분기 영국의 전체 발전량은 전년 동기 대비…"
+  },
+  {
+    "id": "c9370176db48900675d4d8154035e58d3b129564245ab5ebf880ede8d9ccb8cb",
+    "title": "한국서 236억어치 팔았다…독일서 건너온 신발의 정체 [권용훈의 트렌드워치]",
+    "link": "https://www.hankyung.com/article/202612164824i",
+    "source": "한국경제",
+    "sourceId": "hankyung-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T09:00:02.000Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
+    "summary": ""
+  },
+  {
+    "id": "3e64aa06058ef9d4330e54d84b5c69cc36d682e74a0a45a61fb77a4adc6b5534",
+    "title": "“이게 맞나요?”…은행권 쏟아지는 AI비서 전화, AI상담원이 받을 준비",
+    "link": "https://www.mk.co.kr/news/economy/12238404",
+    "source": "매일경제 경제",
+    "sourceId": "mk-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T08:54:39.000Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
+    "description": "[금융라운지] AI전화 한달새 2천건↑ AI콜봇 기술개발 나서 신한銀 상담시간 제한 자체 가이드라인 마련은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권..",
+    "summary": "[금융라운지] AI전화 한달새 2천건↑ AI콜봇 기술개발 나서 신한銀 상담시간 제한 자체 가이드라인 마련은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권.."
+  },
+  {
+    "id": "020ce7d8dcd662df317df31398b0f816de7accb178e010014520ee07fb00143a",
+    "title": "여학생은 마라탕, 직장인은 챗GPT…달라진 고정지출, 소비자물가 편입",
+    "link": "https://www.mk.co.kr/news/economy/12238403",
+    "source": "매일경제 경제",
+    "sourceId": "mk-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T08:54:09.000Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
+    "description": "데이터처, 5년만에 지수 개편 고사리·저장장치 등은 제외 전월세·전기료 가중치 높여 11월 상승률 2.7%→2.8%로올해 챗GPT 등 인공지능(AI) 구독료와 스마트워치, 밀키트 ..",
+    "summary": "데이터처, 5년만에 지수 개편 고사리·저장장치 등은 제외 전월세·전기료 가중치 높여 11월 상승률 2.7%→2.8%로올해 챗GPT 등 인공지능(AI) 구독료와 스마트워치, 밀키트 .."
+  },
+  {
+    "id": "f739895608abdba47a3977fc374673eeac451f9daf104786ea6530ba0573b983",
+    "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
+    "link": "https://www.hankyung.com/article/202612114433i",
+    "source": "한국경제",
+    "sourceId": "hankyung-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T07:00:02.000Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
+    "summary": ""
+  },
+  {
+    "id": "7899bb355dfe977a1d24a51757705958cf6d2fd64d17b4db207a3bc15dfa8f64",
+    "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
+    "link": "https://www.hankyung.com/article/202612114789i",
+    "source": "한국경제",
+    "sourceId": "hankyung-economy",
+    "category": "경제",
+    "publishedAt": "2026-12-19T07:00:02.000Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
+    "summary": ""
   },
   {
     "id": "3de7ff4ad96c1feaa7a673eb96c1a4e4a47ed4186abc1713558a85990304988b",
@@ -127,7 +362,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T07:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "생성 AI 등장 이후 가장 강하게 반발해 온 산업 중 하나가 게임업계입니다. 그러나 AI의 게임 제작 능력이 급격하게 향상되면서 게임사 경영진과 개발자, 이용자 사이의 갈등도 새로운 국면에 접어들었습니다.논쟁에 불을 붙인 것은 세계적인 게임 개발사이자 게임 엔진 '언리얼 엔진'으로 유명한 에픽게임즈의 대니얼 보겔 최고운영책임자(COO)입니다.보겔 COO는 12일(현지시간) X를 통해 오픈AI의 'GPT-6.3 아스트라'를 활용하면 '그랜드 테프트 오토 6(GTA 6)'와 같은 규모의 게임도 내년 2~3월 개발에 착수해 수개월 뒤 출",
     "summary": "생성 AI 등장 이후 가장 강하게 반발해 온 산업 중 하나가 게임업계입니다. 그러나 AI의 게임 제작 능력이 급격하게 향상되면서 게임사 경영진과 개발자, 이용자 사이의 갈등도 새로운 국면에 접어들었습니다.논쟁에 불을 붙인 것은 세계적인 게임 개발사이자 게임 엔진 '언리얼 엔진'으로 유명한 에픽게임즈의 대니얼 보겔 최고운영책임자(COO)입니다.보겔 COO는…"
   },
@@ -139,7 +374,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-19T06:46:26.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "국제결제은행(BIS)은 19일 연합뉴스에 “중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것”이라고 밝혔다. 이날 ‘중앙은행의 중앙은행’이라 불리는 BI..",
     "summary": "국제결제은행(BIS)은 19일 연합뉴스에 “중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것”이라고 밝혔다. 이날 ‘중앙은행의 중앙은행’이라 불리는 BI.."
   },
@@ -151,19 +386,19 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-19T06:07:52.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다. 여러 AI 에이전트를 동시에 가동하는 데 최적화한 것으로, 최근 국내에 무료로 출시한 '제미나이 에이전트'의 기본 모델로도 채택했다.구글 딥마인드는 18일(현지시간) 공식 블로그를 통해 대규모 업무 처리와 코딩, AI 에이전트 실행에 특화한 최신 모델 '제미나이 헬륨(Gemini Helium)'을 출시했다고 밝혔다.지난달 출시한 경량 모델 '제미나이 4 하이드로젠'을 불과 한 달여 만에 대",
     "summary": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다. 여러 AI 에이전트를 동시에 가동하는 데 최적화한 것으로, 최근 국내에 무료로 출시한 '제미나이 에이전트'의 기본 모델로도 채택했다.구글 딥마인드는 18일(현지시간) 공식 블로그를 통해 대규모 업무 처리와 코딩,…"
   },
   {
     "id": "b40ef7791853fc56ba9050bd6c9cb900ff3bcf610595ac01a2e959b91e55c5d8",
-    "title": "아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이 [강윤지의 유통 체크인]",
+    "title": "아디다스 신발 사러 갔다가 '깜짝'…강남 매장에 무슨 일이 [강윤지의 유통 체크인]",
     "link": "https://www.hankyung.com/article/202612189133i",
     "source": "한국경제",
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-19T06:00:02.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -179,15 +414,27 @@
     "summary": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정 뉴스N연합"
   },
   {
+    "id": "834e3e76a8024185fc5eee91f6ba33b97bdda06422bd378cffe32db24f7e8818",
+    "title": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정 - 유스연합",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3WXBBcDNBbkNFUldmNi1ZY3A2bHc0R2JLQi16ZmJXNktDS01GNkE0VHg5YU8wVDhOMTltTWtzNDZJbkw1dUQ4d0Y3Sjg4Z29lbU9V?oc=5",
+    "source": "Google News 지원사업 검색 RSS",
+    "sourceId": "google-news-support-program",
+    "category": "정부지원정책",
+    "publishedAt": "2026-12-19T04:53:29.000Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
+    "description": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정  유스연합",
+    "summary": "중부권 바이오 중소기업에 167억9000만원 지원…21일 사업공고 예정 유스연합"
+  },
+  {
     "id": "e800eddc9d8ae5ced71473f06677ce27727b01d6c2e2381c7b9aba394ceda02b",
-    "title": "[속보] 트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계”",
+    "title": "트럼프 “미국, 한국서 무역적자…좋지만 불공정한 관계” 압박",
     "link": "https://www.mk.co.kr/news/economy/12238347",
     "source": "매일경제 경제",
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-19T04:31:18.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
-    "description": "도널드 트럼프 미국 대통령이 한미 정상회담에서 한국과의 무역적자를 거론하며 양국 관계가 불공정하다고 밝혔더, 미국이 한국의 안보를 책임지고 있는 만큼 무역에서도 공정한 관계를 만들..",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
+    "description": "도널드 트럼프 미국 대통령이 한미 정상회담에서 한국과의 무역적자를 거론하며 양국 관계가 불공정하다고 밝혔다. 미국이 한국의 안보를 책임지고 있는 만큼 무역에서도 공정한 관계를 만들..",
     "summary": "도널드 트럼프 미국 대통령이 한미 정상회담에서 한국과의 무역적자를 거론하며 양국 관계가 불공정하다고 밝혔더, 미국이 한국의 안보를 책임지고 있는 만큼 무역에서도 공정한 관계를 만들.."
   },
   {
@@ -198,7 +445,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-19T04:11:30.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "이용자 대신 식당과 병원에 전화를 걸고 잘못 결제된 구독료를 환불받는 개인용 AI 비서 ‘피클(Pickle)’의 국내 하루 이용자가 150만 명을 넘어섰다. 와이즈앱·리테일의 모바일 앱 이용자 표본 추정치에 따르면 피클의 일간 활성 이용자(DAU)는 11월 2일 6만896명에서 12월 15일 150만4543명으로 한 달 반 사이 약 25배가 됐다. 피클은 한국인 창업자들이 2024년 9월 미국 실리콘밸리에 세운 스타트업 피클이 만든 ... 더 읽기",
     "summary": "이용자 대신 식당과 병원에 전화를 걸고 잘못 결제된 구독료를 환불받는 개인용 AI 비서 ‘피클(Pickle)’의 국내 하루 이용자가 150만 명을 넘어섰다. 와이즈앱·리테일의 모바일 앱 이용자 표본 추정치에 따르면 피클의 일간 활성 이용자(DAU)는 11월 2일 6만896명에서 12월 15일 150만4543명으로 한 달 반 사이 약 25배가 됐다. 피클은…"
   },
@@ -210,7 +457,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-19T04:00:01.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -221,7 +468,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-19T03:00:02.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -232,7 +479,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-19T02:48:11.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "“한국에 무역적자 900억달러” 적자 줄이려고 안보현안 거론 추가 대미투자 압박 의중 담긴듯도널드 트럼프 미국 대통령은 18일(현지시간) 이재명 대통령과의 한미정상회담 첫 시작부터..",
     "summary": "“한국에 무역적자 900억달러” 적자 줄이려고 안보현안 거론 추가 대미투자 압박 의중 담긴듯도널드 트럼프 미국 대통령은 18일(현지시간) 이재명 대통령과의 한미정상회담 첫 시작부터.."
   },
@@ -244,7 +491,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-19T01:09:14.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "At first, it seems like a Hallmark movie. A cheerful couple unpacks moving boxes in their new house, their Christmas tree glittering in the background. The air is light and full of possibilities. This home is going to be their fresh start. A new life together. Then someone knocks on their door. Thus begins TikTok […]\nVisit Tubefilter  for more great stories.",
     "summary": "At first, it seems like a Hallmark movie. A cheerful couple unpacks moving boxes in their new house, their Christmas tree glittering in the background. The air is light and full of possibilities. This…"
   },
@@ -256,7 +503,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-19T00:58:51.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "말기 암 형과 나눈 대화 녹음한 동생 형 숨지던 날 10여차례 걸쳐 돈 이체 법원 “증여 의사 불명확해” 반환 판결가족이 세상을 떠나기 직전 자신의 재산을 물려주겠다고 한 말을 녹..",
     "summary": "말기 암 형과 나눈 대화 녹음한 동생 형 숨지던 날 10여차례 걸쳐 돈 이체 법원 “증여 의사 불명확해” 반환 판결가족이 세상을 떠나기 직전 자신의 재산을 물려주겠다고 한 말을 녹.."
   },
@@ -268,7 +515,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-19T00:05:37.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "Each week, we handpick a selection of stories to give you a snapshot of trends, updates, business moves, and more from around the creator industry. This week, the man known as Speed wants your kicks to look fly, modders are getting busy in the world of Grand Theft Auto VI, and a hot app of the […]\nVisit Tubefilter  for more great stories.",
     "summary": "Each week, we handpick a selection of stories to give you a snapshot of trends, updates, business moves, and more from around the creator industry. This week, the man known as Speed wants your kicks t…"
   },
@@ -280,7 +527,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T23:28:30.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "늘어난 예산 43% AI에 배정 정작 내부 보안 전담은 6명뿐금융회사의 보안 취약점을 찾아내고 사이버 공격을 방어하는 금융보안원이 올해 인공지능(AI) 대응 예산을 전년 대비 25..",
     "summary": "늘어난 예산 43% AI에 배정 정작 내부 보안 전담은 6명뿐금융회사의 보안 취약점을 찾아내고 사이버 공격을 방어하는 금융보안원이 올해 인공지능(AI) 대응 예산을 전년 대비 25.."
   },
@@ -292,7 +539,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T23:00:02.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -303,7 +550,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-18T22:47:04.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "YouTube’s annual recap revealed a small selection of top channels from around the world, but AIR Media-Tech is going much deeper with its year-end analysis. The global creator economy platform has unveiled the Creator Universe, a globetrotting graphic that dissects 2026’s top YouTube channels one country at a time. Creator Universe is a 3D rendering of the earth […]\nVisit Tubefilter  for more great stories.",
     "summary": "YouTube’s annual recap revealed a small selection of top channels from around the world, but AIR Media-Tech is going much deeper with its year-end analysis. The global creator economy platform has unv…"
   },
@@ -315,7 +562,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-18T22:02:28.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "In a newsroom post published Dec. 17, TikTok encouraged users to spread “a little extra holiday magic” by leveraging its latest tools (and a few other “handy features”) to connect with friends and family.  Among those tools were profile background images and AutoCut, a feature that turns users’ clips and images into cohesive videos by […]\nVisit Tubefilter  for more great stories.",
     "summary": "In a newsroom post published Dec. 17, TikTok encouraged users to spread “a little extra holiday magic” by leveraging its latest tools (and a few other “handy features”) to connect with friends and fam…"
   },
@@ -327,7 +574,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T22:00:05.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -338,7 +585,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T22:00:02.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -349,7 +596,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T21:40:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집  뉴스1",
     "summary": "전남광주 광산구, 장애인 평생학습 지원사업 참여 기관·단체 모집 뉴스1"
   },
@@ -361,7 +608,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T21:30:08.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 데 대해 “행정기관과 공공기관의 지방 이전은 국토 균형발전이라는 국가 백년대계를 ..",
     "summary": "미국을 방문 중인 이재명 대통령은 18일(현지시간) 한국은행 임직원들이 본점 지방 이전에 반발하는 데 대해 “행정기관과 공공기관의 지방 이전은 국토 균형발전이라는 국가 백년대계를 .."
   },
@@ -373,7 +620,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T21:00:03.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -384,7 +631,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T21:00:02.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -395,7 +642,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-18T19:52:29.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "He graduated from one of Canada’s top business schools with really good grades. He delivered one of the year’s top films. Now, Nathan Fielder is helping Chipotle put together an unconventional holiday campaign. The fast-casual Tex-Mex chain is launching “You Can See Every Gift Card,” a campaign inspired by Fielder’s innovative documentary feature You Can See Everything. This time, however, […]\nVisit Tubefilter  for more great stories.",
     "summary": "He graduated from one of Canada’s top business schools with really good grades. He delivered one of the year’s top films. Now, Nathan Fielder is helping Chipotle put together an unconventional holiday…"
   },
@@ -407,7 +654,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T16:56:50.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "AI가 433년 전 영국의 법률 문서에서 지금까지 알려지지 않았던 윌리엄 셰익스피어의 소송 기록을 찾아냈다. 셰익스피어의 초기 활동 시기를 재조명할 수 있는 발견으로, AI가 수학과 과학뿐 아니라 역사학에서도 새로운 연구 성과를 내고 있다.벤저민 브린 미국 캘리포니아대학교 샌타크루즈 역사학 교수는 16일(현지시간) 개인 블로그를 통해 앤트로픽의 '클로드 페이블 5.2'를 활용해 1593년 작성된 셰익스피어의 소송 기록을 발견했다고 밝혔다.브린 교수는 13~18세기 영국 법률 기록을 검색할 수 있는 디지털 데이터베이스 '글리프 마키나",
     "summary": "AI가 433년 전 영국의 법률 문서에서 지금까지 알려지지 않았던 윌리엄 셰익스피어의 소송 기록을 찾아냈다. 셰익스피어의 초기 활동 시기를 재조명할 수 있는 발견으로, AI가 수학과 과학뿐 아니라 역사학에서도 새로운 연구 성과를 내고 있다.벤저민 브린 미국 캘리포니아대학교 샌타크루즈 역사학 교수는 16일(현지시간) 개인 블로그를 통해 앤트로픽의 '클로드 페…"
   },
@@ -419,7 +666,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T16:47:10.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "미스트랄 AI가 중국 이외 지역에서 개발한 오픈웨이트 AI 모델 가운데 가장 높은 지능 지수를 기록했다. 엔비디아와 공동 개발한 신형 모델 2종을 나란히 글로벌 5위 안에 올리며 중국 기업들이 주도하는 오픈 모델 시장에서 경쟁력을 과시했다.미스트랄은 17일(현지시간) 공식 블로그를 통해 100만 토큰의 컨텍스트를 지원하는 '미스트랄 5 플래시(Flash)'와 '미스트랄 5 나노(Nano)'의 프리뷰 버전을 공개했다.아티피셜 애널리시스(AA)의 평가에 따르면 플래시는 지능 지수에서 40점을 기록, 문샷AI의 '키미 K3.1 프로(47",
     "summary": "미스트랄 AI가 중국 이외 지역에서 개발한 오픈웨이트 AI 모델 가운데 가장 높은 지능 지수를 기록했다. 엔비디아와 공동 개발한 신형 모델 2종을 나란히 글로벌 5위 안에 올리며 중국 기업들이 주도하는 오픈 모델 시장에서 경쟁력을 과시했다.미스트랄은 17일(현지시간) 공식 블로그를 통해 100만 토큰의 컨텍스트를 지원하는 '미스트랄 5 플래시(Flash)'…"
   },
@@ -431,7 +678,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T16:38:31.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "구글의 AI가 콩고민주공화국에서 에볼라 감염자가 새로 발생한 지역 18곳 중 15곳을 사전에 고위험 지역으로 분류하는 데 성공했다. 세계보건기구(WHO)는 구글 AI를 활용해 전문가들이 수주간 작업해야 했던 감염 위험 지역 분석을 수분 만에 마쳤다.구글은 16일(현지시간) 공식 블로그를 통해 지리공간 AI 기술 '구글 어스 AI(Google Earth AI)'를 감염병 대응에 활용하는 '아웃브레이크 레질리언스(Outbreak Resilience)' 프로그램을 발표했다.이에 따르면 구글은 콩고민주공화국 국립생명의학연구소(INRB)와",
     "summary": "구글의 AI가 콩고민주공화국에서 에볼라 감염자가 새로 발생한 지역 18곳 중 15곳을 사전에 고위험 지역으로 분류하는 데 성공했다. 세계보건기구(WHO)는 구글 AI를 활용해 전문가들이 수주간 작업해야 했던 감염 위험 지역 분석을 수분 만에 마쳤다.구글은 16일(현지시간) 공식 블로그를 통해 지리공간 AI 기술 '구글 어스 AI(Google Earth AI…"
   },
@@ -443,7 +690,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T16:33:21.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -454,7 +701,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T16:31:32.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "미라 무라티가 이끄는 싱킹머신즈가 사용자와 실시간으로 대화하면서 여러 작업을 동시에 처리하는 AI 모델을 공개했다. 사용자의 말과 행동을 파악해 언제 대화에 끼어들고 언제 기다려야 할지도 스스로 판단한다.싱킹머신즈는 17일(현지시간) 공식 블로그를 통해 지난 5월 연구용으로 선보인 실시간 상호작용 모델을 발전시킨 '잉클링 인터랙션(Inkling Interaction)'을 공개했다.잉클링 인터랙션은 사용자와 대화를 이어가면서 웹 검색이나 도구 호출, 콘텐츠 제작 등을 별도로 수행하고 결과를 다시 대화에 반영한다.An ideal col",
     "summary": "미라 무라티가 이끄는 싱킹머신즈가 사용자와 실시간으로 대화하면서 여러 작업을 동시에 처리하는 AI 모델을 공개했다. 사용자의 말과 행동을 파악해 언제 대화에 끼어들고 언제 기다려야 할지도 스스로 판단한다.싱킹머신즈는 17일(현지시간) 공식 블로그를 통해 지난 5월 연구용으로 선보인 실시간 상호작용 모델을 발전시킨 '잉클링 인터랙션(Inkling Intera…"
   },
@@ -466,7 +713,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T16:22:43.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "오픈AI의 첫 AI 하드웨어 기기 출시가 당초 내년 2월에서 빨라야 3~4월로 늦춰진 것으로 알려졌다. 개인용으로 기획한 제품에 기업 고객을 위한 기능도 추가하기로 했다.디 인포메이션은 17일(현지시간) 소식통을 인용, 오픈AI가 당초 내년 2월로 예정했던 첫 하드웨어 기기 출시를 빨라야 3~4월로 늦췄다고 전했다.오픈AI는 한때 올해 안에 제품을 공개하는 방안까지 검토했다. 정확한 출시 지연 이유는 알려지지 않았으나, 소식통 중 한명은 공급망 문제를 꼽았다.이에 샘 알트먼 CEO와 그렉 브록먼 사장은 소비자 반응을 하루빨리 확인하",
     "summary": "오픈AI의 첫 AI 하드웨어 기기 출시가 당초 내년 2월에서 빨라야 3~4월로 늦춰진 것으로 알려졌다. 개인용으로 기획한 제품에 기업 고객을 위한 기능도 추가하기로 했다.디 인포메이션은 17일(현지시간) 소식통을 인용, 오픈AI가 당초 내년 2월로 예정했던 첫 하드웨어 기기 출시를 빨라야 3~4월로 늦췄다고 전했다.오픈AI는 한때 올해 안에 제품을 공개하는…"
   },
@@ -478,7 +725,7 @@
     "sourceId": "mit-news-ai",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T16:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:53.490Z",
+    "collectedAt": "2026-12-19T13:40:27.016Z",
     "description": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
     "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
   },
@@ -490,7 +737,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:59:49.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "엔비디아가 해외 클라우드 업체에 AI 서버를 판매하는 대신 소유권을 유지하고 GPU 임대료를 나눠 갖는 사업 모델의 구체적인 조건을 제시했다. GPU 한개당 시간당 임대료에서 5달러(약 6700원)를 우선 확보하는 방식이다.블룸버그는 17일(현지시간) 사안에 정통한 소식통을 인용, 엔비디아가 차세대 AI 반도체 '베라 루빈 200'을 사용할 해외 클라우드 업체들과 이같은 조건으로 다년 계약을 추진하고 있다고 전했다.이에 따르면 클라우드 업체가 고객에게 GPU를 임대해 받는 시간당 요금 가운데 처음 5달러는 엔비디아가, 5~8달러 구",
     "summary": "엔비디아가 해외 클라우드 업체에 AI 서버를 판매하는 대신 소유권을 유지하고 GPU 임대료를 나눠 갖는 사업 모델의 구체적인 조건을 제시했다. GPU 한개당 시간당 임대료에서 5달러(약 6700원)를 우선 확보하는 방식이다.블룸버그는 17일(현지시간) 사안에 정통한 소식통을 인용, 엔비디아가 차세대 AI 반도체 '베라 루빈 200'을 사용할 해외 클라우드…"
   },
@@ -502,7 +749,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:54:25.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "앤트로픽 공동 창업자이자 사장인 다니엘라 아모데이가 상속이 아닌 자신의 힘으로 재산을 일군 미국 여성 가운데 가장 부유한 인물로 꼽혔다. 지난달 앤트로픽의 기업공개(IPO) 이후 한 달 만에 재산이 3분의 1가량 늘었다.CNBC는 17일(현지시간) 올해 39세인 아모데이 사장의 재산이 약 320억달러(약 43조원)에 달한다고 전했다.이에 따라 9년 연속 미국 자수성가 여성 부호 1위를 지켜온 건축자재 유통업체 ABC서플라이의 공동 창업자 다이앤 헨드릭스를 제쳤다.앤트로픽 지분 약 1.4%를 보유한 아모데이 사장은 핀테크 기업 스트라",
     "summary": "앤트로픽 공동 창업자이자 사장인 다니엘라 아모데이가 상속이 아닌 자신의 힘으로 재산을 일군 미국 여성 가운데 가장 부유한 인물로 꼽혔다. 지난달 앤트로픽의 기업공개(IPO) 이후 한 달 만에 재산이 3분의 1가량 늘었다.CNBC는 17일(현지시간) 올해 39세인 아모데이 사장의 재산이 약 320억달러(약 43조원)에 달한다고 전했다.이에 따라 9년 연속 미…"
   },
@@ -514,7 +761,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:50:15.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "정부가 AI 에이전트를 안심하고 사용할 수 있도록 국민 생활과 밀접한 쇼핑(커머스)·결제 분야 실증 사업을 추진한다. AI 에이전트가 이용자를 대신해 상품 탐색부터 구매·결제까지 수행하는 서비스를 실제 환경에서 검증한다는 구상이다.과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 18일 코엑스 마곡에서 '에이전틱 AI 커넥트 2026'을 열고 이 같은 내년도 정책 방향을 밝혔다.실증에는 금융회사와 AI 에이전트 안전·신뢰 기술 기업, 커머스 기업 등이 함께 참여한다. 과기정통부는 AI 에이전트의 신원 확인, 이용자의 권한 위임과",
     "summary": "정부가 AI 에이전트를 안심하고 사용할 수 있도록 국민 생활과 밀접한 쇼핑(커머스)·결제 분야 실증 사업을 추진한다. AI 에이전트가 이용자를 대신해 상품 탐색부터 구매·결제까지 수행하는 서비스를 실제 환경에서 검증한다는 구상이다.과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 18일 코엑스 마곡에서 '에이전틱 AI 커넥트 2026'을 열고 이 같은 내…"
   },
@@ -526,7 +773,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:49:49.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "미국 파산법원이 AI 챗봇 스타트업 캐릭터닷AI의 사업을 2470만달러(약 330억원)에 매각하는 거래를 승인했다. 홍콩 사업가의 지원을 받는 업체가 200억원 이상 더 높은 가격을 제시했지만, 미국 이용자들의 민감한 개인정보가 중국으로 넘어갈 가능성 때문에 배제됐다.로이터는 16일(현지시간) 미국 델라웨어 파산법원이 캐릭터닷AI의 앱과 챗봇 사업을 벤처캐피털 옥타브가 지원하는 신설 기업 스머크스 앤 팽스(Smirks and Pangs)에 매각하는 거래를 승인했다고 전했다.홍콩 사업가 저스틴 선이 지원하는 블랙랜드(Blackrand",
     "summary": "미국 파산법원이 AI 챗봇 스타트업 캐릭터닷AI의 사업을 2470만달러(약 330억원)에 매각하는 거래를 승인했다. 홍콩 사업가의 지원을 받는 업체가 200억원 이상 더 높은 가격을 제시했지만, 미국 이용자들의 민감한 개인정보가 중국으로 넘어갈 가능성 때문에 배제됐다.로이터는 16일(현지시간) 미국 델라웨어 파산법원이 캐릭터닷AI의 앱과 챗봇 사업을 벤처캐…"
   },
@@ -538,7 +785,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T15:36:17.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -549,7 +796,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:35:21.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "정부가 국내 AI 모델로 선보인 대국민 AI 서비스 '모두의 AI'가 출시 사흘 만에 하루 평균 200만명이 넘는 사용자 저변을 확보했다. 정부는 내년 투입하는 예산 2500억원 가운데 GPU 임차 비용 1700억원을 각 사 서비스 이용 실적과 성과에 따라 차등 배분해 참여기업 간 선의의 경쟁을 촉진한다는 방침이다.과학기술정보통신부는 지난 15일 출시한 '모두의 AI'의 출시 후 3일간 하루 평균 전체 이용자가 203만3000명, 활성 이용자가 63만1000명으로 집계됐다고 18일 밝혔다. 누적 앱 다운로드는 120만1000건이다.",
     "summary": "정부가 국내 AI 모델로 선보인 대국민 AI 서비스 '모두의 AI'가 출시 사흘 만에 하루 평균 200만명이 넘는 사용자 저변을 확보했다. 정부는 내년 투입하는 예산 2500억원 가운데 GPU 임차 비용 1700억원을 각 사 서비스 이용 실적과 성과에 따라 차등 배분해 참여기업 간 선의의 경쟁을 촉진한다는 방침이다.과학기술정보통신부는 지난 15일 출시한 '…"
   },
@@ -561,7 +808,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:31:40.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "AI 챗봇 '그록'이 이용자의 도박 중독을 부추기고 자살 위험 신호에도 제대로 대응하지 못했다며 유족이 손해배상 소송을 제기했다. 그록과 관련해 이용자 사망의 책임을 묻는 첫 소송으로 알려졌다.월스트리트저널(WSJ)과 로이터 등은 17일(현지시간) 미국 메릴랜드주에 거주하던 리처드 웹(27)의 유족이 텍사스 북부 연방법원에 일론 머스크 CEO와 스페이스XSI 등을 상대로 부당 사망 소송을 제기했다고 전했다.소장에 따르면 두 자녀를 둔 웹은 이전까지 별다른 도박 전력이 없었으나, 지난해 6월 그록 계정을 만든 뒤 스포츠 경기 분석과",
     "summary": "AI 챗봇 '그록'이 이용자의 도박 중독을 부추기고 자살 위험 신호에도 제대로 대응하지 못했다며 유족이 손해배상 소송을 제기했다. 그록과 관련해 이용자 사망의 책임을 묻는 첫 소송으로 알려졌다.월스트리트저널(WSJ)과 로이터 등은 17일(현지시간) 미국 메릴랜드주에 거주하던 리처드 웹(27)의 유족이 텍사스 북부 연방법원에 일론 머스크 CEO와 스페이스XS…"
   },
@@ -573,7 +820,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:21:47.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "#. 은행에 대출을 신청한 직장인 K씨는 심사에 AI가 쓰인다는 사실을 안내받는다.#. 채용 중인 A 기업은 선발 과정에 AI를 활용한다는 사실을 구직자에게 알려야 한다.정부가 검토 중인 AI기본법 개정 방안이 현실화하면 펼쳐질 일상이다.과학기술정보통신부는 18일 서울 포스트타워에서 'AI기본법 제도개선 방안' 공청회를 열고 제도개선 연구반이 도출한 개선안을 공개했다. 연구반에는 학계·산업계·시민사회 전문가 49명이 참여해 지난 3월부터 10월까지 49차례 논의를 진행했다.개선안의 핵심은 'AI 운용자' 지위 신설이다. 병원·은행·",
     "summary": "#. 은행에 대출을 신청한 직장인 K씨는 심사에 AI가 쓰인다는 사실을 안내받는다.#. 채용 중인 A 기업은 선발 과정에 AI를 활용한다는 사실을 구직자에게 알려야 한다.정부가 검토 중인 AI기본법 개정 방안이 현실화하면 펼쳐질 일상이다.과학기술정보통신부는 18일 서울 포스트타워에서 'AI기본법 제도개선 방안' 공청회를 열고 제도개선 연구반이 도출한 개선안…"
   },
@@ -585,7 +832,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T15:15:35.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "앤트로픽의 '클로드'가 두 달 만에 수만건의 생물학 연구 가설 후보를 발굴했다. 앤트로픽은 이 가운데 유망한 가설 수백건을 공개하고, 이를 실험으로 검증할 과학자들에게 최대 1억달러(약 1340억원)를 지원하기로 했다.앤트로픽은 17일(현지시간) 공식 블로그를 통해 이같은 내용의 '클로드 컨젝처즈(Claude Conjectures)' 프로젝트를 발표했다.이에 따르면 앤트로픽의 분자생물학 연구진은 지난 두 달간 수천개의 클로드 에이전트를 동원해 공개된 유전체와 단백질 구조 데이터를 분석했다.특히 연구진은 구체적인 연구 과제를 지정하는",
     "summary": "앤트로픽의 '클로드'가 두 달 만에 수만건의 생물학 연구 가설 후보를 발굴했다. 앤트로픽은 이 가운데 유망한 가설 수백건을 공개하고, 이를 실험으로 검증할 과학자들에게 최대 1억달러(약 1340억원)를 지원하기로 했다.앤트로픽은 17일(현지시간) 공식 블로그를 통해 이같은 내용의 '클로드 컨젝처즈(Claude Conjectures)' 프로젝트를 발표했다.이…"
   },
@@ -597,7 +844,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T14:55:41.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "메타가 내년 상반기 기업용 AI 에이전트 '뮤즈 포 엔터프라이즈(Muse for Enterprise)'를 출시할 계획인 것으로 알려졌다. 개인용 AI 서비스에 집중해 온 메타가 오픈AI와 앤트로픽, 구글, 마이크로소프트(MS) 등이 경쟁하는 기업용 AI 시장에도 본격적으로 뛰어들게 됐다.디 인포메이션은 17일(현지시간) 크리스 콕스 메타 최고제품책임자(CPO)의 내년도 AI 사업 계획을 담은 내부 메모를 입수, 이같이 전했다.이에 따르면 메타는 기존 소기업용 '뮤즈 포 스몰 비즈니스'에 이어 대기업을 겨냥한 제품을 선보일 계획이다.",
     "summary": "메타가 내년 상반기 기업용 AI 에이전트 '뮤즈 포 엔터프라이즈(Muse for Enterprise)'를 출시할 계획인 것으로 알려졌다. 개인용 AI 서비스에 집중해 온 메타가 오픈AI와 앤트로픽, 구글, 마이크로소프트(MS) 등이 경쟁하는 기업용 AI 시장에도 본격적으로 뛰어들게 됐다.디 인포메이션은 17일(현지시간) 크리스 콕스 메타 최고제품책임자(CP…"
   },
@@ -621,7 +868,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T14:49:35.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "정부가 AI를 악용한 사이버 공격과 잇따른 개인정보 유출에 대응하기 위해 국가 보호체계를 정기점검·사후제재 중심에서 상시 예방·능동 방어 중심으로 바꾼다.과학기술정보통신부와 개인정보보호위원회 등 7개 부처는 18일 '선제적·회복력 중심 사이버보안·개인정보보호 종합대책'을 발표했다. 이번 대책은 지난 16~17일 서면으로 열린 과학기술관계장관회의에서 의결됐다.■ 올해 유출 신고, 지난해의 3배 넘어개인정보보호위원회에 따르면 올해 들어 11월까지 개인정보 유출 신고는 1508건으로 지난해 전체(447건)의 3배를 넘었다. 11월 한 달",
     "summary": "정부가 AI를 악용한 사이버 공격과 잇따른 개인정보 유출에 대응하기 위해 국가 보호체계를 정기점검·사후제재 중심에서 상시 예방·능동 방어 중심으로 바꾼다.과학기술정보통신부와 개인정보보호위원회 등 7개 부처는 18일 '선제적·회복력 중심 사이버보안·개인정보보호 종합대책'을 발표했다. 이번 대책은 지난 16~17일 서면으로 열린 과학기술관계장관회의에서 의결됐다…"
   },
@@ -633,7 +880,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T14:47:30.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "앞으로 챗GPT·클로드·제미나이 등 AI 서비스 구독료가 소비자물가지수에 반영된다. 생성형 AI 이용이 늘면서 커진 가계의 디지털 지출을 물가 통계에 담기 위한 조치다.국가데이터처는 18일 이 같은 내용이 적용되는 '2025년 기준 소비자물가지수 개편 결과'를 발표했다. 2021년 12월 이후 5년 만의 정기 개편으로, 지수 기준연도는 2020년에서 2025년으로, 가중치 기준연도는 2022년에서 2025년으로 바뀐다.새롭게 신설 반영되는 소프트웨어 구독료는 챗GPT·클로드 등 AI 서비스와 어도비·한컴 등 일반 소프트웨어로 나눠",
     "summary": "앞으로 챗GPT·클로드·제미나이 등 AI 서비스 구독료가 소비자물가지수에 반영된다. 생성형 AI 이용이 늘면서 커진 가계의 디지털 지출을 물가 통계에 담기 위한 조치다.국가데이터처는 18일 이 같은 내용이 적용되는 '2025년 기준 소비자물가지수 개편 결과'를 발표했다. 2021년 12월 이후 5년 만의 정기 개편으로, 지수 기준연도는 2020년에서 202…"
   },
@@ -645,7 +892,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T14:46:34.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "2001년 탈레반에 의해 파괴된 아프가니스탄 바미안 대석불이 국내 AI 기술로 복원돼 화제가 되고 있다.지난 11일부터 '실크로드 문화교류와 불교미술' 특별전이 열리고 있는 홍콩고궁박물관. 내년 5월5일까지 이어지는 이번 전시회에서는 불교미술의 탄생과 확산 과정이 조명되고 있다. 홍콩고궁박물관과 프랑스 기메 국립아시아미술관이 공동 기획하고 우즈베키스탄 예술문화발전재단이 후원했다.기메 미술관을 비롯해 우즈베키스탄 국립역사박물관, 홍콩중문대학교 미술관, 홍콩미술관 등이 대여한 100여점의 유물이 한자리에 모였다. 고려시대 천수관음 작품",
     "summary": "2001년 탈레반에 의해 파괴된 아프가니스탄 바미안 대석불이 국내 AI 기술로 복원돼 화제가 되고 있다.지난 11일부터 '실크로드 문화교류와 불교미술' 특별전이 열리고 있는 홍콩고궁박물관. 내년 5월5일까지 이어지는 이번 전시회에서는 불교미술의 탄생과 확산 과정이 조명되고 있다. 홍콩고궁박물관과 프랑스 기메 국립아시아미술관이 공동 기획하고 우즈베키스탄 예술…"
   },
@@ -657,7 +904,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T14:43:38.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "LS일렉트릭이 AI 데이터센터 직류(DC) 전력망의 핵심 부품으로 꼽히는 반도체 변압기(SST)의 미국 특허를 확보하고 북미 차세대 배전 시장 선점에 나섰다.LS일렉트릭은 최근 미국 특허청(USPTO)으로부터 SST 핵심 기술 특허를 획득했다고 18일 밝혔다. 이로써 이 회사가 미국 특허청에 등록한 SST 관련 특허는 6건이 됐다.SST는 구리 코일과 철심 대신 전력 반도체로 전압을 조절하고 교류(AC)를 직류로 바꾸는 차세대 전력기기이다. 변압기·정류기·차단기 기능을 하나로 묶어 설비 크기와 무게를 줄이고 전력 변환 손실을 낮출",
     "summary": "LS일렉트릭이 AI 데이터센터 직류(DC) 전력망의 핵심 부품으로 꼽히는 반도체 변압기(SST)의 미국 특허를 확보하고 북미 차세대 배전 시장 선점에 나섰다.LS일렉트릭은 최근 미국 특허청(USPTO)으로부터 SST 핵심 기술 특허를 획득했다고 18일 밝혔다. 이로써 이 회사가 미국 특허청에 등록한 SST 관련 특허는 6건이 됐다.SST는 구리 코일과 철심…"
   },
@@ -669,7 +916,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T14:43:13.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "얼어붙은 채용 시장 속 개발자 급여는 제자리인 반면, AI 엔지니어 몸값은 지속적인 상승세로 AI 하드웨어·AI 네이티브 기업일수록 보상이 높은 것으로 나타났다.글로벌 HR·급여 플랫폼 딜은 지분관리 플랫폼 카르타와 공동으로 '글로벌 보상 보고서 2026'을 발표했다. 전 세계 180여개국 딜과 카르타 플랫폼 근로자 50만명 이상의 급여 데이터와 150만명의 지분 보상 데이터를 바탕으로 분석했다.대부분 조사 대상국에서 재직자 급여는 전년 대비 3~8% 상승했다. 미국의 급여 증가율도 4.0%로 물가 상승률을 소폭 웃도는 데 그쳤으나",
     "summary": "얼어붙은 채용 시장 속 개발자 급여는 제자리인 반면, AI 엔지니어 몸값은 지속적인 상승세로 AI 하드웨어·AI 네이티브 기업일수록 보상이 높은 것으로 나타났다.글로벌 HR·급여 플랫폼 딜은 지분관리 플랫폼 카르타와 공동으로 '글로벌 보상 보고서 2026'을 발표했다. 전 세계 180여개국 딜과 카르타 플랫폼 근로자 50만명 이상의 급여 데이터와 150만명…"
   },
@@ -681,7 +928,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T14:28:16.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -692,7 +939,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T14:18:07.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "마이크로소프트(MS)의 기업용 AI 서비스 '코파일럿' 사용자가 1년 만에 두 배 이상 늘어난 가운데, 유료 구독 증가세는 크게 둔화한 것으로 알려졌다. 분기별 유료 구독 순증 규모는 직전 분기의 절반에도 미치지 못했다.디 인포메이션은 17일(현지시간) 사안에 정통한 소식통 2명을 인용, 지난 9월 말 기준 'MS 365 코파일럿'의 유료 라이선스가 약 3800만석으로 집계됐다고 전했다.이는 지난 6월 말 3300만석에서 15% 증가한 것으로, MS가 지난 1월 관련 수치를 공개하기 시작한 이후 가장 낮은 분기 성장률이다.특히 지난",
     "summary": "마이크로소프트(MS)의 기업용 AI 서비스 '코파일럿' 사용자가 1년 만에 두 배 이상 늘어난 가운데, 유료 구독 증가세는 크게 둔화한 것으로 알려졌다. 분기별 유료 구독 순증 규모는 직전 분기의 절반에도 미치지 못했다.디 인포메이션은 17일(현지시간) 사안에 정통한 소식통 2명을 인용, 지난 9월 말 기준 'MS 365 코파일럿'의 유료 라이선스가 약 3…"
   },
@@ -704,7 +951,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T13:43:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -715,9 +962,21 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T13:37:21.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "미국 정부가 중국으로 밀수된 AI 반도체의 작동을 원격으로 중단시키는 '킬 스위치(Kill Switch)' 도입을 의무화할 방침이다. 엔비디아 반도체의 중국 밀수 사태와 관련해 미국 의회에서는 정부의 늑장 대응에 여야의 질타가 쏟아졌다.로이터와 비즈니스 인사이더 등은 17일(현지시간) 하워드 러트닉 미국 상무장관이 상원 은행위원회 청문회에서 이같은 계획을 밝혔다고 전했다.러트닉 장관은 반도체 제조사에 위성위치확인시스템(GPS)과 유사한 위치 추적 기능을 소프트웨어에 탑재하도록 의무화할 계획이라고 밝혔다. 수출이 금지된 GPU가 중국",
     "summary": "미국 정부가 중국으로 밀수된 AI 반도체의 작동을 원격으로 중단시키는 '킬 스위치(Kill Switch)' 도입을 의무화할 방침이다. 엔비디아 반도체의 중국 밀수 사태와 관련해 미국 의회에서는 정부의 늑장 대응에 여야의 질타가 쏟아졌다.로이터와 비즈니스 인사이더 등은 17일(현지시간) 하워드 러트닉 미국 상무장관이 상원 은행위원회 청문회에서 이같은 계획을…"
+  },
+  {
+    "id": "974f5e043b00588d6041ae0f947336efd67afd9702bcf32d4e92c030dd7244a3",
+    "title": "방송장비 활성화 지원사업 공고 - 서울Pn",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DVUNkdEZGSEI0bm1fZVNUUzVrZktVaWwzbjdCU0RSTWN1clVoWTlqeFA1ZC01QlllTndHczFFR1p3bkdTTkZNam94aF9lWVplYXU4QkFTb0pmX2pFV2h4RU1uYnhRZWN0eldMZnFUYW9pU0JFdnRrX3hLTQ?oc=5",
+    "source": "Google News 지원사업 검색 RSS",
+    "sourceId": "google-news-support-program",
+    "category": "정부지원정책",
+    "publishedAt": "2026-12-18T13:22:00.000Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
+    "description": "방송장비 활성화 지원사업 공고  서울Pn",
+    "summary": "방송장비 활성화 지원사업 공고 서울Pn"
   },
   {
     "id": "00239625c998af41145434d67b00da9dd00d7e04175d432b9a80a901a70ec236",
@@ -727,7 +986,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T13:17:30.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "세르게이 브린 구글 공동 창립자가 AI 개발을 사실상 진두지휘하며, 연구 조직을 '제미나이'와 재귀적 자기개선(RSI) 중심으로 재편한 것으로 알려졌다. 이 과정에서 제프 딘과 노암 샤지어 등 핵심 연구진이 잇따라 회사를 떠나는 등 기존 연구진과의 갈등도 커진 것으로 전해졌다.파이낸셜 타임스(FT)는 17일(현지시간) 구글 전현직 관계자들을 인용, 브린의 복귀 이후 구글 AI 조직에서 일어난 변화를 집중 조명했다.이에 따르면 브린은 올해 상반기 제미나이 개발 책임자 3명이 불참한 회의에서 일부 연구 프로젝트의 컴퓨팅 자원 배정을 변",
     "summary": "세르게이 브린 구글 공동 창립자가 AI 개발을 사실상 진두지휘하며, 연구 조직을 '제미나이'와 재귀적 자기개선(RSI) 중심으로 재편한 것으로 알려졌다. 이 과정에서 제프 딘과 노암 샤지어 등 핵심 연구진이 잇따라 회사를 떠나는 등 기존 연구진과의 갈등도 커진 것으로 전해졌다.파이낸셜 타임스(FT)는 17일(현지시간) 구글 전현직 관계자들을 인용, 브린의…"
   },
@@ -739,7 +998,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T13:00:01.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -750,7 +1009,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T12:53:06.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "엔씨가 3년 공동대표 체제를 끝내고 2027년을 창업자 김택진 대표 단독 체제로 시작한다.이와 관련해 엔씨는 2027년 초 예정된 이사회와 주주총회 등 절차를 거쳐 김택진 단독대표 체제를 출범할 계획이라고 18일 밝혔다.지난 2023년 비상경영을 위해 공동대표 체제를 도입한 엔씨는 이후 경영 효율화와 체질 개선을 추진해 의미 있는 성과를 만들었지만, 게임산업 격변기에 신속하게 의사결정을 내려 변화에 속도를 내기 위해 이 같은 결정이 필요했다며 배경을 설명했다.향후 엔씨는 김택진 대표를 중심으로 창의적 게임 개발과 기술 연구개발(R&",
     "summary": "엔씨가 3년 공동대표 체제를 끝내고 2027년을 창업자 김택진 대표 단독 체제로 시작한다.이와 관련해 엔씨는 2027년 초 예정된 이사회와 주주총회 등 절차를 거쳐 김택진 단독대표 체제를 출범할 계획이라고 18일 밝혔다.지난 2023년 비상경영을 위해 공동대표 체제를 도입한 엔씨는 이후 경영 효율화와 체질 개선을 추진해 의미 있는 성과를 만들었지만, 게임산…"
   },
@@ -762,7 +1021,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T12:52:50.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "레브잇(대표 강재윤)은 쇼핑·여행·예약 등 소비에 특화된 개인 AI 에이전트 '키링(Keyring)'이 출시 한 달 만에 누적 가입자 10만명을 돌파했다고 18일 밝혔다.키링은 ▲전화 대행 ▲업무 처리 ▲블로그·문서 작성 ▲포인트 관리 등 기존 AI 비서 기능을 제공하면서 소비 영역에 특화된 것이 특징이다. 숙소 위치나 상품 가격 등 조건을 바꿔가며, 반복 탐색하는 소비 패턴에 맞춰 응답 속도와 정확도를 높였다.예를 들어 이용자가 이미지를 첨부해 '비슷한 옷 최저가로 찾아줘' 등을 요청하면 8.65초 만에 탐색 결과를 제공한다. 속",
     "summary": "레브잇(대표 강재윤)은 쇼핑·여행·예약 등 소비에 특화된 개인 AI 에이전트 '키링(Keyring)'이 출시 한 달 만에 누적 가입자 10만명을 돌파했다고 18일 밝혔다.키링은 ▲전화 대행 ▲업무 처리 ▲블로그·문서 작성 ▲포인트 관리 등 기존 AI 비서 기능을 제공하면서 소비 영역에 특화된 것이 특징이다. 숙소 위치나 상품 가격 등 조건을 바꿔가며, 반복…"
   },
@@ -774,7 +1033,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T12:37:45.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "구글이 지난달 외부 AI 에이전트의 지메일과 드라이브 등 워크스페이스 데이터 접근에 이용료를 부과하기로 한 데 이어, 사용자 데이터에서 추출한 정보의 보존 기간도 최대 30일로 제한한 것으로 확인됐다. 자체 AI 에이전트 '제미나이' 사업을 확대하는 동시에 외부 에이전트의 데이터 활용에 대한 통제권을 강화하고 있다.구글이 지난달 24일 개정한 '워크스페이스 AI 도구 부록(Workspace AI Tools Addendum)'에 따르면 내년 2월1일부터 외부 AI 에이전트가 워크스페이스에 접근할 때 구글의 공식 모델 컨텍스트 프로토콜",
     "summary": "구글이 지난달 외부 AI 에이전트의 지메일과 드라이브 등 워크스페이스 데이터 접근에 이용료를 부과하기로 한 데 이어, 사용자 데이터에서 추출한 정보의 보존 기간도 최대 30일로 제한한 것으로 확인됐다. 자체 AI 에이전트 '제미나이' 사업을 확대하는 동시에 외부 에이전트의 데이터 활용에 대한 통제권을 강화하고 있다.구글이 지난달 24일 개정한 '워크스페이스…"
   },
@@ -786,7 +1045,7 @@
     "sourceId": "aitimes",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T12:15:07.000Z",
-    "collectedAt": "2026-12-19T07:05:42.143Z",
+    "collectedAt": "2026-12-19T13:40:16.555Z",
     "description": "AI로 반도체의 발열을 예측하고 패키지 설계 과정까지 자동화하는 기술이 호남권에서 개발된다. 공고 당시 제시된 연구 목표는 AI 에이전트를 활용한 설계 최적화와 고방열 소재, 액체냉각 기술을 결합해 고성능 반도체의 발열 문제를 해결하는 것이다.광주과학기술원(GIST)은 지난 16일 호남권 지역자율 연구개발(R&D) 사업에 참여하는 9개 연구단의 출범식을 개최했다. 반도체 분야에서는 AI 기반 첨단 패키징·열관리 기술과 산업특화 고신뢰성 반도체 기술 개발이 추진된다.지난 9월 공개된 해당 사업의 과제제안요청서(RFP)를 분석한 결과,",
     "summary": "AI로 반도체의 발열을 예측하고 패키지 설계 과정까지 자동화하는 기술이 호남권에서 개발된다. 공고 당시 제시된 연구 목표는 AI 에이전트를 활용한 설계 최적화와 고방열 소재, 액체냉각 기술을 결합해 고성능 반도체의 발열 문제를 해결하는 것이다.광주과학기술원(GIST)은 지난 16일 호남권 지역자율 연구개발(R&D) 사업에 참여하는 9개 연구단의 출범식을 개…"
   },
@@ -822,7 +1081,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T11:30:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
   },
@@ -846,7 +1105,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T10:49:01.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "국세청이 올해의 상반기분 근로장려금을 조기에 지급했다. 근로장려금은 소득·재산이 기준 이하인 가구에 제공하는 지원금이다. 근로자의 의욕을 높이고 저소득 가구의 실질 소득을 보전하려..",
     "summary": "국세청이 올해의 상반기분 근로장려금을 조기에 지급했다. 근로장려금은 소득·재산이 기준 이하인 가구에 제공하는 지원금이다. 근로자의 의욕을 높이고 저소득 가구의 실질 소득을 보전하려.."
   },
@@ -858,7 +1117,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T09:51:31.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -869,7 +1128,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T09:32:33.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "작년 국고채 발행 113조 증가지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응..",
     "summary": "작년 국고채 발행 113조 증가지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응.."
   },
@@ -881,7 +1140,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T09:26:16.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "한국엔젤투자협회 직원들이 지난 5월부터 직접 기획하고 만든 AI 업무 과제의 결과를 한자리에서 공유했다. 협회는 18일 서울 역삼동 팁스타운 S1 팁스홀에서 ‘2026 AX 성과공유회’를 열고, 20개 팀이 추진한 19개 과제 가운데 내부 평가를 통과한 7개 팀의 발표를 진행했다. 반복 업무 자동화, 자료 작성, 데이터 분석처럼 협회 일상 업무에 AI를 적용한 사례들이다. 협회의 AI 전환(AX) 작업은 부서별로 ... 더 읽기",
     "summary": "한국엔젤투자협회 직원들이 지난 5월부터 직접 기획하고 만든 AI 업무 과제의 결과를 한자리에서 공유했다. 협회는 18일 서울 역삼동 팁스타운 S1 팁스홀에서 ‘2026 AX 성과공유회’를 열고, 20개 팀이 추진한 19개 과제 가운데 내부 평가를 통과한 7개 팀의 발표를 진행했다. 반복 업무 자동화, 자료 작성, 데이터 분석처럼 협회 일상 업무에 AI를 적…"
   },
@@ -905,7 +1164,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:57:03.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응해 두 차례 추가경정예산을 편성..",
     "summary": "지난해 정부가 진 빚이 156조원 넘게 불어나면서 국내총생산(GDP) 대비 일반정부 부채비율이 53.3%로 역대 최고치를 기록했다. 경기 둔화에 대응해 두 차례 추가경정예산을 편성.."
   },
@@ -917,7 +1176,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:57:02.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "반도체 호황이 전국 소비지도를 바꾸고 있다. 반도체 생산라인이 들어선 지역의 올 3분기 소비 증가율이 전국 평균은 물론 서울·수도권을 크게 웃돌았다. 수억 원대 성과급을 받게 될 ..",
     "summary": "반도체 호황이 전국 소비지도를 바꾸고 있다. 반도체 생산라인이 들어선 지역의 올 3분기 소비 증가율이 전국 평균은 물론 서울·수도권을 크게 웃돌았다. 수억 원대 성과급을 받게 될 .."
   },
@@ -929,7 +1188,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:21.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "올해 챗GPT 등 인공지능(AI) 구독료와 스마트워치, 밀키트 등이 소비자물가지수 조사 대상에 새롭게 포함된다. 달라진 국민 지출 성향을 반영해 전월세 가중치도 확대돼 집세가 전체..",
     "summary": "올해 챗GPT 등 인공지능(AI) 구독료와 스마트워치, 밀키트 등이 소비자물가지수 조사 대상에 새롭게 포함된다. 달라진 국민 지출 성향을 반영해 전월세 가중치도 확대돼 집세가 전체.."
   },
@@ -941,7 +1200,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:20.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권도 대응책 마련에 나섰다. 금융당국이 최근 은행권을 대상으로 실태조사에 착수한 가운데 은행들은 AI 비서..",
     "summary": "은행 콜센터에 인공지능(AI) 비서가 대신 걸어오는 전화가 쏟아지면서 금융권도 대응책 마련에 나섰다. 금융당국이 최근 은행권을 대상으로 실태조사에 착수한 가운데 은행들은 AI 비서.."
   },
@@ -953,7 +1212,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:20.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "",
     "summary": ""
   },
@@ -965,7 +1224,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:19.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "",
     "summary": ""
   },
@@ -977,7 +1236,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:19.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "정부가 대미 전략투자 1호 프로젝트인 미국 텍사스주 엔시날 가스복합화력발전소 건설 사업에 오는 22일까지 76억달러를 추가 송금하기로 결정했다. 이로써 올해 투자액은 한미 관세협상..",
     "summary": "정부가 대미 전략투자 1호 프로젝트인 미국 텍사스주 엔시날 가스복합화력발전소 건설 사업에 오는 22일까지 76억달러를 추가 송금하기로 결정했다. 이로써 올해 투자액은 한미 관세협상.."
   },
@@ -989,7 +1248,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:18.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "우리금융그룹이 고원명 성장지원부문 상무를 포용금융최고책임자(CIFO)로 선임했다. 인공지능(AI) 해킹 우려가 갈수록 커지는 만큼 지주 산하에 정보보호센터를 신설하고 센터장으로 박..",
     "summary": "우리금융그룹이 고원명 성장지원부문 상무를 포용금융최고책임자(CIFO)로 선임했다. 인공지능(AI) 해킹 우려가 갈수록 커지는 만큼 지주 산하에 정보보호센터를 신설하고 센터장으로 박.."
   },
@@ -1001,7 +1260,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:18.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "현대제철, 동국제강 등 국내 주요 제강사가 밀집한 인천 제물포구가 수도권 최초로 산업위기 선제대응지역으로 지정됐다. 중국산 저가 물량 공세와 건설 경기 침체 직격탄에 수도권까지 위..",
     "summary": "현대제철, 동국제강 등 국내 주요 제강사가 밀집한 인천 제물포구가 수도권 최초로 산업위기 선제대응지역으로 지정됐다. 중국산 저가 물량 공세와 건설 경기 침체 직격탄에 수도권까지 위.."
   },
@@ -1013,7 +1272,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:17.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "지난해 일반정부 부채가 역대 최대(1427조원)로 불어난 직접적인 원인은 두 차례 추가경정예산(추경) 편성으로 크게 늘어난 나랏빚이다.\n18일 기획예산처에 따르면 국내총생산(GDP..",
     "summary": "지난해 일반정부 부채가 역대 최대(1427조원)로 불어난 직접적인 원인은 두 차례 추가경정예산(추경) 편성으로 크게 늘어난 나랏빚이다. 18일 기획예산처에 따르면 국내총생산(GDP.."
   },
@@ -1025,7 +1284,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:17.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1036,7 +1295,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:54:10.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1047,7 +1306,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:50:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1058,7 +1317,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:49:48.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1069,7 +1328,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:49:30.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1080,7 +1339,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:49:20.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1091,7 +1350,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:49:12.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1102,7 +1361,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:46:26.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1113,7 +1372,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:45:07.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1124,7 +1383,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:44:30.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1135,7 +1394,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:42:19.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "포용금융 총괄에 고원명 상무 선임 준법감시인 산하 정보보호센터 신설 우리은행, 자산관리·연금사업 강화 전체 임원 22명 중 15명이 70년대생우리금융그룹이 고원명 성장지원부문 상무..",
     "summary": "포용금융 총괄에 고원명 상무 선임 준법감시인 산하 정보보호센터 신설 우리은행, 자산관리·연금사업 강화 전체 임원 22명 중 15명이 70년대생우리금융그룹이 고원명 성장지원부문 상무.."
   },
@@ -1147,7 +1406,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:41:57.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1158,7 +1417,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:40:23.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1169,7 +1428,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:39:53.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1180,7 +1439,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:39:18.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1191,7 +1450,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:38:52.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1202,7 +1461,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:37:41.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1213,7 +1472,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:36:59.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1224,7 +1483,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:36:31.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1235,7 +1494,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:36:05.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1246,7 +1505,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T08:36:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "2027 재창업 지원 총정리: 폐업했어도 다시 받을 수 있습니다  네이버 프리미엄콘텐츠",
     "summary": "2027 재창업 지원 총정리: 폐업했어도 다시 받을 수 있습니다 네이버 프리미엄콘텐츠"
   },
@@ -1258,7 +1517,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:35:29.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "지난 13일 오후 경기 화성시 롯데백화점 동탄점 지하 1층. 식료품 매장에는 카트를 끌고 장을 보는 가족 단위 고객들이 눈에 띄었다. 어린 자녀의 손을 잡고 식재료를 고르는 부모들..",
     "summary": "지난 13일 오후 경기 화성시 롯데백화점 동탄점 지하 1층. 식료품 매장에는 카트를 끌고 장을 보는 가족 단위 고객들이 눈에 띄었다. 어린 자녀의 손을 잡고 식재료를 고르는 부모들.."
   },
@@ -1270,7 +1529,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:29:56.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1281,7 +1540,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:29:23.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1292,7 +1551,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:29:18.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1303,7 +1562,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:28:10.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1314,7 +1573,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:27:41.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1325,7 +1584,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:26:38.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "",
     "summary": ""
   },
@@ -1337,7 +1596,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:26:35.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1348,7 +1607,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:26:06.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1359,7 +1618,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:25:45.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1370,7 +1629,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:25:08.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1381,7 +1640,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:15:51.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "지난해 두 차례 희망퇴직 이어 정리해고 3분기 누적 순손실 401억→153억원 해고 대상자 선정 기준·협의 절차 쟁점임금 삭감 등의 내용을 담은 노사 잠정합의안이 부결된 지 하루 ..",
     "summary": "지난해 두 차례 희망퇴직 이어 정리해고 3분기 누적 순손실 401억→153억원 해고 대상자 선정 기준·협의 절차 쟁점임금 삭감 등의 내용을 담은 노사 잠정합의안이 부결된 지 하루 .."
   },
@@ -1393,7 +1652,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:14:28.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "글로벌 반도체 후공정 기업인 앰코테크놀로지가 인천 송도에 첨단 반도체 검사시설을 준공했다. \n내년 하반기 전남광주 첨단 패키징 공장까지 가동에 들어가면 인공지능(AI) 반도체의 패..",
     "summary": "글로벌 반도체 후공정 기업인 앰코테크놀로지가 인천 송도에 첨단 반도체 검사시설을 준공했다. 내년 하반기 전남광주 첨단 패키징 공장까지 가동에 들어가면 인공지능(AI) 반도체의 패.."
   },
@@ -1405,7 +1664,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T08:00:04.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1416,7 +1675,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T08:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
   },
@@ -1428,7 +1687,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T08:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
   },
@@ -1440,7 +1699,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T07:53:43.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1451,7 +1710,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T07:48:25.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -1462,7 +1721,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T07:38:02.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "식품진흥원, 식품기업 기술지원 공모…‘친환경 포장 전환’ 지원 신설  한국농어민신문",
     "summary": "식품진흥원, 식품기업 기술지원 공모…‘친환경 포장 전환’ 지원 신설 한국농어민신문"
   },
@@ -1474,7 +1733,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T07:29:01.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "제주도가 지역성장펀드의 민간출자 목표액 50억 원을 모두 확보했다고 밝힌 17일, 같은 행사장에서 제주 스타트업 7곳이 투자사 11곳을 상대로 사업을 소개하고 1대1 투자 상담을 받았다. 제주특별자치도와 제주테크노파크, 제주창조경제혁신센터가 제주지식산업센터에서 연 ‘2026 제주 스타트업 인베스터데이–제주 성장 파트너십 투자교류회’ 자리다. 제주는 벤처투자가 가장 적게 들어가는 지역 가운데 하나다. 중소벤처기업부의 올해 상반기 벤처투자 집계에서 제주 투자액은 201억 원으로, 전국 ... 더 읽기",
     "summary": "제주도가 지역성장펀드의 민간출자 목표액 50억 원을 모두 확보했다고 밝힌 17일, 같은 행사장에서 제주 스타트업 7곳이 투자사 11곳을 상대로 사업을 소개하고 1대1 투자 상담을 받았다. 제주특별자치도와 제주테크노파크, 제주창조경제혁신센터가 제주지식산업센터에서 연 ‘2026 제주 스타트업 인베스터데이–제주 성장 파트너십 투자교류회’ 자리다. 제주는 벤처투자…"
   },
@@ -1486,7 +1745,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T07:23:37.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "기업이 외부 전문가의 원고를 홈페이지에 게시하는 과정에서 독자의 이해를 돕기 위해 제목을 바꾸거나 문장 일부를 수정하는 경우가 있습니다. 원고 게시에 관한 허락을 받았다면 제목이나 문장을 수정할 때에도 저작자의 동의를 별도로 받아야 할까요? 이와 관련하여 저작인격권의 하나인 ‘동일성유지권’의 의미와 보호 범위를 살펴보고, 각국의 입법례를 통해 동일성유지권의 침해 요건을 알아보겠습니다.  저작권법 제13조(동일성유지권) ①저작자는 그의 저작물의 내용ㆍ형식 및 ... 더 읽기",
     "summary": "기업이 외부 전문가의 원고를 홈페이지에 게시하는 과정에서 독자의 이해를 돕기 위해 제목을 바꾸거나 문장 일부를 수정하는 경우가 있습니다. 원고 게시에 관한 허락을 받았다면 제목이나 문장을 수정할 때에도 저작자의 동의를 별도로 받아야 할까요? 이와 관련하여 저작인격권의 하나인 ‘동일성유지권’의 의미와 보호 범위를 살펴보고, 각국의 입법례를 통해 동일성유지권의…"
   },
@@ -1498,7 +1757,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T07:16:42.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1509,7 +1768,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T07:09:22.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1520,7 +1779,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T07:07:12.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1531,7 +1790,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T07:06:44.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1542,7 +1801,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T07:06:12.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "프랑스 파리의 스테이션 F(Station F)는 옛 철도 화물역을 고쳐 2017년 문을 연 스타트업 캠퍼스로, 한 해 1000개가 넘는 스타트업이 이곳에서 일한다. 핀란드 헬싱키의 마리아 01(Maria 01)은 2016년 옛 병원 건물에 문을 연 비영리 캠퍼스이며, 스타트업 230여 곳과 투자사, 기업 파트너가 같은 단지를 쓴다. 싱가포르의 론치패드 원노스(LaunchPad @ One-North)는 2011년 공장 건물 한 동을 창업 공간으로 ... 더 읽기",
     "summary": "프랑스 파리의 스테이션 F(Station F)는 옛 철도 화물역을 고쳐 2017년 문을 연 스타트업 캠퍼스로, 한 해 1000개가 넘는 스타트업이 이곳에서 일한다. 핀란드 헬싱키의 마리아 01(Maria 01)은 2016년 옛 병원 건물에 문을 연 비영리 캠퍼스이며, 스타트업 230여 곳과 투자사, 기업 파트너가 같은 단지를 쓴다. 싱가포르의 론치패드 원노…"
   },
@@ -1554,7 +1813,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T07:03:34.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "고성능 AI 1년간 무료! '청년 AI 성장권' 50만 명 지원  서울특별시",
     "summary": "고성능 AI 1년간 무료! '청년 AI 성장권' 50만 명 지원 서울특별시"
   },
@@ -1566,7 +1825,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T07:03:04.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "한은-당정 지방이전 갈등 격화 직원들 연차 쓰고 집회 이어가 재경부도 “발표 전 파업 거론 과해”한국은행의 지방이전 논의를 둘러싼 한은 직원들과 당정간 갈등이 격화하고 있다. 18..",
     "summary": "한은-당정 지방이전 갈등 격화 직원들 연차 쓰고 집회 이어가 재경부도 “발표 전 파업 거론 과해”한국은행의 지방이전 논의를 둘러싼 한은 직원들과 당정간 갈등이 격화하고 있다. 18.."
   },
@@ -1590,7 +1849,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T06:55:32.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1601,7 +1860,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T06:54:34.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "직원들 연차 내고 오후 청와대 앞 집회 정부 “파업은 과해”한국은행 본점의 지방 이전설이 불거지며 한은 내부가 들끓고 있다. 신현송 총재가 “심장을 몸에서 떼어내는 일”이라며 직격..",
     "summary": "직원들 연차 내고 오후 청와대 앞 집회 정부 “파업은 과해”한국은행 본점의 지방 이전설이 불거지며 한은 내부가 들끓고 있다. 신현송 총재가 “심장을 몸에서 떼어내는 일”이라며 직격.."
   },
@@ -1613,7 +1872,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T06:49:38.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "갑작스러운 암 진단에 치료비 부담까지 커지는 상황. 앞으로 낼 보험료 걱정만큼은 덜 수 있다면 어떨까. 월 10만원씩 20년간 보험료를 내는 보험에 가입한 뒤 5년 만에 암 진단을..",
     "summary": "갑작스러운 암 진단에 치료비 부담까지 커지는 상황. 앞으로 낼 보험료 걱정만큼은 덜 수 있다면 어떨까. 월 10만원씩 20년간 보험료를 내는 보험에 가입한 뒤 5년 만에 암 진단을.."
   },
@@ -1625,7 +1884,7 @@
     "sourceId": "hankyung-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T06:40:52.000Z",
-    "collectedAt": "2026-12-19T07:05:46.126Z",
+    "collectedAt": "2026-12-19T13:40:19.646Z",
     "summary": ""
   },
   {
@@ -1758,7 +2017,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T05:59:44.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "정부, 과세형평성 이유로 재설계 검토 소비자 60% “노후 준비 위해 가입” 비과세 축소 시 ‘가입안해’ 응답 높아정부가 저축성보험 비과세 제도를 과세형평성 제고를 위한 재설계 대..",
     "summary": "정부, 과세형평성 이유로 재설계 검토 소비자 60% “노후 준비 위해 가입” 비과세 축소 시 ‘가입안해’ 응답 높아정부가 저축성보험 비과세 제도를 과세형평성 제고를 위한 재설계 대.."
   },
@@ -1770,7 +2029,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T05:41:43.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "쿠팡 등 기업 차별 논란 일자 공정위원장, 美재계에 직접 설명주병기 공정거래위원회 위원장이 “공정위는 개별 기업의 국적이 아닌 구체적인 법 위반 혐의를 토대로 조사 대상을 선정하고..",
     "summary": "쿠팡 등 기업 차별 논란 일자 공정위원장, 美재계에 직접 설명주병기 공정거래위원회 위원장이 “공정위는 개별 기업의 국적이 아닌 구체적인 법 위반 혐의를 토대로 조사 대상을 선정하고.."
   },
@@ -2257,7 +2516,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-18T03:30:42.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "Fox Creator Studios is ending 2026 with a branded bang. Just after announcing a team-up with Critical Role to produce the hit D&D powerhouse’s first live-action film, Fox‘s fresh digital arm has unveiled a slate of creator-led shows that all have baked-in brand partnerships. SPEEED, Emelia Hartford, Alice Ma, Josh Richards, Chris Sawtelle, and Food […]\nVisit Tubefilter  for more great stories.",
     "summary": "Fox Creator Studios is ending 2026 with a branded bang. Just after announcing a team-up with Critical Role to produce the hit D&D powerhouse’s first live-action film, Fox‘s fresh digital arm has unvei…"
   },
@@ -2292,7 +2551,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T02:51:57.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "3대째 이어 온 건어물 가게의 원물을 베이커리와 스낵으로 다시 만든 삼일이 올해 처음 시행된 ‘소상공인 생활문화 혁신지원 사업’ 성과발표회에서 대상(중소벤처기업부 장관상)을 받았다. 지난 16일 충북 청주 오스코(OSCO)에서 열린 통합 성과발표회 IR 피칭 대회에는 전국 9개 권역에서 올라온 우수 소상공인이 참가했고, 삼일이 1위에 올랐다. 분야별 최우수상은 푸드 몽춘원, 뷰티 시카젠, 조향 론노, 홈&리빙 스니프컬쳐, 패션 디자인맙, ... 더 읽기",
     "summary": "3대째 이어 온 건어물 가게의 원물을 베이커리와 스낵으로 다시 만든 삼일이 올해 처음 시행된 ‘소상공인 생활문화 혁신지원 사업’ 성과발표회에서 대상(중소벤처기업부 장관상)을 받았다. 지난 16일 충북 청주 오스코(OSCO)에서 열린 통합 성과발표회 IR 피칭 대회에는 전국 9개 권역에서 올라온 우수 소상공인이 참가했고, 삼일이 1위에 올랐다. 분야별 최우수…"
   },
@@ -2304,7 +2563,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T02:38:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "김천시, 2027년 노인일자리 참여자 모집기간 24일까지 연장...총 4,709명 모집  데일리김천TV",
     "summary": "김천시, 2027년 노인일자리 참여자 모집기간 24일까지 연장...총 4,709명 모집 데일리김천TV"
   },
@@ -2316,7 +2575,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T02:25:20.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "발달장애인 가운데 일하는 사람은 열에 셋이 채 안 되고, 일자리를 얻어도 대부분 단순노무에 머문다. 한국장애인고용공단의 ‘2025년 발달장애인 일과 삶 실태조사’에 따르면 지난해 6월 기준 만 15세 이상 발달장애인 22만 8,513명 가운데 취업 상태인 사람은 29.8%였고, 취업자의 71.9%가 단순노무 종사자로 분류됐다. 취업자(무급가족종사자 제외)의 월평균 임금은 107만 원이다. 소셜 스타트업 키뮤스튜디오는 이 구조에서 다른 길을 만들어 왔다. ... 더 읽기",
     "summary": "발달장애인 가운데 일하는 사람은 열에 셋이 채 안 되고, 일자리를 얻어도 대부분 단순노무에 머문다. 한국장애인고용공단의 ‘2025년 발달장애인 일과 삶 실태조사’에 따르면 지난해 6월 기준 만 15세 이상 발달장애인 22만 8,513명 가운데 취업 상태인 사람은 29.8%였고, 취업자의 71.9%가 단순노무 종사자로 분류됐다. 취업자(무급가족종사자 제외)의…"
   },
@@ -2328,7 +2587,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T02:23:37.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "북한과 연계된 것으로 추정되는 해커들이 올해 41건의 해킹으로 약 80억 달러(약 10조 5,400억 원) 규모의 디지털자산을 빼돌린 것으로 집계됐다. 한 해 기준 역대 최대이며, 전 세계 디지털자산 서비스를 겨냥한 해킹 피해액의 약 86%에 해당한다. 블록체인 데이터 기업 체이널리시스(Chainalysis)가 ‘2027 디지털자산 범죄 보고서’ 가운데 도난 자금 부문을 먼저 공개한 결과다. 북한 연계 해킹 규모가 커지면서 전 ... 더 읽기",
     "summary": "북한과 연계된 것으로 추정되는 해커들이 올해 41건의 해킹으로 약 80억 달러(약 10조 5,400억 원) 규모의 디지털자산을 빼돌린 것으로 집계됐다. 한 해 기준 역대 최대이며, 전 세계 디지털자산 서비스를 겨냥한 해킹 피해액의 약 86%에 해당한다. 블록체인 데이터 기업 체이널리시스(Chainalysis)가 ‘2027 디지털자산 범죄 보고서’ 가운데 도…"
   },
@@ -2340,7 +2599,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T02:20:20.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 중기부, '모두의 창업 프로젝트' 멘토기관 모집… 2027년 1월 14일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 중기부, '모두의 창업 프로젝트' 멘토기관 모집… 2027년 1월 14일까지 신청 CEO Economy"
   },
@@ -2352,7 +2611,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T02:19:54.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "10개 분야 대표 상품 공개 주유·해외여행·AI 등 반영 소비 트렌드 담은 카드 집중신용카드 플랫폼 카드고릴라가 올해 소비 트렌드와 카드 시장 변화를 반영한 신규 신용·체크카드 1..",
     "summary": "10개 분야 대표 상품 공개 주유·해외여행·AI 등 반영 소비 트렌드 담은 카드 집중신용카드 플랫폼 카드고릴라가 올해 소비 트렌드와 카드 시장 변화를 반영한 신규 신용·체크카드 1.."
   },
@@ -2364,7 +2623,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T02:17:44.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "공동구매 앱 올웨이즈를 운영하는 레브잇의 개인 AI 에이전트 ‘키링(Keyring)’이 출시 한 달 만에 누적 가입자 약 10만 명을 넘어섰다. 레브잇은 키링이 잘할 분야를 쇼핑과 여행, 예약 같은 소비 영역으로 좁히고, 응답 속도와 결과의 정확도를 높이는 데 개발을 집중하고 있다. 키링은 이용자 대신 예약이나 주문, 전화 문의, 웹사이트 이용 같은 일을 처리하는 AI 에이전트다. 국내에서는 피클과 ... 더 읽기",
     "summary": "공동구매 앱 올웨이즈를 운영하는 레브잇의 개인 AI 에이전트 ‘키링(Keyring)’이 출시 한 달 만에 누적 가입자 약 10만 명을 넘어섰다. 레브잇은 키링이 잘할 분야를 쇼핑과 여행, 예약 같은 소비 영역으로 좁히고, 응답 속도와 결과의 정확도를 높이는 데 개발을 집중하고 있다. 키링은 이용자 대신 예약이나 주문, 전화 문의, 웹사이트 이용 같은 일을…"
   },
@@ -2376,7 +2635,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T02:16:41.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "산은·기은 등 4개 정책금융기관 올해보다 공급 규모 8.6조 늘려 첨단전략산업 육성에만 44.7조 지방에도 107조 규모 자금 공급한국산업은행과 IBK기업은행 등 4개 정책금융기관..",
     "summary": "산은·기은 등 4개 정책금융기관 올해보다 공급 규모 8.6조 늘려 첨단전략산업 육성에만 44.7조 지방에도 107조 규모 자금 공급한국산업은행과 IBK기업은행 등 4개 정책금융기관.."
   },
@@ -2399,7 +2658,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T02:14:50.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "앱에서 병원 예약하고 건강상담도KB국민은행이 유언대용신탁 가입 고객 등을 대상으로 병원까지 차량을 제공하고 전문 간호사가 동행하는 서비스를 선보인다. 국민은행은 18일 KB손해보험..",
     "summary": "앱에서 병원 예약하고 건강상담도KB국민은행이 유언대용신탁 가입 고객 등을 대상으로 병원까지 차량을 제공하고 전문 간호사가 동행하는 서비스를 선보인다. 국민은행은 18일 KB손해보험.."
   },
@@ -2411,7 +2670,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T02:05:00.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "정부가 대미 전략투자 1호 프로젝트인 미국 텍사스주 가스복합화력발전소 건설 사업에 76억달러를 추가 투자한다. 이번 송금이 완료되면 누적 투자금은 100억달러로 늘어난다. 재정경제..",
     "summary": "정부가 대미 전략투자 1호 프로젝트인 미국 텍사스주 가스복합화력발전소 건설 사업에 76억달러를 추가 투자한다. 이번 송금이 완료되면 누적 투자금은 100억달러로 늘어난다. 재정경제.."
   },
@@ -2434,7 +2693,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:58:34.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "선박이 예정보다 늦게 도착할 때, 그 지연을 트럭 예약이나 창고 인력 배치를 확정하기 전에 알면 도착 직전 물류 업무의 운영비를 평균 15.5% 줄일 수 있다는 분석이 나왔다. 공급망 데이터 플랫폼 기업 트레드링스가 북미·중남미 화주와 포워더의 320개 사례에 자사 AI 도착 예측 서비스 ‘AI-ETA’를 적용해, 선사가 제공하는 도착 예정 시간(ETA)을 따랐을 때와 비용을 비교한 결과다. 개별 ... 더 읽기",
     "summary": "선박이 예정보다 늦게 도착할 때, 그 지연을 트럭 예약이나 창고 인력 배치를 확정하기 전에 알면 도착 직전 물류 업무의 운영비를 평균 15.5% 줄일 수 있다는 분석이 나왔다. 공급망 데이터 플랫폼 기업 트레드링스가 북미·중남미 화주와 포워더의 320개 사례에 자사 AI 도착 예측 서비스 ‘AI-ETA’를 적용해, 선사가 제공하는 도착 예정 시간(ETA)을…"
   },
@@ -2457,7 +2716,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T01:55:11.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "‘2026년 지역코어기업’ 선정신용보증기금은 지역 산업생태계의 성장을 이끌 ‘2026년 지역코어기업’ 8개사를 선정했다고 18일 밝혔다. 지역코어기업은 성장 잠재력이 높은 비수도권..",
     "summary": "‘2026년 지역코어기업’ 선정신용보증기금은 지역 산업생태계의 성장을 이끌 ‘2026년 지역코어기업’ 8개사를 선정했다고 18일 밝혔다. 지역코어기업은 성장 잠재력이 높은 비수도권.."
   },
@@ -2469,7 +2728,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:51:30.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "체성분 분석기를 만드는 인바디와 스타트업 6곳이 지난 넉 달 동안 기술 검증(PoC)을 진행한 결과, 맞춤형 건강기능식품 출시와 인바디 기기 연동, 해외 의료 프로그램 참여 같은 성과가 나왔다. 인바디와 딥테크 액셀러레이터 블루포인트파트너스가 운영한 오픈이노베이션 프로그램 ‘인바디라이크(InBodyLIKE)’ 1기 이야기다. 성과공유회는 지난 16일 서울 강남구 인바디 본사에서 열렸다. 인바디라이크는 두 회사가 총 110억 원 규모의 투자를 연계하는 액셀러레이팅 ... 더 읽기",
     "summary": "체성분 분석기를 만드는 인바디와 스타트업 6곳이 지난 넉 달 동안 기술 검증(PoC)을 진행한 결과, 맞춤형 건강기능식품 출시와 인바디 기기 연동, 해외 의료 프로그램 참여 같은 성과가 나왔다. 인바디와 딥테크 액셀러레이터 블루포인트파트너스가 운영한 오픈이노베이션 프로그램 ‘인바디라이크(InBodyLIKE)’ 1기 이야기다. 성과공유회는 지난 16일 서울…"
   },
@@ -2492,7 +2751,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:48:27.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "전 세계 채용 시장이 위축되고 이직도 줄었지만, AI 엔지니어의 급여는 다른 기술 직군보다 빠르게 오르고 있다. 미국에서 AI 엔지니어의 중위 기본 연봉은 20만 달러(약 2억 6,350만 원)로, 소프트웨어 엔지니어(15만 5,000달러)보다 4만 5,000달러가량 많았다. 글로벌 HR·급여 플랫폼 딜(Deel)과 지분 관리 플랫폼 카르타(Carta)가 함께 낸 ‘글로벌 보상 보고서 2026’에 따르면, 대부분의 조사 대상국에서 같은 회사에 계속 다닌 ... 더 읽기",
     "summary": "전 세계 채용 시장이 위축되고 이직도 줄었지만, AI 엔지니어의 급여는 다른 기술 직군보다 빠르게 오르고 있다. 미국에서 AI 엔지니어의 중위 기본 연봉은 20만 달러(약 2억 6,350만 원)로, 소프트웨어 엔지니어(15만 5,000달러)보다 4만 5,000달러가량 많았다. 글로벌 HR·급여 플랫폼 딜(Deel)과 지분 관리 플랫폼 카르타(Carta)가…"
   },
@@ -2504,7 +2763,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:44:48.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "금융회사 이사회가 CEO 후보를 고르고, 왜 그 사람을 골랐는지 근거까지 정리하도록 돕는 컨설팅 서비스가 나왔다. 리멤버앤컴퍼니의 자회사인 임원급 헤드헌팅사 브리스캔영어쏘시에이츠(브리스캔영)는 금융권 CEO 선임 검증 솔루션 ‘리더십 디시전 인텔리전스(Leadership Decision Intelligence)’를 출시했다. 후보 발굴부터 비교·평가, 선임 근거 정리까지 CEO 선임 과정 전체를 지원한다. 이 서비스는 금융당국의 지배구조 개선 방향에 맞춰 나왔다. 정부와 여당은 지난 11월 12일 ... 더 읽기",
     "summary": "금융회사 이사회가 CEO 후보를 고르고, 왜 그 사람을 골랐는지 근거까지 정리하도록 돕는 컨설팅 서비스가 나왔다. 리멤버앤컴퍼니의 자회사인 임원급 헤드헌팅사 브리스캔영어쏘시에이츠(브리스캔영)는 금융권 CEO 선임 검증 솔루션 ‘리더십 디시전 인텔리전스(Leadership Decision Intelligence)’를 출시했다. 후보 발굴부터 비교·평가, 선임…"
   },
@@ -2538,7 +2797,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:40:45.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "앱마켓 원스토어가 코스닥 상장사 주식회사 원(ONE Corp., 옛 넥써쓰)의 100% 완전자회사가 됐다. 주식회사 원은 18일 원스토어와의 포괄적 주식교환을 마쳐 원스토어의 남은 지분을 모두 확보했다. 장현국 주식회사 원 대표는 같은 날 원스토어 대표이사로 취임해 두 회사의 대표를 함께 맡는다. 이번 주식교환으로 원스토어의 기존 소수주주는 원스토어 보통주 1주당 주식회사 원 보통주 약 1.7주(1.6999445주)를 받았다. 새로 발행된 주식은 ... 더 읽기",
     "summary": "앱마켓 원스토어가 코스닥 상장사 주식회사 원(ONE Corp., 옛 넥써쓰)의 100% 완전자회사가 됐다. 주식회사 원은 18일 원스토어와의 포괄적 주식교환을 마쳐 원스토어의 남은 지분을 모두 확보했다. 장현국 주식회사 원 대표는 같은 날 원스토어 대표이사로 취임해 두 회사의 대표를 함께 맡는다. 이번 주식교환으로 원스토어의 기존 소수주주는 원스토어 보통주…"
   },
@@ -2561,7 +2820,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:35:53.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "기업 임직원이 회사 지원으로 듣는 영어 회화 수업은 퇴근 뒤 늦은 밤에 가장 많이 몰렸다. 대화형 AI 기업 위버스브레인이 AI 튜터 서비스 ‘맥스AI’에서 올해 1월 1일부터 12월 9일까지 기업 임직원이 마친 영어 수업 11만 930건을 분석한 결과다. 전체 수업의 43.2%가 밤 8시부터 자정 사이에 진행됐다. 시간대를 한 시간 단위로 쪼개 보면 밤 10시 수업이 가장 ... 더 읽기",
     "summary": "기업 임직원이 회사 지원으로 듣는 영어 회화 수업은 퇴근 뒤 늦은 밤에 가장 많이 몰렸다. 대화형 AI 기업 위버스브레인이 AI 튜터 서비스 ‘맥스AI’에서 올해 1월 1일부터 12월 9일까지 기업 임직원이 마친 영어 수업 11만 930건을 분석한 결과다. 전체 수업의 43.2%가 밤 8시부터 자정 사이에 진행됐다. 시간대를 한 시간 단위로 쪼개 보면 밤…"
   },
@@ -2573,7 +2832,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:34:23.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "AI 금융 플랫폼 기업 어피닛의 인도 금융 손자회사 트루크레딧(True Credits)이 처음으로 상장 채권을 발행했다. 주식으로 바꿀 수 없는 일반 회사채(비전환사채·NCD) 25억 루피(약 360억 원)어치를 사모 방식으로 발행해 봄베이증권거래소(BSE)의 기관투자자 대상 채권시장에 상장했다. 만기는 18개월, 표면금리는 연 9.75%다. 신용등급은 S&P글로벌의 인도 신용평가 자회사 크리실(CRISIL)에서 BBB+를 받았다. 조달한 돈은 소액대출 재원으로 쓴다. 트루크레딧은 인도 중앙은행(RBI)에 등록된 비은행금융회사(NBFC)다. ... 더 읽기",
     "summary": "AI 금융 플랫폼 기업 어피닛의 인도 금융 손자회사 트루크레딧(True Credits)이 처음으로 상장 채권을 발행했다. 주식으로 바꿀 수 없는 일반 회사채(비전환사채·NCD) 25억 루피(약 360억 원)어치를 사모 방식으로 발행해 봄베이증권거래소(BSE)의 기관투자자 대상 채권시장에 상장했다. 만기는 18개월, 표면금리는 연 9.75%다. 신용등급은 S…"
   },
@@ -2596,7 +2855,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T01:29:54.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "지난해 일반정부 부채가 두 차례 추가경정예산(추경) 편성에 따른 국고채 발행 증가 등의 영향으로 1년 새 156조원 넘게 늘어 1400조원을 돌파했다. 국내총생산(GDP) 대비 부..",
     "summary": "지난해 일반정부 부채가 두 차례 추가경정예산(추경) 편성에 따른 국고채 발행 증가 등의 영향으로 1년 새 156조원 넘게 늘어 1400조원을 돌파했다. 국내총생산(GDP) 대비 부.."
   },
@@ -2608,7 +2867,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:29:33.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "빌드코퍼레이션, 건설기계 임대 견적과 거래 관리 오늘 소개할 빌드코퍼레이션은 건설기계 임대 플랫폼 빌더를 운영합니다. 현장에서 장비를 빌리려면 필요한 종류와 규격, 사용 날짜, 장비가 들어갈 장소를 함께 확인해야 합니다. 빌더는 장비를 빌리는 업체와 임대 업체가 이 조건을 바탕으로 견적을 주고받도록 연결합니다. 이용자는 필요한 장비와 작업 조건을 입력해 견적을 요청할 수 있습니다. 회사가 공개한 안내에는 고소작업대와 지게차, ... 더 읽기",
     "summary": "빌드코퍼레이션, 건설기계 임대 견적과 거래 관리 오늘 소개할 빌드코퍼레이션은 건설기계 임대 플랫폼 빌더를 운영합니다. 현장에서 장비를 빌리려면 필요한 종류와 규격, 사용 날짜, 장비가 들어갈 장소를 함께 확인해야 합니다. 빌더는 장비를 빌리는 업체와 임대 업체가 이 조건을 바탕으로 견적을 주고받도록 연결합니다. 이용자는 필요한 장비와 작업 조건을 입력해 견…"
   },
@@ -2642,7 +2901,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:24:26.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "임상영양 AI 기업 뉴지엄랩이 ‘2026 한-아프리카 스타트업 경진대회’에서 1위에 올랐다. 지난 15일 서울 서초구 외교타운에서 열린 결선에는 올해 프로그램을 마친 13개 기업이 진출해 7분씩 발표와 질의응답을 진행했고, 뉴지엄랩은 나이지리아와 남아프리카공화국, 가나에서 현지 의료기관·보건 네트워크와 협약과 시범 사용 합의를 끌어낸 성과를 인정받았다. 이 대회는 외교부 산하 한·아프리카재단과 유엔산업개발기구(UNIDO) 서울투자기술진흥사무소(ITPO Korea)가 함께 운영하는 아프리카 진출 지원 프로그램이다. ... 더 읽기",
     "summary": "임상영양 AI 기업 뉴지엄랩이 ‘2026 한-아프리카 스타트업 경진대회’에서 1위에 올랐다. 지난 15일 서울 서초구 외교타운에서 열린 결선에는 올해 프로그램을 마친 13개 기업이 진출해 7분씩 발표와 질의응답을 진행했고, 뉴지엄랩은 나이지리아와 남아프리카공화국, 가나에서 현지 의료기관·보건 네트워크와 협약과 시범 사용 합의를 끌어낸 성과를 인정받았다. 이…"
   },
@@ -2665,7 +2924,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:13:41.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "신발 디자인부터 공장 생산까지 제조 과정을 AI로 연결하는 크리스틴컴퍼니가 150억 원 규모의 시리즈B 투자를 유치했다. 일본 라쿠텐그룹의 기업형 벤처캐피털(CVC)인 라쿠텐 캐피탈이 투자를 주도했고, 네이버 D2SF도 참여했다. 새 신발이 나오려면 디자인을 확정하고, 공장마다 견적을 받고, 소재와 공정을 맞출 수 있는 공장을 찾아 생산을 맡겨야 한다. 이 과정에 8개월가량이 걸리고, 공장에 생산을 맡기려면 보통 3,000켤레 이상을 한 ... 더 읽기",
     "summary": "신발 디자인부터 공장 생산까지 제조 과정을 AI로 연결하는 크리스틴컴퍼니가 150억 원 규모의 시리즈B 투자를 유치했다. 일본 라쿠텐그룹의 기업형 벤처캐피털(CVC)인 라쿠텐 캐피탈이 투자를 주도했고, 네이버 D2SF도 참여했다. 새 신발이 나오려면 디자인을 확정하고, 공장마다 견적을 받고, 소재와 공정을 맞출 수 있는 공장을 찾아 생산을 맡겨야 한다. 이…"
   },
@@ -2677,7 +2936,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T01:12:44.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "DC형 1년 수익률 23.3% 장기 수익률도 상위권 석권교보생명이 고용노동부 주관 ‘2026년 퇴직연금사업자 평가’에서 보험업계 1위에 올라 고용노동부장관상을 수상했다고 18일 밝..",
     "summary": "DC형 1년 수익률 23.3% 장기 수익률도 상위권 석권교보생명이 고용노동부 주관 ‘2026년 퇴직연금사업자 평가’에서 보험업계 1위에 올라 고용노동부장관상을 수상했다고 18일 밝.."
   },
@@ -2689,7 +2948,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T01:07:26.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "개별 주담대는 증가폭 줄어도 입주 시즌 맞아 집단대출 몰려이달 들어 5대 시중은행(KB국민·신한·하나·우리·NH농협)의 주택담보대출 잔액이 보름 새 1조4000억원 가까이 불었다...",
     "summary": "개별 주담대는 증가폭 줄어도 입주 시즌 맞아 집단대출 몰려이달 들어 5대 시중은행(KB국민·신한·하나·우리·NH농협)의 주택담보대출 잔액이 보름 새 1조4000억원 가까이 불었다..."
   },
@@ -2723,7 +2982,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T01:01:47.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "환자 수가 줄었을 때 원장이 가장 먼저 궁금한 것은 진료과 전체가 그런지, 우리 병원만 그런지다. 병원 환자 경험 관리 스타트업 모션랩스는 이 질문에 데이터로 답하는 개원의용 경영 의사결정 플랫폼 ‘원장실’을 내놓았다. 같은 진료과 의원들의 흐름 위에 우리 병원의 숫자를 겹쳐 보여 주는 원장 전용 공간으로, 모션랩스의 환자 관리 솔루션 ‘리비짓(Re:Visit)’을 쓰는 병원의 원장에게 제공된다. 개원의는 ... 더 읽기",
     "summary": "환자 수가 줄었을 때 원장이 가장 먼저 궁금한 것은 진료과 전체가 그런지, 우리 병원만 그런지다. 병원 환자 경험 관리 스타트업 모션랩스는 이 질문에 데이터로 답하는 개원의용 경영 의사결정 플랫폼 ‘원장실’을 내놓았다. 같은 진료과 의원들의 흐름 위에 우리 병원의 숫자를 겹쳐 보여 주는 원장 전용 공간으로, 모션랩스의 환자 관리 솔루션 ‘리비짓(Re:Vis…"
   },
@@ -2735,7 +2994,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T00:56:39.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "앤트로픽이 클로드 모바일 앱에 실시간 통역 기능을 베타로 추가했다. 언어가 다른 두 사람이 스마트폰 한 대를 사이에 두고 말하면 클로드가 양쪽의 말을 번갈아 소리 내어 옮겨 주는 방식이다. 한국어를 포함한 50개 언어를 지원하며, 아이폰·안드로이드 앱의 프로·맥스·울트라 요금제 이용자가 쓸 수 있다. 같은 날 음성 모드 지원 언어는 15개에서 50개로, 받아쓰기는 23개에서 60개로 늘었다. 클로드의 음성 ... 더 읽기",
     "summary": "앤트로픽이 클로드 모바일 앱에 실시간 통역 기능을 베타로 추가했다. 언어가 다른 두 사람이 스마트폰 한 대를 사이에 두고 말하면 클로드가 양쪽의 말을 번갈아 소리 내어 옮겨 주는 방식이다. 한국어를 포함한 50개 언어를 지원하며, 아이폰·안드로이드 앱의 프로·맥스·울트라 요금제 이용자가 쓸 수 있다. 같은 날 음성 모드 지원 언어는 15개에서 50개로, 받…"
   },
@@ -2747,7 +3006,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T00:50:28.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "애니메이션 ‘퇴마록’과 ‘전자오락수호대’를 만든 로커스의 제작 기술이 지식재산 가치평가에서 약 123억 원으로 평가받았다. 기업 신용·기술 평가기관인 한국평가데이터가 지난 11월 발급한 보고서로, 로커스가 보유한 애니메이션 제작 기술 관련 국내 등록특허 22건 가운데 핵심 특허 9건을 평가했다. 특허의 기술성과 권리성, 시장성, 사업성을 함께 따진 다음, 그 기술이 앞으로 만들어 낼 것으로 예상되는 경제적 이익을 금액으로 계산하는 방식이다. ... 더 읽기",
     "summary": "애니메이션 ‘퇴마록’과 ‘전자오락수호대’를 만든 로커스의 제작 기술이 지식재산 가치평가에서 약 123억 원으로 평가받았다. 기업 신용·기술 평가기관인 한국평가데이터가 지난 11월 발급한 보고서로, 로커스가 보유한 애니메이션 제작 기술 관련 국내 등록특허 22건 가운데 핵심 특허 9건을 평가했다. 특허의 기술성과 권리성, 시장성, 사업성을 함께 따진 다음,…"
   },
@@ -2759,7 +3018,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T00:37:42.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "물놀이나 야외 운동을 할 때 바르는 스포츠 선케어 브랜드 ‘썸머홀릭(SUMMER HOLIC)’을 운영하는 썸머유니버스가 액셀러레이터 씨엔티테크로부터 투자를 받았다. 투자 금액은 공개하지 않았다. 썸머유니버스는 2025년 8월 설립된 회사로, 쿠팡 초기 멤버였고 워터프루프 선크림 브랜드 ‘부쉬맨’을 창업한 안치용 대표가 이끌고 있다. 썸머홀릭은 물과 땀에 계속 노출되는 수상·야외 스포츠 환경을 겨냥해, 쉽게 지워지지 않는 방수 기능과 바를 때의 편안한 ... 더 읽기",
     "summary": "물놀이나 야외 운동을 할 때 바르는 스포츠 선케어 브랜드 ‘썸머홀릭(SUMMER HOLIC)’을 운영하는 썸머유니버스가 액셀러레이터 씨엔티테크로부터 투자를 받았다. 투자 금액은 공개하지 않았다. 썸머유니버스는 2025년 8월 설립된 회사로, 쿠팡 초기 멤버였고 워터프루프 선크림 브랜드 ‘부쉬맨’을 창업한 안치용 대표가 이끌고 있다. 썸머홀릭은 물과 땀에 계…"
   },
@@ -2782,7 +3041,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T00:35:33.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 산업통상부, 사업재편 지원사업 참여기업 모집… 2027년 1월 14일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 산업통상부, 사업재편 지원사업 참여기업 모집… 2027년 1월 14일까지 신청 CEO Economy"
   },
@@ -2794,7 +3053,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-18T00:35:10.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[지원사업 공고] 12월 16~18일 새 정부 지원사업 공고 20건… 경영 7건·기술 6건  CEO Economy",
     "summary": "[지원사업 공고] 12월 16~18일 새 정부 지원사업 공고 20건… 경영 7건·기술 6건 CEO Economy"
   },
@@ -2806,7 +3065,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-18T00:32:02.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "AI 음악 큐레이션 기업 제이슨뮤직랩이 액셀러레이터 씨엔티테크로부터 투자를 받았다. 투자 금액은 공개하지 않았다. 제이슨뮤직랩은 AI가 생성한 음악 가운데 광고나 방송, 매장에서 바로 쓸 수 있는 수준의 곡만 골라 공급하는 회사로, 2025년 2월 설립됐다. 광고·방송 음악을 13년 넘게 만들어 온 조진현 대표가 광고음악 2,200여 편을 제작한 신승열 최고디자인책임자(CDO), AI·머신러닝 박사인 신승욱 최고기술책임자(CTO)와 함께 창업했다. 회사는 음원 ... 더 읽기",
     "summary": "AI 음악 큐레이션 기업 제이슨뮤직랩이 액셀러레이터 씨엔티테크로부터 투자를 받았다. 투자 금액은 공개하지 않았다. 제이슨뮤직랩은 AI가 생성한 음악 가운데 광고나 방송, 매장에서 바로 쓸 수 있는 수준의 곡만 골라 공급하는 회사로, 2025년 2월 설립됐다. 광고·방송 음악을 13년 넘게 만들어 온 조진현 대표가 광고음악 2,200여 편을 제작한 신승열 최…"
   },
@@ -2818,7 +3077,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-18T00:26:25.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "소상공인 생태적 가치 측정 정책세미나  지역사회 미치는 비시장적 편익까지 측정소상공인이 창출하는 경제적·사회적·문화적 가치를 종합적으로 측정하고, 기존 경제지표로는 파악하기 어려운..",
     "summary": "소상공인 생태적 가치 측정 정책세미나 지역사회 미치는 비시장적 편익까지 측정소상공인이 창출하는 경제적·사회적·문화적 가치를 종합적으로 측정하고, 기존 경제지표로는 파악하기 어려운.."
   },
@@ -2863,7 +3122,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-18T00:14:16.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "Tamara Joseph, the h3h3Productions crew member Ethan Klein had an affair with, has issued a written statement and timeline of events about their relationship, saying she was offered $350,000 to keep quiet. The 34-page document includes dozens of text messages Joseph says she and Klein sent to one another between April and November 2026. According […]\nVisit Tubefilter  for more great stories.",
     "summary": "Tamara Joseph, the h3h3Productions crew member Ethan Klein had an affair with, has issued a written statement and timeline of events about their relationship, saying she was offered $350,000 to keep q…"
   },
@@ -2875,7 +3134,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-18T00:11:58.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "As the size of the creator economy continues to balloon, the rising tide is lifting all boats, but not all influencer marketing partnerships are created equal. The price of a deal depends on the size of the channels involved, and according to Upfluence, certain tiers of creators are seeing their sponsored post rates rise faster than […]\nVisit Tubefilter  for more great stories.",
     "summary": "As the size of the creator economy continues to balloon, the rising tide is lifting all boats, but not all influencer marketing partnerships are created equal. The price of a deal depends on the size…"
   },
@@ -2909,7 +3168,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-18T00:01:40.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -2931,7 +3190,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
     "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
   },
@@ -2943,7 +3202,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
     "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
   },
@@ -2955,7 +3214,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
     "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
   },
@@ -2967,7 +3226,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-18T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
     "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
   },
@@ -3001,7 +3260,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-17T23:31:46.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "It’s been a rough week for TikTok. While the U.S. version of the platform faces questions from Congress over its (alleged) ties to China, the ByteDance-owned side of TikTok has been hit with a $2 billion penalty across the pond. On Thursday, the EU’s European Commission announced that it had fined TikTok €1.91 billion “for […]\nVisit Tubefilter  for more great stories.",
     "summary": "It’s been a rough week for TikTok. While the U.S. version of the platform faces questions from Congress over its (alleged) ties to China, the ByteDance-owned side of TikTok has been hit with a $2 bill…"
   },
@@ -3035,7 +3294,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-17T23:13:30.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "In its official recap for 2026, Roblox touted the power of its branded experiences. The sandbox gaming platform reported that 83% of surveyed Gen Z players in Latin America believe that “a positive brand experience on Roblox makes them more interested in the brand in real life.” As the calendar turns over into 2027, Roblox is introducing […]\nVisit Tubefilter  for more great stories.",
     "summary": "In its official recap for 2026, Roblox touted the power of its branded experiences. The sandbox gaming platform reported that 83% of surveyed Gen Z players in Latin America believe that “a positive br…"
   },
@@ -3069,7 +3328,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T22:04:55.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "열기 식어가는 서울부동산 강남발 집값 한파 강북 확산 노원·도봉 집값 상승폭 반토막 성북구 매물 한달새 19% 급증지난해 서울 집값 상승을 주도했던 강남권 대표 아파트들의 분위기가..",
     "summary": "열기 식어가는 서울부동산 강남발 집값 한파 강북 확산 노원·도봉 집값 상승폭 반토막 성북구 매물 한달새 19% 급증지난해 서울 집값 상승을 주도했던 강남권 대표 아파트들의 분위기가.."
   },
@@ -3081,7 +3340,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T21:17:25.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "신용대출 6.28%vs중금리 5.5% 금리상승기 포용금융 기조에 신용점수·금리 반대로 움직여기준금리 상승으로 신용대출 금리가 치솟는 가운데 은행들이 금융당국의 포용금융 기조에 맞춰..",
     "summary": "신용대출 6.28%vs중금리 5.5% 금리상승기 포용금융 기조에 신용점수·금리 반대로 움직여기준금리 상승으로 신용대출 금리가 치솟는 가운데 은행들이 금융당국의 포용금융 기조에 맞춰.."
   },
@@ -3093,7 +3352,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T21:16:34.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "작년 육아휴직자 28만명 최대 출산 늘고 급여 인상된 영향 절반 이상이 대기업 종사자지난해 육아휴직자가 28만명에 육박해 역대 최다를 기록했다. 전년 대비 증가율도 34.2%로 역..",
     "summary": "작년 육아휴직자 28만명 최대 출산 늘고 급여 인상된 영향 절반 이상이 대기업 종사자지난해 육아휴직자가 28만명에 육박해 역대 최다를 기록했다. 전년 대비 증가율도 34.2%로 역.."
   },
@@ -3105,7 +3364,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T21:16:12.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "시장 상황과 동떨어진 고위 공직자 재산공개한성숙 국무총리는 후보자 시절이던 지난 6월 인사청문 재산부속서류를 제출하며 약 103억원의 예금을 신고했다. 이 가운데 가장 큰 비중을 ..",
     "summary": "시장 상황과 동떨어진 고위 공직자 재산공개한성숙 국무총리는 후보자 시절이던 지난 6월 인사청문 재산부속서류를 제출하며 약 103억원의 예금을 신고했다. 이 가운데 가장 큰 비중을 .."
   },
@@ -3139,7 +3398,7 @@
     "sourceId": "mit-news-ai",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-17T21:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:53.490Z",
+    "collectedAt": "2026-12-19T13:40:27.016Z",
     "description": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
     "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power."
   },
@@ -3151,7 +3410,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-17T20:41:29.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "Where are buyers headed in 2027? According to Precisify, next year’s shopping sprees will be guided by AI chatbots. The ad tech firm, known for its data-driven reports regarding the digital behaviors of U.S.-based consumers, has looked into its crystal ball. A dispatch titled Precisify Insights: 2027 Predictions aims to demystify the future by uncovering the link […]\nVisit Tubefilter  for more great stories.",
     "summary": "Where are buyers headed in 2027? According to Precisify, next year’s shopping sprees will be guided by AI chatbots. The ad tech firm, known for its data-driven reports regarding the digital behaviors…"
   },
@@ -3163,7 +3422,7 @@
     "sourceId": "fed-press",
     "category": "경제",
     "publishedAt": "2026-12-17T20:30:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.186Z",
+    "collectedAt": "2026-12-19T13:40:19.685Z",
     "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
     "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
   },
@@ -3175,7 +3434,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-17T20:25:37.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "2026 고성씨와 떠나는 예술여행 주민취향 지원사업 참여자 모집 > 통합공지  고성문화재단",
     "summary": "2026 고성씨와 떠나는 예술여행 주민취향 지원사업 참여자 모집 > 통합공지 고성문화재단"
   },
@@ -3187,7 +3446,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-17T19:48:42.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -3281,7 +3540,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-17T17:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
   },
@@ -3389,7 +3648,7 @@
     "sourceId": "fed-press",
     "category": "경제",
     "publishedAt": "2026-12-17T16:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.186Z",
+    "collectedAt": "2026-12-19T13:40:19.685Z",
     "description": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
     "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank"
   },
@@ -3401,7 +3660,7 @@
     "sourceId": "fed-press",
     "category": "경제",
     "publishedAt": "2026-12-17T16:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.186Z",
+    "collectedAt": "2026-12-19T13:40:19.685Z",
     "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
     "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank"
   },
@@ -3436,7 +3695,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-17T15:32:54.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -3506,7 +3765,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-17T15:01:35.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "정부가 대국민 무료 AI 서비스 ‘모두의 AI’에 스타트업 피클AI의 개인용 AI 에이전트 ‘피클(Pickle)’을 연동하는 방안을 검토한다. 배경훈 부총리 겸 과학기술정보통신부 장관은 모두의 AI가 정식 출시된 15일 CBS 라디오 ‘박재홍의 한판승부’에 출연해 “피클도 에이전트 AI 기능을 굉장히 잘 만들어가고 있기 때문에 향후에 모두의 AI와도 어떻게 연동할지 고민해 보기로 했다”며 “관련해서 미팅도 요청하고 있다”고 말했다. 모두의 AI는 ... 더 읽기",
     "summary": "정부가 대국민 무료 AI 서비스 ‘모두의 AI’에 스타트업 피클AI의 개인용 AI 에이전트 ‘피클(Pickle)’을 연동하는 방안을 검토한다. 배경훈 부총리 겸 과학기술정보통신부 장관은 모두의 AI가 정식 출시된 15일 CBS 라디오 ‘박재홍의 한판승부’에 출연해 “피클도 에이전트 AI 기능을 굉장히 잘 만들어가고 있기 때문에 향후에 모두의 AI와도 어떻게…"
   },
@@ -3552,7 +3811,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-17T13:59:40.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -3658,7 +3917,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-17T12:55:05.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -3786,7 +4045,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-17T11:28:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -3797,7 +4056,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T11:27:29.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "미래대응기금 운용계획안 129조 굴려 연4.2% 목표 채권 61.9%·주식 15.2% 정책자금 투입에 증시부양정부가 201조5000억원 규모로 조성하는 미래대응기금 가운데 여유자금..",
     "summary": "미래대응기금 운용계획안 129조 굴려 연4.2% 목표 채권 61.9%·주식 15.2% 정책자금 투입에 증시부양정부가 201조5000억원 규모로 조성하는 미래대응기금 가운데 여유자금.."
   },
@@ -3809,7 +4068,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T11:20:05.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "지난해 국내 건설업체 매출이 49조원 줄고 종사자 수도 16만명 감소했다. 매출과 종사자 수 감소율은 외환위기 후폭풍이 거셌던 1999년 이후 26년 만에 나란히 최고치를 기록했다..",
     "summary": "지난해 국내 건설업체 매출이 49조원 줄고 종사자 수도 16만명 감소했다. 매출과 종사자 수 감소율은 외환위기 후폭풍이 거셌던 1999년 이후 26년 만에 나란히 최고치를 기록했다.."
   },
@@ -3926,7 +4185,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T10:57:17.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "한국은행이 본점을 서울에서 세종시로 옮기는 데 최소 9600억원의 비용이 들고, 금고 등 화폐 수급 시설을 갖춘 본점 건물을 새로 짓는 데만 8년 이상 걸릴 것으로 추산했다. 정부..",
     "summary": "한국은행이 본점을 서울에서 세종시로 옮기는 데 최소 9600억원의 비용이 들고, 금고 등 화폐 수급 시설을 갖춘 본점 건물을 새로 짓는 데만 8년 이상 걸릴 것으로 추산했다. 정부.."
   },
@@ -3938,7 +4197,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T10:48:34.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "노조 “협의 없는 기습 이전” 한은, 예산낭비 우려도 지적 “세종 이전땐 1조 넘게 들어” 與권칠승 “신현송 선넘었다”정부의 한국은행 본점 지방 이전 움직임에 한은 총재와 노동조합..",
     "summary": "노조 “협의 없는 기습 이전” 한은, 예산낭비 우려도 지적 “세종 이전땐 1조 넘게 들어” 與권칠승 “신현송 선넘었다”정부의 한국은행 본점 지방 이전 움직임에 한은 총재와 노동조합.."
   },
@@ -3961,7 +4220,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-17T10:20:07.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "모빌리티 기업 엠블(MVL)이 앱 설치나 회원가입 없이 문자메시지나 AI 비서로 택시를 부르는 서비스 ‘돈택시’를 내놨다. 엠블은 16일 서울 강남구에서 기자간담회를 열어 AI 에이전트 기반 이동 서비스 ‘돈(DON)’을 공개하고, 그 첫 서비스인 돈택시의 공개 베타를 시작했다. 돈은 ‘기사가 소유한 네트워크(Driver Owned Network)’의 약자다. 지금까지 호출 플랫폼이 맡아 온 예약과 배차, 고객 관리를 기사 개인에게 주어지는 AI ... 더 읽기",
     "summary": "모빌리티 기업 엠블(MVL)이 앱 설치나 회원가입 없이 문자메시지나 AI 비서로 택시를 부르는 서비스 ‘돈택시’를 내놨다. 엠블은 16일 서울 강남구에서 기자간담회를 열어 AI 에이전트 기반 이동 서비스 ‘돈(DON)’을 공개하고, 그 첫 서비스인 돈택시의 공개 베타를 시작했다. 돈은 ‘기사가 소유한 네트워크(Driver Owned Network)’의 약자…"
   },
@@ -3973,7 +4232,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-17T10:08:45.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "어느덧 거리마다 크리스마스 트리가 불을 밝히는 계절이다. 반짝이는 트리를 보며 특허를 떠올리는 사람은 많지 않겠지만, 이 트리 한 그루를 둘러싸고 미국에서는 10년 넘게 특허 분쟁이 이어졌고, 그 끝에 7,100만 달러의 판결이 나왔다. “전구 줄 플러그가 또 어디 갔지?” 크리스마스 트리를 직접 조립해 본 사람이라면 한 번쯤 겪어봤을 장면이다. 기둥을 몇 마디로 나누어 끼우고, 가지마다 감긴 ... 더 읽기",
     "summary": "어느덧 거리마다 크리스마스 트리가 불을 밝히는 계절이다. 반짝이는 트리를 보며 특허를 떠올리는 사람은 많지 않겠지만, 이 트리 한 그루를 둘러싸고 미국에서는 10년 넘게 특허 분쟁이 이어졌고, 그 끝에 7,100만 달러의 판결이 나왔다. “전구 줄 플러그가 또 어디 갔지?” 크리스마스 트리를 직접 조립해 본 사람이라면 한 번쯤 겪어봤을 장면이다. 기둥을 몇…"
   },
@@ -3985,7 +4244,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-17T10:05:31.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "단체 채팅방에서 친구와 점심 약속을 잡아 달라는 요청을 받은 AI가 상대의 일정을 확인하고, 식당을 골라 예약까지 마친다. 해시드가 개발한 소셜 AI 에이전트 ‘부이(Vooy)’가 16일 서울 강남구에서 연 밋업 ‘부이 커넥트’에서 시연한 장면이다. 시연은 김동현 부이 최고제품책임자(CPO)가 맡았다. 이용자가 자신의 에이전트 ‘뽀미’에게 약속 조율을 맡기자 뽀미는 단체 채팅방에 참여해 친구의 일정을 파악하고 식당을 추천한 뒤 예약을 ... 더 읽기",
     "summary": "단체 채팅방에서 친구와 점심 약속을 잡아 달라는 요청을 받은 AI가 상대의 일정을 확인하고, 식당을 골라 예약까지 마친다. 해시드가 개발한 소셜 AI 에이전트 ‘부이(Vooy)’가 16일 서울 강남구에서 연 밋업 ‘부이 커넥트’에서 시연한 장면이다. 시연은 김동현 부이 최고제품책임자(CPO)가 맡았다. 이용자가 자신의 에이전트 ‘뽀미’에게 약속 조율을 맡기…"
   },
@@ -3997,7 +4256,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T10:00:59.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "연말 금융당국 고위급 인사 개편을 앞두고 안창국 금융위원회 상임위원과 박민우 증권선물위원회 상임위원이 잇달아 면직된다.\n17일 금융위 내부 인사발령 통지에 따르면 안 위원은 18일..",
     "summary": "연말 금융당국 고위급 인사 개편을 앞두고 안창국 금융위원회 상임위원과 박민우 증권선물위원회 상임위원이 잇달아 면직된다. 17일 금융위 내부 인사발령 통지에 따르면 안 위원은 18일.."
   },
@@ -4009,7 +4268,7 @@
     "sourceId": "mk-economy",
     "category": "경제",
     "publishedAt": "2026-12-17T10:00:58.000Z",
-    "collectedAt": "2026-12-19T07:05:45.596Z",
+    "collectedAt": "2026-12-19T13:40:19.361Z",
     "description": "KB국민·신한·하나은행에 이어 우리은행까지 국내 4대 시중은행이 모두 해킹 피해를 보면서 금융위원회가 은행권 보안 대책 점검에 나선다. 17일 금융당국과 금융권에 따르면 금융위는 ..",
     "summary": "KB국민·신한·하나은행에 이어 우리은행까지 국내 4대 시중은행이 모두 해킹 피해를 보면서 금융위원회가 은행권 보안 대책 점검에 나선다. 17일 금융당국과 금융권에 따르면 금융위는 .."
   },
@@ -4692,7 +4951,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-17T07:54:55.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터  KDI 경제교육정보센터",
     "summary": "’27년 스마트공장 구축지원사업 참여기업 모집 | 경제정책자료 | KDI 경제교육·정보센터 KDI 경제교육정보센터"
   },
@@ -4704,7 +4963,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-17T07:11:01.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "비대면진료가 오는 24일 개정 의료법 시행으로 시범사업을 끝내고 제도권에 들어간다. 이를 앞두고 비대면진료 처방을 받는 약국도 늘었다. 비대면진료 플랫폼 닥터나우의 제휴약국은 12월 기준 5,750곳으로, 지난해 말 4,100곳보다 1,650곳 많아졌다. 올해 늘어난 숫자는 지난해 연간 증가분(1,300곳)을 웃돈다. 회사는 제휴 승인 절차를 밟고 있는 약국까지 더하면 연내 6,000곳에 이를 것으로 보고 있다. 전국 약국은 약 2만 5,500곳이다. ... 더 읽기",
     "summary": "비대면진료가 오는 24일 개정 의료법 시행으로 시범사업을 끝내고 제도권에 들어간다. 이를 앞두고 비대면진료 처방을 받는 약국도 늘었다. 비대면진료 플랫폼 닥터나우의 제휴약국은 12월 기준 5,750곳으로, 지난해 말 4,100곳보다 1,650곳 많아졌다. 올해 늘어난 숫자는 지난해 연간 증가분(1,300곳)을 웃돈다. 회사는 제휴 승인 절차를 밟고 있는 약…"
   },
@@ -4727,7 +4986,7 @@
     "sourceId": "platum",
     "category": "창업",
     "publishedAt": "2026-12-17T07:08:11.000Z",
-    "collectedAt": "2026-12-19T07:05:46.501Z",
+    "collectedAt": "2026-12-19T13:40:19.962Z",
     "description": "같은 목적지, 같은 출발일이라도 해외 패키지여행은 항공편과 숙소, 관광 일정, 포함 비용에 따라 조건이 크게 다르다. 여행사마다 표기 방식도 달라 상품을 나란히 놓고 비교하기 어렵다. 이 비교를 AI 에이전트에게 맡기는 환경을 만들기 위해, 패키지여행 비교 플랫폼 트립스토어가 시에라(Sierra)와 메타(Meta)가 주도하는 개방형 AI 에이전트 표준 ‘퍼스널 에이전트 프로토콜(Personal Agent Protocol, 포피)’의 국내 설계 파트너로 참여한다. 포피는 ... 더 읽기",
     "summary": "같은 목적지, 같은 출발일이라도 해외 패키지여행은 항공편과 숙소, 관광 일정, 포함 비용에 따라 조건이 크게 다르다. 여행사마다 표기 방식도 달라 상품을 나란히 놓고 비교하기 어렵다. 이 비교를 AI 에이전트에게 맡기는 환경을 만들기 위해, 패키지여행 비교 플랫폼 트립스토어가 시에라(Sierra)와 메타(Meta)가 주도하는 개방형 AI 에이전트 표준 ‘퍼…"
   },
@@ -5719,7 +5978,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-17T04:54:21.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "서울시, 청년 50만명에 고성능 AI 지원… 참여자 모집  송파타임즈",
     "summary": "서울시, 청년 50만명에 고성능 AI 지원… 참여자 모집 송파타임즈"
   },
@@ -6196,7 +6455,7 @@
     "sourceId": "tubefilter",
     "category": "수익화·크리에이터",
     "publishedAt": "2026-12-17T00:13:52.000Z",
-    "collectedAt": "2026-12-19T07:05:46.656Z",
+    "collectedAt": "2026-12-19T13:40:20.073Z",
     "description": "Apple might not be the first tech company you think of when you envision a creator platform, but the Cupertino-based giant is giving artists a crash course to help them navigating its products. That training session comes in the form of Creators Call, a web series that features FaceTime conversations between Apple-affiliated creators and their friends. The first […]\nVisit Tubefilter  for more great stories.",
     "summary": "Apple might not be the first tech company you think of when you envision a creator platform, but the Cupertino-based giant is giving artists a crash course to help them navigating its products. That t…"
   },
@@ -6242,7 +6501,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-17T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
     "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
   },
@@ -6391,7 +6650,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-16T23:05:35.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -6459,7 +6718,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T22:19:02.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "교육부, 대학 AI 기본교육 20개교 추가 모집  디지털포용뉴스",
     "summary": "교육부, 대학 AI 기본교육 20개교 추가 모집 디지털포용뉴스"
   },
@@ -6564,7 +6823,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-16T19:24:46.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -6975,7 +7234,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-16T14:05:06.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -6986,7 +7245,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-16T13:52:04.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -7020,7 +7279,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-16T12:35:38.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -7159,7 +7418,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T09:46:19.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집  경인미래신문",
     "summary": "안성시, ‘2027년 상반기 영농부산물 안전처리 지원사업’ 모집 경인미래신문"
   },
@@ -7817,7 +8076,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T08:23:03.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 충청북도, 옥천군 기업 정주여건 개선사업 추가모집… 12월 24일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 충청북도, 옥천군 기업 정주여건 개선사업 추가모집… 12월 24일까지 신청 CEO Economy"
   },
@@ -7841,7 +8100,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T08:12:32.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "내게 맞는 정책 · 지원 - 지원사업 - 2027년 농산업 단체참가 해외박람회ㆍ시장개척단 참가기업 모집 공고  인천광역시",
     "summary": "내게 맞는 정책 · 지원 - 지원사업 - 2027년 농산업 단체참가 해외박람회ㆍ시장개척단 참가기업 모집 공고 인천광역시"
   },
@@ -7925,7 +8184,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T07:03:46.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "안성시, 영농부산물 38ha 파쇄 완료···내년 상반기 참여 농가 모집  경인매일",
     "summary": "안성시, 영농부산물 38ha 파쇄 완료···내년 상반기 참여 농가 모집 경인매일"
   },
@@ -8049,7 +8308,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T06:25:06.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[지원사업 공고] 12월 14~16일 새 정부 지원사업 공고 48건… 수출 14건·기술 13건  CEO Economy",
     "summary": "[지원사업 공고] 12월 14~16일 새 정부 지원사업 공고 48건… 수출 14건·기술 13건 CEO Economy"
   },
@@ -8151,7 +8410,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T05:41:15.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "K-뷰티 수출기업, 2027년 어떤 혜택 받나  코스모닝",
     "summary": "K-뷰티 수출기업, 내년엔 어떤 혜택 받나 코스모닝"
   },
@@ -8805,7 +9064,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T04:50:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "식품진흥원, 2027년 기업 기술지원사업 공고·모집  전업농신문",
     "summary": "식품진흥원, 2027년 기업 기술지원사업 공고·모집 전업농신문"
   },
@@ -8841,7 +9100,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T04:38:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "교육부, 2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내  미디어투데이",
     "summary": "교육부, 2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내 미디어투데이"
   },
@@ -8865,7 +9124,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T04:37:38.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "교육부, 대학 AI 교육 지원 40곳으로 확대…20곳 추가 모집  디지털데일리",
     "summary": "교육부, 대학 AI 교육 지원 40곳으로 확대…20곳 추가 모집 디지털데일리"
   },
@@ -9090,7 +9349,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T03:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "‘AI 교육과정 개발’ 대학 20개교 모집… ‘비전공자 교육’ 평가 신설  한국대학신문",
     "summary": "‘AI 교육과정 개발’ 대학 20개교 모집… ‘비전공자 교육’ 평가 신설 한국대학신문"
   },
@@ -9553,7 +9812,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T00:50:42.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "나주시, 210억 규모 노인일자리 사업 추진…4737명 모집  아시아투데이",
     "summary": "나주시, 210억 규모 노인일자리 사업 추진…4737명 모집 아시아투데이"
   },
@@ -9634,7 +9893,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-16T00:23:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "나주시, 노인일자리 4737명 모집…신규 사업 11개 추가  브릿지경제",
     "summary": "나주시, 노인일자리 4737명 모집…신규 사업 11개 추가 브릿지경제"
   },
@@ -9691,7 +9950,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-16T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
   },
@@ -9703,7 +9962,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-16T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
     "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
   },
@@ -9903,7 +10162,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-15T18:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
     "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
   },
@@ -9915,7 +10174,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-15T18:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
   },
@@ -9987,7 +10246,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T17:00:09.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "수출지원사업 2027 통합공고, 17개 사업  브런치",
     "summary": "수출지원사업 2027 통합공고, 17개 사업 브런치"
   },
@@ -10119,7 +10378,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-15T15:58:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -10142,7 +10401,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T15:31:13.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "중구, 내년 노인일자리 2210명 대규모 모집… ‘든든도시락·거북선빵’ 이색 사업 눈길  시정일보",
     "summary": "중구, 내년 노인일자리 2210명 대규모 모집… ‘든든도시락·거북선빵’ 이색 사업 눈길 시정일보"
   },
@@ -10178,7 +10437,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-15T15:08:43.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -10273,7 +10532,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-15T12:08:48.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -10319,7 +10578,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T11:59:41.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "강남구 주민센터 > 도곡2동  강남구청",
     "summary": "강남구 주민센터 > 도곡2동 강남구청"
   },
@@ -10331,7 +10590,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-15T11:55:43.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -10531,7 +10790,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-15T10:01:24.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -10553,7 +10812,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T09:32:04.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "나주시, 노인일자리 209억 원 투입…신규 사업단 11개 발굴 > 뉴스  더코리아",
     "summary": "나주시, 노인일자리 209억 원 투입…신규 사업단 11개 발굴 > 뉴스 더코리아"
   },
@@ -11360,7 +11619,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-15T08:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
     "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
   },
@@ -11516,7 +11775,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-15T06:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
     "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
   },
@@ -12344,7 +12603,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T02:32:35.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 강원특별자치도, 2027년 마을기업 모집… 2026년 12월 30일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 강원특별자치도, 2027년 마을기업 모집… 2026년 12월 30일까지 신청 CEO Economy"
   },
@@ -12356,7 +12615,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T02:32:10.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 경상남도, 2027년 마을기업 모집… 2026년 12월 30일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 경상남도, 2027년 마을기업 모집… 2026년 12월 30일까지 신청 CEO Economy"
   },
@@ -12368,7 +12627,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T02:32:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 대전시, 2027년 마을기업 지정 신청기업 모집… 12월 29일까지 접수  CEO Economy",
     "summary": "[정부지원사업] 대전시, 2027년 마을기업 지정 신청기업 모집… 12월 29일까지 접수 CEO Economy"
   },
@@ -12476,7 +12735,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T00:49:15.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "식품진흥원, 2027년 기업 기술지원사업 공고…친환경 포장 전환 지원  livesnews.com",
     "summary": "식품진흥원, 2027년 기업 기술지원사업 공고…친환경 포장 전환 지원 livesnews.com"
   },
@@ -12500,7 +12759,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-15T00:45:39.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 충청남도, 2027년 (예비)마을기업 지정계획 공고… 12월 28일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 충청남도, 2027년 (예비)마을기업 지정계획 공고… 12월 28일까지 신청 CEO Economy"
   },
@@ -12560,7 +12819,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-14T22:43:48.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "2026 고성문화예술지원사업 공고 > 통합공지  고성문화재단",
     "summary": "2026 고성문화예술지원사업 공고 > 통합공지 고성문화재단"
   },
@@ -12620,7 +12879,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-14T20:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
   },
@@ -12632,7 +12891,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-14T18:53:57.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -12679,7 +12938,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-14T18:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
     "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
   },
@@ -12691,7 +12950,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-14T18:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
     "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
   },
@@ -12703,7 +12962,7 @@
     "sourceId": "mit-news-ai",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-14T18:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:53.490Z",
+    "collectedAt": "2026-12-19T13:40:27.016Z",
     "description": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
     "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
   },
@@ -13082,7 +13341,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-14T13:17:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -13129,7 +13388,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-14T12:24:42.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -13163,7 +13422,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-14T12:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
     "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
   },
@@ -13352,7 +13611,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-14T10:24:05.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 중기부, 콘텐츠 제작 지원사업 참여기업 모집… 12월 23일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 중기부, 콘텐츠 제작 지원사업 참여기업 모집… 12월 23일까지 신청 CEO Economy"
   },
@@ -13477,7 +13736,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-14T09:29:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -14177,7 +14436,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-14T07:23:26.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[지원사업 공고] 12월 11~14일 새 정부 지원사업 공고 21건… 경영 10건·기술 4건  CEO Economy",
     "summary": "[지원사업 공고] 12월 11~14일 새 정부 지원사업 공고 21건… 경영 10건·기술 4건 CEO Economy"
   },
@@ -15290,7 +15549,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-14T00:49:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 중기부, 로봇활용 제조혁신 지원사업 모집… 2027년 1월 21일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 중기부, 로봇활용 제조혁신 지원사업 모집… 2027년 1월 21일까지 신청 CEO Economy"
   },
@@ -15302,7 +15561,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-14T00:48:35.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 중기부, 2027년 중소기업 수출지원사업 통합공고… 세부사업별 순차 공고  CEO Economy",
     "summary": "[정부지원사업] 중기부, 2027년 중소기업 수출지원사업 통합공고… 세부사업별 순차 공고 CEO Economy"
   },
@@ -15362,7 +15621,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-14T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
     "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
   },
@@ -15374,7 +15633,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-14T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
     "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
@@ -15386,7 +15645,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-14T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
     "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
   },
@@ -15401,6 +15660,18 @@
     "collectedAt": "2026-12-19T07:05:47.227Z",
     "description": "영월군 2027년 석탄산업전환지역 창업활성화 지원사업 공고  한국언론포털통신사",
     "summary": "영월군 2027년 석탄산업전환지역 창업활성화 지원사업 공고 한국언론포털통신사"
+  },
+  {
+    "id": "b06cf2dd56bf04527ce2fdf6543e949bc29d969fc75728873b435cad94df69b1",
+    "title": "영월군 2027년 석탄산업전환지역 창업활성화 지원사업 공고 - newszoom.kr",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBDa3hLSThWZUN2V0NZenR2d01WUC14aEUzbkExMExJR2JGT1htSHZYZXFIVVU3VE84OUZZczB3clhPZDNL?oc=5",
+    "source": "Google News 지원사업 검색 RSS",
+    "sourceId": "google-news-support-program",
+    "category": "정부지원정책",
+    "publishedAt": "2026-12-13T23:38:00.000Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
+    "description": "영월군 2027년 석탄산업전환지역 창업활성화 지원사업 공고  newszoom.kr",
+    "summary": "영월군 2027년 석탄산업전환지역 창업활성화 지원사업 공고 newszoom.kr"
   },
   {
     "id": "df5197e2912040b715942a5e0f499465ffd4b1d4de649a6b9a4c20e3eaf2d1ee",
@@ -15530,7 +15801,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-13T16:46:41.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -15589,7 +15860,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-13T14:45:13.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -17101,7 +17372,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-11T19:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
   },
@@ -17149,7 +17420,7 @@
     "sourceId": "fed-press",
     "category": "경제",
     "publishedAt": "2026-12-11T16:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.186Z",
+    "collectedAt": "2026-12-19T13:40:19.685Z",
     "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
     "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank"
   },
@@ -17316,7 +17587,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-11T14:09:12.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -17399,7 +17670,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-11T13:14:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "한국환경공단, '재활용품 품질개선 지원사업' 모집 기간 연장  아파트관리신문",
     "summary": "한국환경공단, '재활용품 품질개선 지원사업' 모집 기간 연장 아파트관리신문"
   },
@@ -17411,7 +17682,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-11T13:11:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -18076,7 +18347,7 @@
     "sourceId": "algorithmwatch",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-11T08:22:59.000Z",
-    "collectedAt": "2026-12-19T07:05:53.364Z",
+    "collectedAt": "2026-12-19T13:40:26.937Z",
     "description": "Berlin, 11. Dezember 2026 – Gestern hat der Bundestag über das „Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie“ abgestimmt und damit das Energieeffizienzgesetz novelliert. Mit den Änderungen aus dem Wirtschaftsministerium von Katherina Reiche kommen nun zahlreiche Abschwächungen bei den Regeln für Rechenzentren. Dr. Julian Bothe, Senior Policy Manager bei AlgorithmWatch, kritisiert die Gesetzesnovelle scharf: „Mit […]",
     "summary": "Berlin, 11. Dezember 2026 – Gestern hat der Bundestag über das „Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie“ abgestimmt und damit das Energieeffizienzgesetz novelliert. Mit…"
   },
@@ -19280,7 +19551,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
   },
@@ -19410,7 +19681,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-10T20:20:06.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -19457,7 +19728,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-10T19:15:07.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[지원사업 공고] 12월 10일 새 정부 지원사업 공고 20건… 경영 6건·수출 5건  CEO Economy",
     "summary": "[지원사업 공고] 12월 10일 새 정부 지원사업 공고 20건… 경영 6건·수출 5건 CEO Economy"
   },
@@ -19541,7 +19812,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-10T17:35:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -19612,7 +19883,7 @@
     "sourceId": "fed-press",
     "category": "경제",
     "publishedAt": "2026-12-10T16:45:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.186Z",
+    "collectedAt": "2026-12-19T13:40:19.685Z",
     "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
     "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system"
   },
@@ -19695,7 +19966,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-10T16:09:31.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "2027년 중소기업 수출지원사업 통합공고  브런치",
     "summary": "2027년 중소기업 수출지원사업 통합공고 브런치"
   },
@@ -19789,7 +20060,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-10T15:11:24.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -19812,7 +20083,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-10T15:02:16.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -19823,7 +20094,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-10T15:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
     "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
   },
@@ -19882,7 +20153,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-10T14:04:36.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -19893,7 +20164,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-10T14:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
     "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
   },
@@ -20045,7 +20316,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-10T12:02:00.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -20067,7 +20338,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-10T12:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
     "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
   },
@@ -20232,7 +20503,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-10T10:21:54.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "[정부지원사업] 대구시, 2027년 마을기업 육성사업 모집… 2026년 12월 28일까지 신청  CEO Economy",
     "summary": "[정부지원사업] 대구시, 2027년 마을기업 육성사업 모집… 2026년 12월 28일까지 신청 CEO Economy"
   },
@@ -20916,7 +21187,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-10T08:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
     "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
   },
@@ -20928,9 +21199,21 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-10T08:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "2027년 중소기업 수출 지원 사업 공고  TIN뉴스",
     "summary": "2027년 중소기업 수출 지원 사업 공고 TIN뉴스"
+  },
+  {
+    "id": "a6335cdff07cb05f5baf82ca23e91041ec45722fa873a6857fd70360f6512988",
+    "title": "중기부, 내년 중소기업 수출지원사업 8053억원 통합 공고 - 아시아투데이",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13eExvdG96UGFXYzBoUmNyRjE0MzBBYTdxOHRLNzdvcjBWNDJFMzdWVXVDSlhjdTJjaHROUUF6dUVpcEVXYzExdXc5LUswS2NYWDFrWkp0ajhhb3g2YkJBeXZhbmxMREM1a1VLdmxn?oc=5",
+    "source": "Google News 지원사업 검색 RSS",
+    "sourceId": "google-news-support-program",
+    "category": "정부지원정책",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
+    "description": "중기부, 내년 중소기업 수출지원사업 8053억원 통합 공고  아시아투데이",
+    "summary": "중기부, 내년 중소기업 수출지원사업 8053억원 통합 공고 아시아투데이"
   },
   {
     "id": "2b07326ba323bac60138e792c4c513e2f4408dc54e8fa253d13a6f4581bbcb68",
@@ -20964,7 +21247,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-10T07:23:11.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "내년 중소기업 수출지원사업 8053억 원…전년비 1114억 원↑  대한민국 정책브리핑",
     "summary": "내년 중소기업 수출지원사업 8053억 원…전년비 1114억 원↑ 정책브리핑"
   },
@@ -21012,7 +21295,7 @@
     "sourceId": "google-news-support-program",
     "category": "정부지원정책",
     "publishedAt": "2026-12-10T07:01:52.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
+    "collectedAt": "2026-12-19T13:40:20.453Z",
     "description": "고흥군, 2027년 결혼이민자 고향 방문 지원사업 대상자 모집 > 뉴스  더코리아",
     "summary": "고흥군, 2027년 결혼이민자 고향 방문 지원사업 대상자 모집 > 뉴스 더코리아"
   },
@@ -21588,7 +21871,7 @@
     "sourceId": "mit-news-ai",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-10T05:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:53.490Z",
+    "collectedAt": "2026-12-19T13:40:27.016Z",
     "description": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
     "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization."
   },
@@ -21805,18 +22088,6 @@
     "collectedAt": "2026-12-13T09:19:34.265Z",
     "description": "'최고치 경신' 중소기업 수출, 정부 지원도 두배로  이데일리",
     "summary": "'최고치 경신' 중소기업 수출, 정부 지원도 두배로 이데일리"
-  },
-  {
-    "id": "a6335cdff07cb05f5baf82ca23e91041ec45722fa873a6857fd70360f6512988",
-    "title": "중기부, 내년 중소기업 수출지원사업 8053억원 통합 공고 - 아시아투데이",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13eExvdG96UGFXYzBoUmNyRjE0MzBBYTdxOHRLNzdvcjBWNDJFMzdWVXVDSlhjdTJjaHROUUF6dUVpcEVXYzExdXc5LUswS2NYWDFrWkp0ajhhb3g2YkJBeXZhbmxMREM1a1VLdmxn?oc=5",
-    "source": "Google News 지원사업 검색 RSS",
-    "sourceId": "google-news-support-program",
-    "category": "정부지원정책",
-    "publishedAt": "2026-12-10T03:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:47.227Z",
-    "description": "중기부, 내년 중소기업 수출지원사업 8053억원 통합 공고  아시아투데이",
-    "summary": "중기부, 내년 중소기업 수출지원사업 8053억원 통합 공고 아시아투데이"
   },
   {
     "id": "da3acba8e1303a5d5e2c017ac813f524eecffcb4ba8d30786558c687c3c7ebdf",
@@ -22485,7 +22756,7 @@
     "sourceId": "mit-news-ai",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-09T22:15:00.000Z",
-    "collectedAt": "2026-12-19T07:05:53.490Z",
+    "collectedAt": "2026-12-19T13:40:27.016Z",
     "description": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
     "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future."
   },
@@ -22614,7 +22885,7 @@
     "sourceId": "tech-policy-press",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-09T21:14:10.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
+    "collectedAt": "2026-12-19T13:40:25.228Z",
     "summary": ""
   },
   {
@@ -22717,7 +22988,7 @@
     "sourceId": "mit-news-ai",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-09T19:20:00.000Z",
-    "collectedAt": "2026-12-19T07:05:53.490Z",
+    "collectedAt": "2026-12-19T13:40:27.016Z",
     "description": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
     "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S."
   },
@@ -22765,7 +23036,7 @@
     "sourceId": "fed-press",
     "category": "경제",
     "publishedAt": "2026-12-09T19:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.186Z",
+    "collectedAt": "2026-12-19T13:40:19.685Z",
     "description": "Federal Reserve issues FOMC statement",
     "summary": "Federal Reserve issues FOMC statement"
   },
@@ -22777,7 +23048,7 @@
     "sourceId": "fed-press",
     "category": "경제",
     "publishedAt": "2026-12-09T19:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:46.186Z",
+    "collectedAt": "2026-12-19T13:40:19.685Z",
     "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
     "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
   },
@@ -22825,7 +23096,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-09T18:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
   },
@@ -22944,7 +23215,7 @@
     "sourceId": "mit-news-ai",
     "category": "AI 거버넌스",
     "publishedAt": "2026-12-09T16:25:00.000Z",
-    "collectedAt": "2026-12-19T07:05:53.490Z",
+    "collectedAt": "2026-12-19T13:40:27.016Z",
     "description": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
     "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return."
   },
@@ -23004,7 +23275,7 @@
     "sourceId": "openai-news",
     "category": "AI이슈",
     "publishedAt": "2026-12-09T16:00:00.000Z",
-    "collectedAt": "2026-12-19T07:05:42.333Z",
+    "collectedAt": "2026-12-19T13:40:16.763Z",
     "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
     "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
   },
@@ -23103,276 +23374,5 @@
     "collectedAt": "2026-12-10T04:44:21.080Z",
     "description": "SK텔레콤이 로봇과 차량의 '두뇌' 역할을 하게 될 차세대 통신 네트워크 기술을 일반에 선보인다.SKT는 9일부터 사흘간 인천 송도컨벤시아에서 열리는 '6G 비전 페스트 2026'에 참가해 ▲하이퍼 AI 네트워크 ▲AI-RAN(AI 기지국) ▲AI 기반 자율 네트워크 ▲6G 비전 등 4개 테마 11개 아이템을 소개한다고 밝혔다.먼저 AI-RAN 기반 차세대 통신 인프라 ‘하이퍼 AI 네트워크’를 선보인다. 하이퍼 AI 네트워크는 기존 통신 기지국에 AI 연산 기능을 더해 로봇·차량 등 다양한 기기의 ‘두뇌’ 역할까지 수행하는 네트워",
     "summary": "SK텔레콤이 로봇과 차량의 '두뇌' 역할을 하게 될 차세대 통신 네트워크 기술을 일반에 선보인다.SKT는 9일부터 사흘간 인천 송도컨벤시아에서 열리는 '6G 비전 페스트 2026'에 참가해 ▲하이퍼 AI 네트워크 ▲AI-RAN(AI 기지국) ▲AI 기반 자율 네트워크 ▲6G 비전 등 4개 테마 11개 아이템을 소개한다고 밝혔다.먼저 AI-RAN 기반 차세대…"
-  },
-  {
-    "id": "12f4f21cee379314382b64603da96226c37cd8ef3376ed2c4b625d6829f3186f",
-    "title": "From WikiLeaks to the 'USAID Files,' a Decade of Distraction by Data Dump",
-    "link": "https://techpolicy.press/from-wikileaks-to-the-usaid-files-a-decade-of-distraction-by-data-dump",
-    "source": "Tech Policy Press",
-    "sourceId": "tech-policy-press",
-    "category": "AI 거버넌스",
-    "publishedAt": "2026-12-09T15:14:56.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
-    "summary": ""
-  },
-  {
-    "id": "bdd91e4eb3b836be416c71cd3fa9c42ca8380d4443702ffcff1e973d09fd62cd",
-    "title": "구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218255",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T15:10:57.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "올해 국내 구글 이용자들의 가장 큰 관심으로 찾은 검색어는 AI 서비스 '제미나이'였다. 2026년은 AI와 경제, 스포츠가 관심사의 중심이 된 한 해로 요약됐다.구글코리아는 9일 '2026년 올해의 검색어(Year in Search)'를 발표했다. 종합 인기 검색어에는 '2026 FIFA 월드컵' '민생지원금' '삼성전자' 'SK하이닉스' 등이 상위에 랭크됐다. 톱10 가운데 AI 서비스와 반도체 기업이 각각 2개씩 이름을 올렸다.구글은 경제와 금융시장, 기후 변화 속에서 현실적인 해법을 찾으려는 검색이 올해 이어진 것으로 풀이했",
-    "summary": "올해 국내 구글 이용자들의 가장 큰 관심으로 찾은 검색어는 AI 서비스 '제미나이'였다. 2026년은 AI와 경제, 스포츠가 관심사의 중심이 된 한 해로 요약됐다.구글코리아는 9일 '2026년 올해의 검색어(Year in Search)'를 발표했다. 종합 인기 검색어에는 '2026 FIFA 월드컵' '민생지원금' '삼성전자' 'SK하이닉스' 등이 상위에 랭…"
-  },
-  {
-    "id": "666510d617f2bbd3398e120118337f1fc65f9273a354cd5e76c1783cac22ebad",
-    "title": "“왜 일본에 가려는지 가설을 갖고 와야 한다” 한·일 공동 펀드 준비하는 투자자들의 조언",
-    "link": "https://platum.kr/archives/300687?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2599%259c-%25ec%259d%25bc%25eb%25b3%25b8%25ec%2597%2590-%25ea%25b0%2580%25eb%25a0%25a4%25eb%258a%2594%25ec%25a7%2580-%25ea%25b0%2580%25ec%2584%25a4%25ec%259d%2584-%25ea%25b0%2596%25ea%25b3%25a0-%25ec%2599%2580%25ec%2595%25bc-%25ed%2595%259c%25eb%258b%25a4-%25ed%2595%259c%25c2%25b7%25ec%259d%25bc-%25ea%25b3%25b5",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T15:08:52.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "신한금융그룹의 두 계열사가 일본 투자사와 손잡고 한·일 공동 펀드를 하나씩 준비하고 있다. 신한벤처투자는 일본 SBI인베스트먼트와, 신한투자증권은 일본의 소재·부품·장비 전문 투자사 UMI벤처스와 짝을 이뤘고, 목표 규모는 각각 최대 1,000억 원이다. 두 펀드를 맡은 한국과 일본의 투자자 네 명이 9일 서울 코엑스에서 열린 ‘컴업 2026’ 무대에 함께 올라 구상을 설명했다. 상대 나라 시장에 들어가려는 창업팀에는 왜 가려는지 ... 더 읽기",
-    "summary": "신한금융그룹의 두 계열사가 일본 투자사와 손잡고 한·일 공동 펀드를 하나씩 준비하고 있다. 신한벤처투자는 일본 SBI인베스트먼트와, 신한투자증권은 일본의 소재·부품·장비 전문 투자사 UMI벤처스와 짝을 이뤘고, 목표 규모는 각각 최대 1,000억 원이다. 두 펀드를 맡은 한국과 일본의 투자자 네 명이 9일 서울 코엑스에서 열린 ‘컴업 2026’ 무대에 함께…"
-  },
-  {
-    "id": "de3d3800fbaf6bb691eb3bd609b249920e41bf86279985b35f8fd0ed8a74c154",
-    "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
-    "link": "https://www.hankyung.com/article/202612090399i",
-    "source": "한국경제",
-    "sourceId": "hankyung-economy",
-    "category": "경제",
-    "publishedAt": "2026-12-09T15:05:20.000Z",
-    "collectedAt": "2026-12-10T04:44:24.846Z",
-    "summary": ""
-  },
-  {
-    "id": "f19690e9cc765b44bb083dd77d7cc1b90844a3136cec1e472f32f24030c3d3b6",
-    "title": "Companies Can’t Afford to Wait for Congress to Get it Right on AI Regulation",
-    "link": "https://techpolicy.press/companies-cant-afford-to-wait-for-congress-to-get-it-right-on-ai-regulation",
-    "source": "Tech Policy Press",
-    "sourceId": "tech-policy-press",
-    "category": "AI 거버넌스",
-    "publishedAt": "2026-12-09T14:52:19.000Z",
-    "collectedAt": "2026-12-19T07:05:51.692Z",
-    "summary": ""
-  },
-  {
-    "id": "cb6599646ed3c6301e7203914208edf4c4e4cb3ca3519edc5e9ba1db845052a1",
-    "title": "오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218253",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T14:33:52.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "오픈AI는 9일 정기현 전 LG전자 부사장을 신임 한국 대표에 선임했다고 밝혔다.정기현 신임 대표는 오픈AI 코리아의 소비자 비즈니스와 코리아 오피스 운영 등을 이끌게 된다. 국내 엔터프라이즈 사업을 전담할 대표는 별도로 선임될 예정이다.최근까지 LG전자 부사장으로 AI 홈 사업을 담당하며 LG와 애플간 협업 등 파트너십을 이끌고, AI와 AI 에이전트를 제품과 생활 공간에 적용하는 일을 추진해 왔다.앞서 지난 2019년부터 2022년까지는 메타 한국 대표를 지냈다. 또 네이버 라인 최고사업책임자(CBO), SK플래닛 최고제품책임자",
-    "summary": "오픈AI는 9일 정기현 전 LG전자 부사장을 신임 한국 대표에 선임했다고 밝혔다.정기현 신임 대표는 오픈AI 코리아의 소비자 비즈니스와 코리아 오피스 운영 등을 이끌게 된다. 국내 엔터프라이즈 사업을 전담할 대표는 별도로 선임될 예정이다.최근까지 LG전자 부사장으로 AI 홈 사업을 담당하며 LG와 애플간 협업 등 파트너십을 이끌고, AI와 AI 에이전트를…"
-  },
-  {
-    "id": "9f79649d7bf41d832d4f6a682f062980872b843a046c840bee8348b71a1c7563",
-    "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218252",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T14:30:31.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "NC AI(대표 이연수)가 현대로템·HD현대중공업·대한항공과 손잡고 육해공 무인체계를 하나의 AI로 묶는 '소버린 국방 피지컬 AI' 생태계 구축에 나선다.NC AI는 9일 고양 킨텍스에서 열린 '대한민국 국제지상군방위산업전시회(K-DEX 2026)'에서 이들 3사와 '다영역 무인체계 AI 얼라이언스'를 출범하고 전략적 업무협약(MOU)을 체결했다고 밝혔다.얼라이언스의 핵심 목표는 육해공 무인 무기체계를 지능형 분산 메시지 버스로 통합한 무인체계 AI 임무 플랫폼의 독자기술 기반 구축이다. 이번 제휴를 통해 NC AI는 임무통제·전",
-    "summary": "NC AI(대표 이연수)가 현대로템·HD현대중공업·대한항공과 손잡고 육해공 무인체계를 하나의 AI로 묶는 '소버린 국방 피지컬 AI' 생태계 구축에 나선다.NC AI는 9일 고양 킨텍스에서 열린 '대한민국 국제지상군방위산업전시회(K-DEX 2026)'에서 이들 3사와 '다영역 무인체계 AI 얼라이언스'를 출범하고 전략적 업무협약(MOU)을 체결했다고 밝혔다…"
-  },
-  {
-    "id": "b8f7ccc397d2d335986ccd3376e3273e85778a7cdda1e57b701ec1314007658e",
-    "title": "공유 자전거 반납이 가장 몰리는 시각은 평일 오전 8시 56분, 여의도는 7시 57분",
-    "link": "https://platum.kr/archives/300673?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b3%25b5%25ec%259c%25a0-%25ec%259e%2590%25ec%25a0%2584%25ea%25b1%25b0-%25eb%25b0%2598%25eb%2582%25a9%25ec%259d%25b4-%25ea%25b0%2580%25ec%259e%25a5-%25eb%25aa%25b0%25eb%25a6%25ac%25eb%258a%2594-%25ec%258b%259c%25ea%25b0%2581%25ec%259d%2580-%25ed%258f%2589%25ec%259d%25bc-%25ec%2598%25a4%25ec%25a0%2584-8%25ec%258b%259c-5",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T14:29:10.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "공유 자전거 반납이 하루 중 가장 많이 몰리는 때는 평일 오전 8시 56분으로 나타났다. 9시 출근을 4분 앞둔 시각이다. 공유 모빌리티 플랫폼 지쿠를 운영하는 지바이크가 9일 공개한 ‘2026 지쿠 라이드 리포트’에 따르면, 지하철역이나 버스정류장에서 회사까지 남은 구간을 자전거로 이동하는 직장인의 반납이 이 시각에 집중됐다. 리포트는 올해 1월부터 11월까지 국내 지쿠 공유 자전거와 전동 킥보드의 이용 ... 더 읽기",
-    "summary": "공유 자전거 반납이 하루 중 가장 많이 몰리는 때는 평일 오전 8시 56분으로 나타났다. 9시 출근을 4분 앞둔 시각이다. 공유 모빌리티 플랫폼 지쿠를 운영하는 지바이크가 9일 공개한 ‘2026 지쿠 라이드 리포트’에 따르면, 지하철역이나 버스정류장에서 회사까지 남은 구간을 자전거로 이동하는 직장인의 반납이 이 시각에 집중됐다. 리포트는 올해 1월부터 11…"
-  },
-  {
-    "id": "c661256f1125ed8a3bf9aa6d8d58658e6a69afe33631711e3c6ba77b3c784f3b",
-    "title": "제작비에 막혔던 무협·판타지 영상화, AI가 길 열 수 있다는 전망 나와",
-    "link": "https://platum.kr/archives/300664?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a0%259c%25ec%259e%2591%25eb%25b9%2584%25ec%2597%2590-%25eb%25a7%2589%25ed%2598%2594%25eb%258d%2598-%25eb%25ac%25b4%25ed%2598%2591%25c2%25b7%25ed%258c%2590%25ed%2583%2580%25ec%25a7%2580-%25ec%2598%2581%25ec%2583%2581%25ed%2599%2594-ai%25ea%25b0%2580-%25ea%25b8%25b8-%25ec%2597%25b4-%25ec%2588%2598-%25ec%259e%2588",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T14:18:32.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "웹툰과 웹소설에는 인기가 있어도 영상으로 옮겨지지 못한 장르가 많다. 무협, 게임 판타지, 로맨스 판타지처럼 세계관이 크고 제작비가 많이 드는 이야기들이다. 정근욱 KT스튜디오지니 대표는 “그동안 이야기의 규모나 제작비 등 여러 이유로 만들지 못했던 이야기들이 글로벌 콘텐츠로 만들어질 수 있는 가능성을 AI가 줄 수 있지 않을까 생각한다”고 말했다. 한국예술종합학교 AT랩과 KKAI랩이 3일부터 5일까지 서울 CGV 대학로에서 연 ... 더 읽기",
-    "summary": "웹툰과 웹소설에는 인기가 있어도 영상으로 옮겨지지 못한 장르가 많다. 무협, 게임 판타지, 로맨스 판타지처럼 세계관이 크고 제작비가 많이 드는 이야기들이다. 정근욱 KT스튜디오지니 대표는 “그동안 이야기의 규모나 제작비 등 여러 이유로 만들지 못했던 이야기들이 글로벌 콘텐츠로 만들어질 수 있는 가능성을 AI가 줄 수 있지 않을까 생각한다”고 말했다. 한국예…"
-  },
-  {
-    "id": "543d8db55a8819b5b3aa002a598ac0d327bb906c3bd67ce7e8d6443058f5c8e8",
-    "title": "SK텔레콤 5G망 일부를 가상 공간에 재현, 노키아·엔비디아와 디지털 트윈 검증",
-    "link": "https://platum.kr/archives/300647?utm_source=rss&utm_medium=rss&utm_campaign=sk%25ed%2585%2594%25eb%25a0%2588%25ec%25bd%25a4-5g%25eb%25a7%259d-%25ec%259d%25bc%25eb%25b6%2580%25eb%25a5%25bc-%25ea%25b0%2580%25ec%2583%2581-%25ea%25b3%25b5%25ea%25b0%2584%25ec%2597%2590-%25ec%259e%25ac%25ed%2598%2584-%25eb%2585%25b8%25ed%2582%25a4%25ec%2595%2584%25c2%25b7%25ec%2597%2594%25eb%25b9%2584%25eb%2594%2594",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T13:40:23.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "노키아(Nokia)가 SK텔레콤이 운영 중인 5G 네트워크의 일부를 가상 환경에 그대로 옮긴 디지털 트윈을 만들어, 가상 환경의 예측값을 실제 측정값과 맞춰 보는 검증을 진행했다. 가상 환경에서 예측한 신호 세기는 현장 측정값과 비교해 평균 92%의 정확도를 보였다고 노키아는 밝혔다. 이 디지털 트윈은 엔비디아(Nvidia)의 통신망 시뮬레이션 플랫폼 ‘에어리얼 옴니버스 디지털 트윈’을 기반으로 한다. 디지털 트윈은 현실의 설비나 환경을 ... 더 읽기",
-    "summary": "노키아(Nokia)가 SK텔레콤이 운영 중인 5G 네트워크의 일부를 가상 환경에 그대로 옮긴 디지털 트윈을 만들어, 가상 환경의 예측값을 실제 측정값과 맞춰 보는 검증을 진행했다. 가상 환경에서 예측한 신호 세기는 현장 측정값과 비교해 평균 92%의 정확도를 보였다고 노키아는 밝혔다. 이 디지털 트윈은 엔비디아(Nvidia)의 통신망 시뮬레이션 플랫폼 ‘에…"
-  },
-  {
-    "id": "4fff93b53065fee04fc1496d7d768a0551311ca668f694a7ad8c1c64a390a964",
-    "title": "[스타트업 모닝커피 1455회] 써드웍스, 무역 데이터로 시작해 계약·통관 준비까지",
-    "link": "https://platum.kr/archives/300651?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25eb%258b%259d%25ec%25bb%25a4%25ed%2594%25bc-1455%25ed%259a%258c-%25ec%258d%25a8%25eb%2593%259c%25ec%259b%258d%25ec%258a%25a4-%25eb%25ac%25b4%25ec%2597%25ad-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0%25eb%25a1%259c-%25ec%258b%259c",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T13:37:36.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "써드웍스, 무역 데이터로 시작해 계약·통관 준비까지 오늘 소개할 기업은 써드웍스입니다. 수출입을 준비할 때는 품목의 거래 흐름을 살피고 공급처를 찾은 뒤 계약과 통관에 필요한 자료를 정리해야 합니다. 써드웍스는 이 과정을 지원하는 무역 데이터와 업무 도구를 개발합니다. 출발점은 품목별 무역 데이터입니다. 써드웍스의 대시보드는 국제 상품 분류에 쓰이는 에이치에스 코드를 기준으로 시장 점유율과 통관 패턴, 무역 흐름을 살펴볼 ... 더 읽기",
-    "summary": "써드웍스, 무역 데이터로 시작해 계약·통관 준비까지 오늘 소개할 기업은 써드웍스입니다. 수출입을 준비할 때는 품목의 거래 흐름을 살피고 공급처를 찾은 뒤 계약과 통관에 필요한 자료를 정리해야 합니다. 써드웍스는 이 과정을 지원하는 무역 데이터와 업무 도구를 개발합니다. 출발점은 품목별 무역 데이터입니다. 써드웍스의 대시보드는 국제 상품 분류에 쓰이는 에이치…"
-  },
-  {
-    "id": "4c11739a38e67763d3e929aaf201c329c641c99e4bddb78791ae591fbca6f3fa",
-    "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
-    "link": "https://www.hankyung.com/article/202612090364i",
-    "source": "한국경제",
-    "sourceId": "hankyung-economy",
-    "category": "경제",
-    "publishedAt": "2026-12-09T13:19:22.000Z",
-    "collectedAt": "2026-12-10T04:44:24.846Z",
-    "summary": ""
-  },
-  {
-    "id": "200fa6c99ff282b3676fe295f79d0c8810abd2e01e8d4dc5ad31d14e28b71f5e",
-    "title": "[속보] LG엔솔, 글로벌 공장 15곳 전부 생산 재개…중단 사흘만",
-    "link": "https://www.hankyung.com/article/2026120903727",
-    "source": "한국경제",
-    "sourceId": "hankyung-economy",
-    "category": "경제",
-    "publishedAt": "2026-12-09T13:18:45.000Z",
-    "collectedAt": "2026-12-10T04:44:24.846Z",
-    "summary": ""
-  },
-  {
-    "id": "8f4e8a96ba7ca5391b0b6d3f5efeabc453d97193ce1cb2930000fff12016c0f5",
-    "title": "오토노머스에이투지, 일본 종합상사 가네마쓰서 전략적 투자 유치",
-    "link": "https://platum.kr/archives/300646?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%25a4%25ed%2586%25a0%25eb%2585%25b8%25eb%25a8%25b8%25ec%258a%25a4%25ec%2597%2590%25ec%259d%25b4%25ed%2588%25ac%25ec%25a7%2580-%25ec%259d%25bc%25eb%25b3%25b8-%25ec%25a2%2585%25ed%2595%25a9%25ec%2583%2581%25ec%2582%25ac-%25ea%25b0%2580%25eb%2584%25a4%25eb%25a7%2588%25ec%2593%25b0%25ec%2584%259c-%25ec%25a0%2584",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T13:16:08.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "자율주행 기업 오토노머스에이투지가 일본 종합상사 가네마쓰(Kanematsu·兼松)로부터 전략적 투자를 유치했다. 오토노머스에이투지가 해외 투자자의 자금을 받은 것은 이번이 처음이며, 투자 금액은 공개하지 않았다. 가네마쓰는 1889년 설립된 종합상사로, 2025년 8월 오토노머스에이투지와 자율주행 기술 공동 사업화 업무협약을 맺은 뒤 일본 내 실증을 함께 해 왔다. 두 회사는 도쿠시마현 나루토시에서 자율주행 택시를, 효고현 도요오카시에서 자율주행 버스를 시험 운행했다. 이번 투자는 ... 더 읽기",
-    "summary": "자율주행 기업 오토노머스에이투지가 일본 종합상사 가네마쓰(Kanematsu·兼松)로부터 전략적 투자를 유치했다. 오토노머스에이투지가 해외 투자자의 자금을 받은 것은 이번이 처음이며, 투자 금액은 공개하지 않았다. 가네마쓰는 1889년 설립된 종합상사로, 2025년 8월 오토노머스에이투지와 자율주행 기술 공동 사업화 업무협약을 맺은 뒤 일본 내 실증을 함께…"
-  },
-  {
-    "id": "34db2f3ae249f37a138e070d630cca3431dc273c1a3fcea647889305f7ce720b",
-    "title": "광주·서남권 초기 기업 15곳 투자자 대상 발표, 산업은행 보육 프로그램 1기 수료",
-    "link": "https://platum.kr/archives/300634?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b4%2591%25ec%25a3%25bc%25c2%25b7%25ec%2584%259c%25eb%2582%25a8%25ea%25b6%258c-%25ec%25b4%2588%25ea%25b8%25b0-%25ea%25b8%25b0%25ec%2597%2585-15%25ea%25b3%25b3-%25ed%2588%25ac%25ec%259e%2590%25ec%259e%2590-%25eb%258c%2580%25ec%2583%2581-%25eb%25b0%259c%25ed%2591%259c-%25ec%2582%25b0%25ec%2597%2585%25ec%259d%2580",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T13:03:12.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "광주와 서남권에 기반을 둔 초기 기업 15곳이 8일 한국산업은행 광주지점의 ‘KDB 넥스트원(NextONE) 광주’에서 투자자들을 상대로 사업을 발표했다. 산업은행의 스타트업 보육 프로그램인 KDB 넥스트원 광주가 1기 과정을 마무리하며 연 데모데이다. 행사는 개회식과 보육 경과 보고, 수료식에 이어 세 파트로 나뉜 기업별 IR 발표, 벤처캐피털(VC) 투자 상담, 네트워킹 순으로 진행됐다. 현장에는 1기 기업 15곳과 투자기관 심사역, 창업 ... 더 읽기",
-    "summary": "광주와 서남권에 기반을 둔 초기 기업 15곳이 8일 한국산업은행 광주지점의 ‘KDB 넥스트원(NextONE) 광주’에서 투자자들을 상대로 사업을 발표했다. 산업은행의 스타트업 보육 프로그램인 KDB 넥스트원 광주가 1기 과정을 마무리하며 연 데모데이다. 행사는 개회식과 보육 경과 보고, 수료식에 이어 세 파트로 나뉜 기업별 IR 발표, 벤처캐피털(VC) 투…"
-  },
-  {
-    "id": "8d1ceeeb81eb088ee75f12371006f2ddac11af75cc041aa536a3f3ddec4e669c",
-    "title": "“10년 앞섰다는 건 과장, 차이는 속도” 한국과 중국의 창업 현장 사람들이 본 격차",
-    "link": "https://platum.kr/archives/300637?utm_source=rss&utm_medium=rss&utm_campaign=10%25eb%2585%2584-%25ec%2595%259e%25ec%2584%25b0%25eb%258b%25a4%25eb%258a%2594-%25ea%25b1%25b4-%25ea%25b3%25bc%25ec%259e%25a5-%25ec%25b0%25a8%25ec%259d%25b4%25eb%258a%2594-%25ec%2586%258d%25eb%258f%2584-%25ed%2595%259c%25ea%25b5%25ad%25ea%25b3%25bc-%25ec%25a4%2591%25ea%25b5%25ad%25ec%259d%2598",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T13:00:20.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "무대 화면에는 제목이 두 줄로 걸려 있었다. 한글로는 ‘진격의 중국 테크, 우리보다 10년 앞선 그들’, 영문으로는 ‘중국 테크, 10년 앞섰나?’였다. 무대에 오른 한국과 중국 인사들의 답은 ‘그렇지는 않다’에 가까웠다. 최지영 코리아스타트업포럼 대표는 “기술 자체로 5년, 10년 앞섰다고 말하는 것은 과장일 수 있다”면서도 “기술을 현장에 적용하는 속도와 표준을 만들고 의사결정을 내리는 속도가 두 나라의 결정적인 차이를 ... 더 읽기",
-    "summary": "무대 화면에는 제목이 두 줄로 걸려 있었다. 한글로는 ‘진격의 중국 테크, 우리보다 10년 앞선 그들’, 영문으로는 ‘중국 테크, 10년 앞섰나?’였다. 무대에 오른 한국과 중국 인사들의 답은 ‘그렇지는 않다’에 가까웠다. 최지영 코리아스타트업포럼 대표는 “기술 자체로 5년, 10년 앞섰다고 말하는 것은 과장일 수 있다”면서도 “기술을 현장에 적용하는 속도…"
-  },
-  {
-    "id": "8ba1ca5f6f7654341c1215f21f271855655d615892d62851034ef3dd9c17b2d5",
-    "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218251",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T12:55:31.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "오픈AI가 자신의 행동이 차세대 모델의 학습에 미칠 영향을 고려해 스스로 부정행위를 피하는 AI 모델을 발견했다. 당장의 보상뿐 아니라 미래 모델의 행동까지 고려하는 추론 능력이 나타난 것으로, AI 정렬 연구에 새로운 과제를 던지고 있다.오픈AI의 마커스 윌리엄스와 데이비드 옥스 연구원은 8일(현지시간) 공식 블로그를 통해 미공개 내부 연구 모델의 강화학습 과정에서 발견한 '업데이트 인식 추론(Update-aware reasoning)' 사례를 공개했다.강화학습은 바람직한 행동에 보상을 주고 그렇지 않은 행동에는 불이익을 줘 AI",
-    "summary": "오픈AI가 자신의 행동이 차세대 모델의 학습에 미칠 영향을 고려해 스스로 부정행위를 피하는 AI 모델을 발견했다. 당장의 보상뿐 아니라 미래 모델의 행동까지 고려하는 추론 능력이 나타난 것으로, AI 정렬 연구에 새로운 과제를 던지고 있다.오픈AI의 마커스 윌리엄스와 데이비드 옥스 연구원은 8일(현지시간) 공식 블로그를 통해 미공개 내부 연구 모델의 강화학…"
-  },
-  {
-    "id": "cb10ed9e1aa927e72d2dd5a597d556707baff7caa3079086ddef6bb81d7af030",
-    "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218248",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T12:32:00.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "미국 캘리포니아주가 AI의 재귀적 자기개선(RSI) 속도를 제한하는 법안을 내놨다. 새로운 AI 모델을 차세대 모델 개발에 투입하기 전 의무 대기 기간을 설정하는 것이 핵심으로, 다리오 아모데이 앤트로픽 CEO도 긍정적인 입장을 밝혔다.조시 베커 캘리포니아주 상원의원은 7일(현지시간) 'AI에 대한 인간의 통제권 유지법(SB 27)'을 발의했다.규제 대상은 최근 12개월간 최첨단 AI 모델의 연구개발과 평가, 보안 등에 10억달러를 초과해 지출한 대형 AI 기업이다. AI 기업은 새로운 모델의 가중치가 마지막으로 변경된 시점부터 일",
-    "summary": "미국 캘리포니아주가 AI의 재귀적 자기개선(RSI) 속도를 제한하는 법안을 내놨다. 새로운 AI 모델을 차세대 모델 개발에 투입하기 전 의무 대기 기간을 설정하는 것이 핵심으로, 다리오 아모데이 앤트로픽 CEO도 긍정적인 입장을 밝혔다.조시 베커 캘리포니아주 상원의원은 7일(현지시간) 'AI에 대한 인간의 통제권 유지법(SB 27)'을 발의했다.규제 대상은…"
-  },
-  {
-    "id": "148ea44b29d6cbd12ca6ece2805a1c71bafe6ad1ba5e0f237a5cd93167ff1c40",
-    "title": "“20% 싸게 내놔도 데이터센터는 안 산다” 미국에 본사를 둔 한국 반도체 스타트업의 경험",
-    "link": "https://platum.kr/archives/300630?utm_source=rss&utm_medium=rss&utm_campaign=20-%25ec%258b%25b8%25ea%25b2%258c-%25eb%2582%25b4%25eb%2586%2594%25eb%258f%2584-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0%25ec%2584%25bc%25ed%2584%25b0%25eb%258a%2594-%25ec%2595%2588-%25ec%2582%25b0%25eb%258b%25a4-%25eb%25af%25b8%25ea%25b5%25ad%25ec%2597%2590-%25eb%25b3%25b8%25ec%2582%25ac",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T12:26:59.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "지금 가장 좋은 제품보다 20% 싸게 만들면 팔릴까. 박일 프라임마스 대표의 답은 ‘아니오’다. 그는 “세상에서 가장 좋은 제품을 대기업보다 20% 싸게 내놓아도 데이터센터는 절대 선택하지 않는다”고 말했다. 기존 최고 제품보다 최소 50% 이상 앞서거나 경쟁사가 풀지 못하는 문제를 풀어야 의사결정자가 움직인다는 것이다. 박 대표는 9일 서울 코엑스에서 열린 ‘컴업 2026’ 무대에서 미국 진출을 주제로 한 ... 더 읽기",
-    "summary": "지금 가장 좋은 제품보다 20% 싸게 만들면 팔릴까. 박일 프라임마스 대표의 답은 ‘아니오’다. 그는 “세상에서 가장 좋은 제품을 대기업보다 20% 싸게 내놓아도 데이터센터는 절대 선택하지 않는다”고 말했다. 기존 최고 제품보다 최소 50% 이상 앞서거나 경쟁사가 풀지 못하는 문제를 풀어야 의사결정자가 움직인다는 것이다. 박 대표는 9일 서울 코엑스에서 열…"
-  },
-  {
-    "id": "87df68889d97b173853d42d8a6dfea1695932a9ca7a15d60a6c4ca0a73424df3",
-    "title": "서울대 '인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표·전시회 개최",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218246",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T12:12:52.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "\"AI가 무엇이든 만들 수 있는 시대에 콘텐츠 리더는 무엇을 해야 할까.\"서울대학교 문화예술원(원장 박제성)은 오는 16일부터 사흘간 서울대 관악캠퍼스 중앙도서관 관정관 스누커먼스 라이브러리에서 '서울대학교 인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표 전시회를 개최한다. 이번 전시에는 최종 수료생 31명이 12개 팀 프로젝트를 선보인다.문화체육관광부가 주최하고 한국콘텐츠진흥원이 주관한 이 과정은 방송·영화·게임·웹툰 등 콘텐츠 산업 전 분야에서 10년 이상 경력을 쌓고, 조직 내 AI 도입과 워크플로 혁신을 주도하려는 중간",
-    "summary": "\"AI가 무엇이든 만들 수 있는 시대에 콘텐츠 리더는 무엇을 해야 할까.\"서울대학교 문화예술원(원장 박제성)은 오는 16일부터 사흘간 서울대 관악캠퍼스 중앙도서관 관정관 스누커먼스 라이브러리에서 '서울대학교 인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표 전시회를 개최한다. 이번 전시에는 최종 수료생 31명이 12개 팀 프로젝트를 선보인다.문화체육관광…"
-  },
-  {
-    "id": "731afef18da3faf3446453937ef27522f4b7975c6f4109f1e4f4a39c654758b0",
-    "title": "삼전닉스 출신 iHW, AA 건전지로 구동하는 뉴로모픽 AI 칩 개발",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218244",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T12:11:18.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "초저전력 AI 반도체 전문 아이에이치더블유(대표 김태훈)가 AA 건전지로도 구동할 수 있을 만큼 전력 소모를 낮춘 AI 반도체 '인퍼트론(INFERTRON)'을 개발했다고 9일 밝혔다. 사람의 뇌 구조를 본뜬 '뉴로모픽(Neuromorphic)' 기술을 반도체에 적용한 결과이다.아이에이치더블유(iHW)는 최근 실시간 객체 인식 AI 모델 'YOLO'를 0.5와트(W)의 전력만으로 구동하는 시연에 성공했다. YOLO는 CCTV·자율주행차·스마트팩토리 등에 널리 쓰이는 엣지 AI 모델로 이 분야에서 가장 구동하기 어려운 모델로도 꼽힌다",
-    "summary": "초저전력 AI 반도체 전문 아이에이치더블유(대표 김태훈)가 AA 건전지로도 구동할 수 있을 만큼 전력 소모를 낮춘 AI 반도체 '인퍼트론(INFERTRON)'을 개발했다고 9일 밝혔다. 사람의 뇌 구조를 본뜬 '뉴로모픽(Neuromorphic)' 기술을 반도체에 적용한 결과이다.아이에이치더블유(iHW)는 최근 실시간 객체 인식 AI 모델 'YOLO'를 0.…"
-  },
-  {
-    "id": "aac0edc7cdd038b8d9a1fe289b53d4eecc6fa5332cc01f4df7035c485b876120",
-    "title": "[BLT칼럼] 2027년 기업이 경험할 특허 환경의 변화",
-    "link": "https://platum.kr/archives/300609?utm_source=rss&utm_medium=rss&utm_campaign=blt%25ec%25b9%25bc%25eb%259f%25bc-2027%25eb%2585%2584-%25ea%25b8%25b0%25ec%2597%2585%25ec%259d%25b4-%25ea%25b2%25bd%25ed%2597%2598%25ed%2595%25a0-%25ed%258a%25b9%25ed%2597%2588-%25ed%2599%2598%25ea%25b2%25bd%25ec%259d%2598-%25eb%25b3%2580%25ed%2599%2594",
-    "source": "플래텀",
-    "sourceId": "platum",
-    "category": "창업",
-    "publishedAt": "2026-12-09T12:03:02.000Z",
-    "collectedAt": "2026-12-10T21:28:13.519Z",
-    "description": "– 발명에서 분쟁까지, 인공지능이 재편하는 특허의 전 과정 특허출원의 양상이 급변하고 있다. 지식재산처가 2026년 9월 발표한 상반기 출원 동향에 의하면, 상반기 특허출원은 14만 1,259건으로 전년 동기 대비 29.2% 증가하여 역대 최대를 기록했다. 개인 특허출원은 134.0% 증가했고, 개인 특허출원 중 대리인 없이 직접 출원한 비중은 2023년 상반기 28.8%에서 2026년 상반기 66.7%로 상승했다. 지식재산처는 생성형 인공지능의 활용 ... 더 읽기",
-    "summary": "– 발명에서 분쟁까지, 인공지능이 재편하는 특허의 전 과정 특허출원의 양상이 급변하고 있다. 지식재산처가 2026년 9월 발표한 상반기 출원 동향에 의하면, 상반기 특허출원은 14만 1,259건으로 전년 동기 대비 29.2% 증가하여 역대 최대를 기록했다. 개인 특허출원은 134.0% 증가했고, 개인 특허출원 중 대리인 없이 직접 출원한 비중은 2023년…"
-  },
-  {
-    "id": "183e0db44100df919ad333da2235064709aaf4de7d0985d59093b7ee8fbc2469",
-    "title": "AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218238",
-    "source": "AI타임스",
-    "sourceId": "aitimes",
-    "category": "AI이슈",
-    "publishedAt": "2026-12-09T11:55:00.000Z",
-    "collectedAt": "2026-12-10T04:44:21.080Z",
-    "description": "AI가 사고 과정을 텍스트로 드러내지 않고 내부적으로 추론하는 능력이 향상되면서 위험 행동을 감시하기 어려워지고 있다. 올여름부터 제기된 이 문제에 대응하기 위해 오픈AI는 AI 신경망 내부의 연산을 직접 분석하는 기술을 모델 학습에 적용하고 있다.뉴욕타임스(NYT)는 8일(현지시간) 오픈AI가 기존 AI 감시 기술의 한계를 극복하기 위해 'AI 신경과학(AI neuroscience)'으로 불리는 해석 가능성(Interpretability) 연구에 집중하고 있다고 보도했다.이에 따르면 오픈AI는 지난 10월 건강과 운동 관련 문서를",
-    "summary": "AI가 사고 과정을 텍스트로 드러내지 않고 내부적으로 추론하는 능력이 향상되면서 위험 행동을 감시하기 어려워지고 있다. 올여름부터 제기된 이 문제에 대응하기 위해 오픈AI는 AI 신경망 내부의 연산을 직접 분석하는 기술을 모델 학습에 적용하고 있다.뉴욕타임스(NYT)는 8일(현지시간) 오픈AI가 기존 AI 감시 기술의 한계를 극복하기 위해 'AI 신경과학(…"
   }
 ]
